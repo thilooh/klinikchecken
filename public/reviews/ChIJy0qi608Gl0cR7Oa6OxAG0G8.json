@@ -1,6 +1,16 @@
 {
   "reviews": [
     {
+      "author_name": "din krasniq",
+      "author_url": "https://www.google.com/maps/contrib/118204174766860228854/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJHR63i6OTwW8qmxLWV_d-yqWd7DQp--lpCEhdBVtuSjJfB0A=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796029058,
+      "translated": false
+    },
+    {
       "author_name": "Georgeta Ratoi",
       "author_url": "https://www.google.com/maps/contrib/109706111799175228288/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWkyvBRyqdSXuuKDjE85cnMDO-uiGp81xwi8AK6dvUzG69ADKvqew=s128-c0x00000000-cc-rp-mo-ba3",
@@ -16,6 +26,16 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWkyvBRyqdSXuuKDjE85cnMDO-uiGp81xwi8AK6dvUzG69ADKvqew=s128-c0x00000000-cc-rp-mo-ba3",
       "rating": 5,
       "relative_time_description": "vor einer Woche",
+      "text": "",
+      "time": 1794750418,
+      "translated": false
+    },
+    {
+      "author_name": "Georgeta Ratoi",
+      "author_url": "https://www.google.com/maps/contrib/109706111799175228288/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWkyvBRyqdSXuuKDjE85cnMDO-uiGp81xwi8AK6dvUzG69ADKvqew=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "vor 2 Wochen",
       "text": "",
       "time": 1794750418,
       "translated": false
@@ -1992,11 +2012,11 @@
     }
   ],
   "rating": 4.8,
-  "reviewCount": 1130,
+  "reviewCount": 1128,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Vereinzelt werden längere Wartezeiten erwähnt, Termine sind gut planbar",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt"
   ],
-  "lastUpdated": "2026-11-28T13:52:30.616Z"
+  "lastUpdated": "2026-12-01T23:26:51.979Z"
 }

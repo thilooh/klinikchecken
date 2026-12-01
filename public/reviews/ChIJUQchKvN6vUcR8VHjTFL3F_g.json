@@ -1,6 +1,16 @@
 {
   "reviews": [
     {
+      "author_name": "Jeannette Treusch",
+      "author_url": "https://www.google.com/maps/contrib/103351739671549837590/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWXXO9lib2jgk3_QdGjRlX5N5X9l2K3qjvZPofXkAlfyygGC-VAOg=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796026690,
+      "translated": false
+    },
+    {
       "author_name": "Andreas H.",
       "author_url": "https://www.google.com/maps/contrib/116905609414811358414/reviews",
       "language": "de",
@@ -76,6 +86,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocL_dsBSpQfBe1UYslWV4Y3r7qUqOC4eBQVeVB_R5UjwHTF9PHrC=s128-c0x00000000-cc-rp-mo-ba5",
       "rating": 5,
       "relative_time_description": "vor 2 Wochen",
+      "text": "Eine ausgezeichnete Schönheitsklinik, in der meine Tochter eine Lipödem-Behandlung hatte. Die Räumlichkeiten in einem umgebauten Haus sind komfortabel und funktional. Das Personal ist unglaublich freundlich. Der bewaldete Park, in dem man spazieren gehen kann, ist wunderschön gepflegt. Abends, wenn er beleuchtet ist, wirkt er einfach magisch. Es gibt einen Parkplatz, aber die Einfahrt ist von der Hauptstraße aus etwas versteckt. Ein Tipp: Parken Sie rückwärts. So kommen Sie viel leichter wieder heraus. Und beim Verlassen der Klinik: Seien Sie an der Kreuzung (in beide Richtungen) mit den Straßenbahnschienen, die direkt hinter dem Tor verlaufen, besonders vorsichtig. Sonst könnte es passieren, dass Ihr Auto eine Schönheits-OP benötigt…",
+      "time": 1794066161,
+      "translated": true
+    },
+    {
+      "author_name": "Patrick ANTOINE",
+      "author_url": "https://www.google.com/maps/contrib/109715497467946235398/reviews",
+      "language": "de",
+      "original_language": "fr",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocL_dsBSpQfBe1UYslWV4Y3r7qUqOC4eBQVeVB_R5UjwHTF9PHrC=s128-c0x00000000-cc-rp-mo-ba5",
+      "rating": 5,
+      "relative_time_description": "vor 3 Wochen",
       "text": "Eine ausgezeichnete Schönheitsklinik, in der meine Tochter eine Lipödem-Behandlung hatte. Die Räumlichkeiten in einem umgebauten Haus sind komfortabel und funktional. Das Personal ist unglaublich freundlich. Der bewaldete Park, in dem man spazieren gehen kann, ist wunderschön gepflegt. Abends, wenn er beleuchtet ist, wirkt er einfach magisch. Es gibt einen Parkplatz, aber die Einfahrt ist von der Hauptstraße aus etwas versteckt. Ein Tipp: Parken Sie rückwärts. So kommen Sie viel leichter wieder heraus. Und beim Verlassen der Klinik: Seien Sie an der Kreuzung (in beide Richtungen) mit den Straßenbahnschienen, die direkt hinter dem Tor verlaufen, besonders vorsichtig. Sonst könnte es passieren, dass Ihr Auto eine Schönheits-OP benötigt…",
       "time": 1794066161,
       "translated": true
@@ -1684,11 +1706,11 @@
     }
   ],
   "rating": 4.9,
-  "reviewCount": 195,
+  "reviewCount": 196,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt"
   ],
-  "lastUpdated": "2026-11-28T13:52:48.087Z"
+  "lastUpdated": "2026-12-01T23:27:11.116Z"
 }

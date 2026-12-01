@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Gavinos “Gavinos”",
+      "author_url": "https://www.google.com/maps/contrib/102242828158833713758/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXWXYwttkjZHXnyDw4GTnDyS2jurRHmclg1xAsWMF22yckJKfnjQQ=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 1,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Wir müssen uns den schlechten Rezensionen leider anschließen.\n\n1. Symptome völlig abgesprochen\n2. Medikamente als einzige Lösung angepriesen\n3. Keinerlei Erklärungen geben können\n\nFür einen 5-Minuten Termin in dem kein einziges Wort ernst genommen wird wartet man ein halbes Jahr, absolut inakzeptabel.",
+      "time": 1796048292,
+      "translated": false
+    },
+    {
       "author_name": "F. K.",
       "author_url": "https://www.google.com/maps/contrib/111504769205140589955/reviews",
       "language": "de",
@@ -44,6 +56,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXrNNeOZrA44aUrPg3Efx8i01Pw4QuFsJ1JfJCy465ypBI9aS_9Rg=s128-c0x00000000-cc-rp-mo-ba5",
       "rating": 5,
       "relative_time_description": "vor 2 Wochen",
+      "text": "Ich war heute das erste Mal im Venenzentrum Adlershof bei Fr.Dr.Minz.Die Mitarbeiterinnen am Empfang waren freundlich. Hatte kaum Wartezeit und bei Fr.Dr.Minz hatte ich eine sehr professionelle Untersuchung. Ich konnte Fragen stellen und Gott sei Dank ist alles im grünen Bereich. Vielen lieben Dank. L.G.\nGudrun Seidel",
+      "time": 1794227498,
+      "translated": false
+    },
+    {
+      "author_name": "gudrun",
+      "author_url": "https://www.google.com/maps/contrib/114352168805977859215/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXrNNeOZrA44aUrPg3Efx8i01Pw4QuFsJ1JfJCy465ypBI9aS_9Rg=s128-c0x00000000-cc-rp-mo-ba5",
+      "rating": 5,
+      "relative_time_description": "vor 3 Wochen",
       "text": "Ich war heute das erste Mal im Venenzentrum Adlershof bei Fr.Dr.Minz.Die Mitarbeiterinnen am Empfang waren freundlich. Hatte kaum Wartezeit und bei Fr.Dr.Minz hatte ich eine sehr professionelle Untersuchung. Ich konnte Fragen stellen und Gott sei Dank ist alles im grünen Bereich. Vielen lieben Dank. L.G.\nGudrun Seidel",
       "time": 1794227498,
       "translated": false
@@ -793,8 +817,8 @@
       "translated": false
     }
   ],
-  "rating": 3.6,
-  "reviewCount": 39,
+  "rating": 3.5,
+  "reviewCount": 40,
   "summary": [],
-  "lastUpdated": "2026-11-28T13:52:14.444Z"
+  "lastUpdated": "2026-12-01T23:26:34.184Z"
 }

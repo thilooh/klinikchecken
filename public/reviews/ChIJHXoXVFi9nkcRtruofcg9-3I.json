@@ -1,6 +1,26 @@
 {
   "reviews": [
     {
+      "author_name": "Eva Zinkl",
+      "author_url": "https://www.google.com/maps/contrib/114945408602584822782/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLuoZ_dNzcKWUL5lOdrkzc3jEPnYkF9hKdMoqkgixoY-meipg=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796065155,
+      "translated": false
+    },
+    {
+      "author_name": "Wiking Jurasky",
+      "author_url": "https://www.google.com/maps/contrib/115914251975041678896/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLunBriCNLfw1Eom9EQCRku6jLhuxt1M6ejrtmH7zDVkodtsg=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1795890263,
+      "translated": false
+    },
+    {
       "author_name": "Susann Löper",
       "author_url": "https://www.google.com/maps/contrib/100037687409383722207/reviews",
       "language": "de",
@@ -2138,5 +2158,5 @@
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt",
     "Praxis mit sehr guten Bewertungen für Besenreiser-Behandlung"
   ],
-  "lastUpdated": "2026-11-28T13:52:27.883Z"
+  "lastUpdated": "2026-12-01T23:26:48.924Z"
 }

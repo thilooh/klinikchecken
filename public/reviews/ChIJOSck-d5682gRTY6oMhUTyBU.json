@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Annegret Boeving",
+      "author_url": "https://www.google.com/maps/contrib/103016129677469102365/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWmQxqaIieFuRohNCpVIgpBwrzpuIXf0xjbkIrDzk5J-KZuRuyw=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Sehr freundlicher , kompetenter und einfühlsamer Arzt! Habe mich bestens beraten und behandelt gefühlt .",
+      "time": 1796114186,
+      "translated": false
+    },
+    {
       "author_name": "Christoph Thomas",
       "author_url": "https://www.google.com/maps/contrib/118393898451956709314/reviews",
       "language": "de",
@@ -44,6 +56,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLh5WJzEDDHPWw6bqUkn45dYzcpDr721f9UisLZUOwRXs5OXA=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor 3 Wochen",
+      "text": "Heute morgen erfolgreich einer Venen-OP unterzogen. Alles ohne Probleme und mit optimaler \"Rundum-Betreung\".\nVielen Dank, an das gesamte OP- Team\ninklusive natürlich der beiden Doktoren.",
+      "time": 1793706847,
+      "translated": false
+    },
+    {
+      "author_name": "Christoph Thomas",
+      "author_url": "https://www.google.com/maps/contrib/118393898451956709314/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLh5WJzEDDHPWw6bqUkn45dYzcpDr721f9UisLZUOwRXs5OXA=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 4 Wochen",
       "text": "Heute morgen erfolgreich einer Venen-OP unterzogen. Alles ohne Probleme und mit optimaler \"Rundum-Betreung\".\nVielen Dank, an das gesamte OP- Team\ninklusive natürlich der beiden Doktoren.",
       "time": 1793706847,
       "translated": false
@@ -1802,11 +1826,11 @@
     }
   ],
   "rating": 4.9,
-  "reviewCount": 133,
+  "reviewCount": 134,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Moderne Praxisausstattung und saubere Räumlichkeiten werden gelobt"
   ],
-  "lastUpdated": "2026-11-28T13:52:26.749Z"
+  "lastUpdated": "2026-12-01T23:26:47.669Z"
 }

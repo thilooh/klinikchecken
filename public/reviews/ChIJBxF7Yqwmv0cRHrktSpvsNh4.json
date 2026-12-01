@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Peter Müller",
+      "author_url": "https://www.google.com/maps/contrib/107197102812971927133/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKr1kXBxG6L1yl4P9w6IQDKx_4Twor_GQ2rpvN7148Hf9AsGQ=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 1,
+      "relative_time_description": "vor einer Woche",
+      "text": "Nimmt nur Privatpatienten",
+      "time": 1795525376,
+      "translated": false
+    },
+    {
       "author_name": "Barbara H",
       "author_url": "https://www.google.com/maps/contrib/112765048361471809016/reviews",
       "language": "de",
@@ -68,6 +80,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJOGNG423vA4-fQ755fCNiehPeyZHdUsx1WM1Ej0rYQ70dvmA=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor einem Monat",
+      "text": "War heute bei Herrn Dr. Dormston weil ich eine schreckliche Erfahrung bei einer anderen Hautärztin gemacht hatte. Herr Dr. Dormston hat sich mein Anliegen genau und ohne Hektik angehört. Ich hatte danach einen kleinen Eingriff. Alles professionell, super hygienisch und super nett durchgeführt. Wirklich Spitzenklasse. Eigentlich gehe ich immer mit einem gewissen Ekel aus einer Arztpraxis. Gerade beim Hautarzt. Aber hier überhaupt kein Thema. Klasse. Absolut empfehlenswert.",
+      "time": 1790868868,
+      "translated": false
+    },
+    {
+      "author_name": "Barbara H",
+      "author_url": "https://www.google.com/maps/contrib/112765048361471809016/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJOGNG423vA4-fQ755fCNiehPeyZHdUsx1WM1Ej0rYQ70dvmA=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 2 Monaten",
       "text": "War heute bei Herrn Dr. Dormston weil ich eine schreckliche Erfahrung bei einer anderen Hautärztin gemacht hatte. Herr Dr. Dormston hat sich mein Anliegen genau und ohne Hektik angehört. Ich hatte danach einen kleinen Eingriff. Alles professionell, super hygienisch und super nett durchgeführt. Wirklich Spitzenklasse. Eigentlich gehe ich immer mit einem gewissen Ekel aus einer Arztpraxis. Gerade beim Hautarzt. Aber hier überhaupt kein Thema. Klasse. Absolut empfehlenswert.",
       "time": 1790868868,
       "translated": false
@@ -568,12 +592,12 @@
       "translated": false
     }
   ],
-  "rating": 4.3,
-  "reviewCount": 26,
+  "rating": 4.1,
+  "reviewCount": 27,
   "summary": [
     "Hautscreening und kleinere Eingriffe werden als professionell und freundlich gelobt",
     "Rezeption und telefonische Erreichbarkeit werden mehrfach kritisiert",
     "Vereinzelt Kritik an Kommunikation bei Komplikationen und Befunden"
   ],
-  "lastUpdated": "2026-11-28T13:52:07.755Z"
+  "lastUpdated": "2026-12-01T23:26:26.591Z"
 }

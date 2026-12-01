@@ -1,6 +1,16 @@
 {
   "reviews": [
     {
+      "author_name": "Roman Mainas",
+      "author_url": "https://www.google.com/maps/contrib/108853823562947103441/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUlzsxjSTt_MBczwUNLta3t2PA4dh7crGLJUYB_wxJ17S_Le3UJ=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 2,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796153258,
+      "translated": false
+    },
+    {
       "author_name": "Peter Breitbarth",
       "author_url": "https://www.google.com/maps/contrib/115687570493903977233/reviews",
       "language": "de",
@@ -37,6 +47,18 @@
       "translated": false
     },
     {
+      "author_name": "O. C.",
+      "author_url": "https://www.google.com/maps/contrib/109803044496040798665/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLd-NWvmA4X4BjRq56YVPIF0TEpXTZ6ZU_W7KsGbfhu08scTw=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 4,
+      "relative_time_description": "vor einer Woche",
+      "text": "gute Terminierung, zeitnah zum Termin auch aufgerufen.",
+      "time": 1795543514,
+      "translated": false
+    },
+    {
       "author_name": "Paulina Frank",
       "author_url": "https://www.google.com/maps/contrib/107397502370279867515/reviews",
       "language": "de",
@@ -44,6 +66,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVrJRCiQtRg7HiCEstHGzGQSQgLMclcsnh3tOZ5NP-ntIIz5ac=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "in der letzten Woche",
+      "text": "Dr.Zollmann hat meine Hand vor zwei Wochen operiert und auch jetzt noch stand er mir kurzfristig für Fragen zur Verfügung, beantwortete alles mit Geduld und nahm mich ernst. Der beste Arzt, der mich bisher behandelt hat!",
+      "time": 1795535586,
+      "translated": false
+    },
+    {
+      "author_name": "Paulina Frank",
+      "author_url": "https://www.google.com/maps/contrib/107397502370279867515/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVrJRCiQtRg7HiCEstHGzGQSQgLMclcsnh3tOZ5NP-ntIIz5ac=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
       "text": "Dr.Zollmann hat meine Hand vor zwei Wochen operiert und auch jetzt noch stand er mir kurzfristig für Fragen zur Verfügung, beantwortete alles mit Geduld und nahm mich ernst. Der beste Arzt, der mich bisher behandelt hat!",
       "time": 1795535586,
       "translated": false
@@ -1942,11 +1976,11 @@
     }
   ],
   "rating": 4.8,
-  "reviewCount": 228,
+  "reviewCount": 229,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt",
     "Praxis mit exzellenten Bewertungen"
   ],
-  "lastUpdated": "2026-11-28T13:52:54.098Z"
+  "lastUpdated": "2026-12-01T23:27:17.600Z"
 }

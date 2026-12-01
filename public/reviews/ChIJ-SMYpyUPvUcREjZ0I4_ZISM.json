@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "IGOR PFC",
+      "author_url": "https://www.google.com/maps/contrib/118301335024058213005/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWCl9w0te_lj7p8Kl4qRDiuHojE5KaslRTOiR3QUVAqDFxSQ7bi=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "„Meine Frau wurde am 18. November im Venenzentrum in Frankfurt an den Venen operiert und fühlt sich nach dem Eingriff sehr wohl. Von Anfang bis Ende war alles völlig transparent und verlief ohne jegliche Komplikationen. Das gesamte Personal war äußerst freundlich und zuvorkommend, sodass niemand zögern muss, sich hier operieren zu lassen – man fühlt sich wirklich in sicheren Händen. Wir hatten befürchtet, dass eine große Narbe zurückbleibt, aber nachdem alles verheilt ist, sieht man überhaupt nichts mehr – als hätte es gar keine Operation gegeben. Wir sind rundum zufrieden und können dieses Zentrum jedem wärmstens empfehlen!“",
+      "time": 1795951618,
+      "translated": false
+    },
+    {
       "author_name": "Katrin Mariacher",
       "author_url": "https://www.google.com/maps/contrib/113871503058535118643/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLuiDD7PLTji4kXmvJNeIm2T6hWiOnexOpn_VrSEp5WFiPLRg=s128-c0x00000000-cc-rp-mo",
@@ -1714,7 +1726,7 @@
     }
   ],
   "rating": 4.9,
-  "reviewCount": 176,
+  "reviewCount": 177,
   "summary": [],
-  "lastUpdated": "2026-11-28T13:52:12.217Z"
+  "lastUpdated": "2026-12-01T23:26:31.750Z"
 }

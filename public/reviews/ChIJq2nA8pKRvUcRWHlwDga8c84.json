@@ -1,6 +1,40 @@
 {
   "reviews": [
     {
+      "author_name": "Isabel Ruiz",
+      "author_url": "https://www.google.com/maps/contrib/106918340456724314041/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUbQEM3okqGAZeMZaK1ncH3044Sy5BdCB9KElYcj5z49ObQi7B7bw=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Bevor ich auf das Team von Dr. Quist aufmerksam wurde, war ich bereits bei sechs verschiedenen Hautärzten, ohne eine richtige Diagnose oder eine wirksame Behandlung zu erhalten.\n\nUmso dankbarer bin ich, endlich bei Frau Dr. Desch in Behandlung zu sein. Sie ist eine äußerst kompetente, einfühlsame und sympathische Ärztin, die sich Zeit nimmt und ihre Patienten wirklich ernst nimmt. Dank der richtigen Diagnose und der passenden medikamentösen Behandlung hat sich nicht nur mein Hautbild deutlich verbessert, sondern auch mein Selbstwertgefühl.\n\nWas für andere vielleicht nur ein Hautproblem ist, kann für Betroffene eine enorme psychische Belastung sein. Deshalb bedeutet mir dieser Behandlungserfolg sehr viel.\n\nEin herzliches Dankeschön an Frau Dr. Desch und das gesamte Team der Dermatologie Quist. Ich kann diese Praxis von Herzen weiterempfehlen!",
+      "time": 1796149803,
+      "translated": false
+    },
+    {
+      "author_name": "Melanie Klein",
+      "author_url": "https://www.google.com/maps/contrib/114483722806460411709/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWxEkxEcJC5AO4KXV17nqTokK46nn6Q2rW4Lu6INKFJeviUnqhi=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Für mich der Beste Dermatologe weit und breit.\nWerde seit 2 Jahren mit meiner Akne Inversa super betreut.",
+      "time": 1796120817,
+      "translated": false
+    },
+    {
+      "author_name": "Kay L.",
+      "author_url": "https://www.google.com/maps/contrib/102224606615583093844/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKbaHsnw1hhxDv7ca5HRbUlEAdbv-KlSMwF5YK-CAV4mrLH-w=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 4,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1795967382,
+      "translated": false
+    },
+    {
       "author_name": "sabine rienecker",
       "author_url": "https://www.google.com/maps/contrib/105674781738731563720/reviews",
       "language": "de",
@@ -2336,11 +2370,11 @@
     }
   ],
   "rating": 4.7,
-  "reviewCount": 390,
+  "reviewCount": 393,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-11-28T13:52:36.866Z"
+  "lastUpdated": "2026-12-01T23:26:58.744Z"
 }

@@ -1,6 +1,16 @@
 {
   "reviews": [
     {
+      "author_name": "Claudia",
+      "author_url": "https://www.google.com/maps/contrib/116512950437689700077/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXTmJfsa8b7x27B4fy-vcUCeAse2YYQHmnQ0w6RyOUElcygbyvv=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796045399,
+      "translated": false
+    },
+    {
       "author_name": "Renate Gradtke",
       "author_url": "https://www.google.com/maps/contrib/109376083662735444323/reviews",
       "language": "de",
@@ -334,6 +344,16 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLok18UuzxudAtyHI2nMSomVAMZJHy8pJAQuQJFga6FH8ZK0g=s128-c0x00000000-cc-rp-mo-ba4",
       "rating": 4,
       "relative_time_description": "vor 6 Monaten",
+      "text": "",
+      "time": 1777999044,
+      "translated": false
+    },
+    {
+      "author_name": "Jörg Ehlert",
+      "author_url": "https://www.google.com/maps/contrib/114078293831944238486/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLok18UuzxudAtyHI2nMSomVAMZJHy8pJAQuQJFga6FH8ZK0g=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 4,
+      "relative_time_description": "vor 7 Monaten",
       "text": "",
       "time": 1777999044,
       "translated": false
@@ -687,8 +707,8 @@
       "translated": false
     }
   ],
-  "rating": 3.7,
-  "reviewCount": 32,
+  "rating": 3.8,
+  "reviewCount": 33,
   "summary": [],
-  "lastUpdated": "2026-11-28T13:52:19.124Z"
+  "lastUpdated": "2026-12-01T23:26:39.125Z"
 }

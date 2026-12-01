@@ -1,6 +1,16 @@
 {
   "reviews": [
     {
+      "author_name": "Jochen Popp",
+      "author_url": "https://www.google.com/maps/contrib/106663733348084855360/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjV40ZVi2WkTcKBmK52QxxDAiJz-oZuepLcdFrvTus1OyTcqq93J=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796145802,
+      "translated": false
+    },
+    {
       "author_name": "Melanie Illig",
       "author_url": "https://www.google.com/maps/contrib/118146536820548321388/reviews",
       "language": "de",
@@ -168,6 +178,16 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKyCeREi1ZdVzHkEQje7hffTthQNSdHF1kh2q0NWYLdaChlGQ=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor einem Monat",
+      "text": "",
+      "time": 1790845296,
+      "translated": false
+    },
+    {
+      "author_name": "Denise Fahlbusch",
+      "author_url": "https://www.google.com/maps/contrib/103239211582518476771/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKyCeREi1ZdVzHkEQje7hffTthQNSdHF1kh2q0NWYLdaChlGQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 2 Monaten",
       "text": "",
       "time": 1790845296,
       "translated": false
@@ -938,11 +958,11 @@
     }
   ],
   "rating": 4.9,
-  "reviewCount": 73,
+  "reviewCount": 74,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Moderne Behandlungsmethoden werden professionell und sorgfältig eingesetzt",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-11-28T13:52:32.934Z"
+  "lastUpdated": "2026-12-01T23:26:54.498Z"
 }

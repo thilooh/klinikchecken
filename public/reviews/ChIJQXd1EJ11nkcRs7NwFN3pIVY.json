@@ -11,6 +11,16 @@
       "translated": false
     },
     {
+      "author_name": "sead cirkinovic",
+      "author_url": "https://www.google.com/maps/contrib/116214299949677101584/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIvYJEV6TqK69ufO0iY3vEjvnu_Uc3F3iQ4gxvz_2U3i0x6tw=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
+      "text": "",
+      "time": 1795430719,
+      "translated": false
+    },
+    {
       "author_name": "rollergirl",
       "author_url": "https://www.google.com/maps/contrib/110008336138852090229/reviews",
       "language": "de",
@@ -246,6 +256,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKreEYNTNv7gTKf_hqywRw-VIANZ1vVBbIoaDezRW0ru7Weog=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor 6 Monaten",
+      "text": "Sehr freundliche Atmosphäre und kompetente Behandlung.  Fühlte mich bestens aufgehoben.",
+      "time": 1777998379,
+      "translated": false
+    },
+    {
+      "author_name": "Elisabeth Philippi",
+      "author_url": "https://www.google.com/maps/contrib/118023061104635232582/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKreEYNTNv7gTKf_hqywRw-VIANZ1vVBbIoaDezRW0ru7Weog=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 7 Monaten",
       "text": "Sehr freundliche Atmosphäre und kompetente Behandlung.  Fühlte mich bestens aufgehoben.",
       "time": 1777998379,
       "translated": false
@@ -584,5 +606,5 @@
   "rating": 5,
   "reviewCount": 23,
   "summary": [],
-  "lastUpdated": "2026-11-28T13:52:14.665Z"
+  "lastUpdated": "2026-12-01T23:26:34.435Z"
 }

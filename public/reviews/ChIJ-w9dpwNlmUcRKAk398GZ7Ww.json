@@ -1,6 +1,30 @@
 {
   "reviews": [
     {
+      "author_name": "Stine",
+      "author_url": "https://www.google.com/maps/contrib/104831385908514109431/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKeuEwR3Re4PiXMauo8XYb0xDLWkCva_2Tut7RPcXYwZgOH2w=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Tolle Praxis. Schnell einen Termin bekommen,  kurze Wartezeit und eine super Behandlung.",
+      "time": 1795947780,
+      "translated": false
+    },
+    {
+      "author_name": "Kurt Schmid",
+      "author_url": "https://www.google.com/maps/contrib/104981204124518900495/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIw7P12vd8_andXBbHY6-cJwHbbPevkZx2kz289Gx3cvEWfOA=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Sehr zufrieden",
+      "time": 1795889384,
+      "translated": false
+    },
+    {
       "author_name": "Antonia S",
       "author_url": "https://www.google.com/maps/contrib/107822586621795825172/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIb_o81KLDwzYsbVsK0tvqm1-pef6jL-8UL_zO9tv--E6UPBw=s128-c0x00000000-cc-rp-mo",
@@ -76,6 +100,16 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUvnR0q2Apnh9VACjthHGMcIm6tCVD_Pa4I0baK5Ka2lQ6N66Y=s128-c0x00000000-cc-rp-mo-ba3",
       "rating": 5,
       "relative_time_description": "vor 4 Wochen",
+      "text": "",
+      "time": 1793351010,
+      "translated": false
+    },
+    {
+      "author_name": "Taxi an der Blau",
+      "author_url": "https://www.google.com/maps/contrib/107469618836047768205/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUvnR0q2Apnh9VACjthHGMcIm6tCVD_Pa4I0baK5Ka2lQ6N66Y=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "vor einem Monat",
       "text": "",
       "time": 1793351010,
       "translated": false
@@ -1670,11 +1704,11 @@
     }
   ],
   "rating": 4.5,
-  "reviewCount": 169,
+  "reviewCount": 171,
   "summary": [
     "Ärztliche Kompetenz und sorgfältige Beratung werden positiv hervorgehoben",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt",
     "Praxis mit sehr guten Bewertungen für Besenreiser-Behandlung"
   ],
-  "lastUpdated": "2026-11-28T13:52:29.258Z"
+  "lastUpdated": "2026-12-01T23:26:50.407Z"
 }

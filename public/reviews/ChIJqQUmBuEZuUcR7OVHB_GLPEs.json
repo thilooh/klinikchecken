@@ -1,6 +1,30 @@
 {
   "reviews": [
     {
+      "author_name": "Gerhard Fröhlich",
+      "author_url": "https://www.google.com/maps/contrib/115451707557099234016/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXTJX3OgN0tyMYJOgR_rjfeMXl9AmXRXVX6r-aZs1X57dSWmG-IDQ=s128-c0x00000000-cc-rp-mo-ba5",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Besten Hautärzte weit und breit. Besonders Frau Dr. Peterek. Sehr kompetent und freundlich.",
+      "time": 1796152847,
+      "translated": false
+    },
+    {
+      "author_name": "M. K.",
+      "author_url": "https://www.google.com/maps/contrib/100309739505755278534/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJBpSEa8VpKKWfspNt4WJW5QpM4onZmRowIt4oDdgoXZEbmmw=s128-c0x00000000-cc-rp-mo",
+      "rating": 2,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Mein Sohn hat 2025!!! einen Allergietest auf Gräser gemacht und man sagte ihm, man würde sich melden, wenn etwas auffällig wäre. Es wurde nicht angerufen. Heute war mein Sohn wieder in der Hansaklinik wegen einer anderen Sache. Da wurde ihm mitgeteilt, dass er ja hochgradig auf bestimmte Gräser reagiere. Er sollte eine Desensibilisierung machen. Eine Frechheit. Nach über einem Jahr. Und das war jetzt nur Zufall. Ansonsten wüsste er immer noch nichts davon. Warum geht man denn dahin, wenn man keine Rückmeldung bekommt. Oder zählen nur Privatpatienten, die dann angerufen werden. Wir sind komplett sprachlos......",
+      "time": 1796050379,
+      "translated": false
+    },
+    {
       "author_name": "Sandra Clasen",
       "author_url": "https://www.google.com/maps/contrib/102736178287784082052/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLRLOHFz4lcEZf5-rWDQb5rbtWsQbA6o3nHP_fT02CbLbcq3g=s128-c0x00000000-cc-rp-mo",
@@ -2130,7 +2154,7 @@
     }
   ],
   "rating": 4.6,
-  "reviewCount": 318,
+  "reviewCount": 320,
   "summary": [],
-  "lastUpdated": "2026-11-28T13:52:13.375Z"
+  "lastUpdated": "2026-12-01T23:26:33.025Z"
 }

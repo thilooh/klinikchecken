@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Angi Chouikha",
+      "author_url": "https://www.google.com/maps/contrib/108179777565832075579/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXXV6O7VULul1sKsgq-AdttpYjCaQBy-sboG6amllRMvKKe1dJ0=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Gute Artz schnell gut 👍",
+      "time": 1795898553,
+      "translated": false
+    },
+    {
       "author_name": "Christine L.",
       "author_url": "https://www.google.com/maps/contrib/109358436605835702982/reviews",
       "language": "de",
@@ -68,6 +80,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocI0-arN3oNNPjLyhoEGHN9Spz92xyWaJ172HZN7mSvy-PTPqw=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor einem Monat",
+      "text": "Eine wunderbare Ärztin! Professionell, empathisch, zugewandt - ich habe mich sehr gut aufgehoben und verstanden gefühlt und wurde fachlich einwandfrei beraten. Herzlichen Dank!",
+      "time": 1790760171,
+      "translated": false
+    },
+    {
+      "author_name": "Christine L.",
+      "author_url": "https://www.google.com/maps/contrib/109358436605835702982/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocI0-arN3oNNPjLyhoEGHN9Spz92xyWaJ172HZN7mSvy-PTPqw=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 2 Monaten",
       "text": "Eine wunderbare Ärztin! Professionell, empathisch, zugewandt - ich habe mich sehr gut aufgehoben und verstanden gefühlt und wurde fachlich einwandfrei beraten. Herzlichen Dank!",
       "time": 1790760171,
       "translated": false
@@ -326,7 +350,7 @@
     }
   ],
   "rating": 4.4,
-  "reviewCount": 43,
+  "reviewCount": 44,
   "summary": [],
-  "lastUpdated": "2026-11-28T13:52:15.122Z"
+  "lastUpdated": "2026-12-01T23:26:34.940Z"
 }

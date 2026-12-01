@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Werner Drichelt",
+      "author_url": "https://www.google.com/maps/contrib/104600121696325066827/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVhPvT-otXvqBpeOgswb1iPmD1TnsQkq2JqcY-SyGwvDdKllCmXQA=s128-c0x00000000-cc-rp-mo",
+      "rating": 4,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Sehr freundliche,qualifizierte Behandlung, ein junges Ärztetag!",
+      "time": 1796063196,
+      "translated": false
+    },
+    {
       "author_name": "Angela Krüger",
       "author_url": "https://www.google.com/maps/contrib/105218438365410494121/reviews",
       "language": "de",
@@ -1754,11 +1766,11 @@
     }
   ],
   "rating": 4.3,
-  "reviewCount": 153,
+  "reviewCount": 154,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Moderne Behandlungsmethoden werden professionell und sorgfältig eingesetzt",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-11-28T13:52:20.744Z"
+  "lastUpdated": "2026-12-01T23:26:40.919Z"
 }

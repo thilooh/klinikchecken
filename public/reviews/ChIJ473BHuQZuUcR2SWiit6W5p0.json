@@ -1,6 +1,16 @@
 {
   "reviews": [
     {
+      "author_name": "Kirsten Wurm",
+      "author_url": "https://www.google.com/maps/contrib/105986710747338599967/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKm__zYv8QcDPPe1WFusyUgVMcycffK1uO7_Dk9u4pBFXCY9g=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1795980806,
+      "translated": false
+    },
+    {
       "author_name": "Heike Hebler",
       "author_url": "https://www.google.com/maps/contrib/109266919637348770372/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWnJOemFqp1Yp-7A89m319arxy_CSMK6ekV2zbDSeYBiSv0wO0=s128-c0x00000000-cc-rp-mo-ba4",
@@ -1382,7 +1392,7 @@
     }
   ],
   "rating": 3.7,
-  "reviewCount": 133,
+  "reviewCount": 134,
   "summary": [],
-  "lastUpdated": "2026-11-28T13:52:13.138Z"
+  "lastUpdated": "2026-12-01T23:26:32.766Z"
 }

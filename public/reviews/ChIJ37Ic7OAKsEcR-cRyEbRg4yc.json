@@ -1,11 +1,31 @@
 {
   "reviews": [
     {
+      "author_name": "Boryana Hristova",
+      "author_url": "https://www.google.com/maps/contrib/110447884868121558556/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWZkWPl90RRuc62Xyd7pfqRTG6Lvbp9yUYeSWSnwULAwuhLMi5c=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1795970603,
+      "translated": false
+    },
+    {
       "author_name": "Kadisha Tesfay",
       "author_url": "https://www.google.com/maps/contrib/114873016194130045637/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIbdHq0qFOgZvhr-ZuDvMoI7yzmufr2kxKxRhifftkjMNEvoQ=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1795454571,
+      "translated": false
+    },
+    {
+      "author_name": "Kadisha Tesfay",
+      "author_url": "https://www.google.com/maps/contrib/114873016194130045637/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIbdHq0qFOgZvhr-ZuDvMoI7yzmufr2kxKxRhifftkjMNEvoQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
       "text": "",
       "time": 1795454571,
       "translated": false
@@ -1282,11 +1302,11 @@
     }
   ],
   "rating": 4.9,
-  "reviewCount": 187,
+  "reviewCount": 188,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Moderne Behandlungsmethoden werden professionell und sorgfältig eingesetzt",
     "Vereinzelt werden längere Wartezeiten erwähnt, Termine sind gut planbar"
   ],
-  "lastUpdated": "2026-11-28T13:52:19.586Z"
+  "lastUpdated": "2026-12-01T23:26:39.651Z"
 }

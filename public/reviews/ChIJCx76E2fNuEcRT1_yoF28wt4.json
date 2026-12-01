@@ -1,6 +1,30 @@
 {
   "reviews": [
     {
+      "author_name": "Palim Palim",
+      "author_url": "https://www.google.com/maps/contrib/107417663097490607507/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKKHtXG_t5bIJpcBHjZtswbWKcCpNn8zMTVPQhiLzqHfgA90g=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Heute war ich zur Behandlung meiner Thrombosen in der Remigius Klink am Park. Ein großes \"Dankeschön\" an Herrn Dr. Julian Greis. Er hat sich sehr viel Zeit genommen, um meine diversen Baustellen im Bein umfangreich und sehr gewissenhaft zu untersuchen. Dazu hat er es mit seiner sehr symphatischen Art geschafft, mir meine Aufregung ein wenig zu nehmen. Sehr emphatisch hat er mir alles erläutert, wirklich klasse. Hier fühle ich mich sehr gut aufgehoben!",
+      "time": 1796140654,
+      "translated": false
+    },
+    {
+      "author_name": "Marita Schneider",
+      "author_url": "https://www.google.com/maps/contrib/112176187068941701599/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocI1i8_EKIn_VMW9a7zUkhw8jYouX25F5OvUU92RLq74dwtABg=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Ich war heute das zweite Mal in dieser Praxis und voll und ganz zufrieden. Die Termine werden eingehalten.  Die Ärztin und auch das Personal sind super nett,!!",
+      "time": 1796038665,
+      "translated": false
+    },
+    {
       "author_name": "Violeta Samoila",
       "author_url": "https://www.google.com/maps/contrib/112237828899110836877/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKq5eVNR-QkNY2kFCoHZ-ltsqU8OsCfVlBae-TGHgCHGL8uOQ=s128-c0x00000000-cc-rp-mo",
@@ -2090,11 +2114,11 @@
     }
   ],
   "rating": 3.7,
-  "reviewCount": 467,
+  "reviewCount": 468,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Vereinzelt werden längere Wartezeiten erwähnt"
   ],
-  "lastUpdated": "2026-11-28T13:52:46.743Z"
+  "lastUpdated": "2026-12-01T23:27:09.647Z"
 }

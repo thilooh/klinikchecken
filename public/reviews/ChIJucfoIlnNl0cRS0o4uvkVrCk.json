@@ -1,6 +1,16 @@
 {
   "reviews": [
     {
+      "author_name": "Önder Yildirim",
+      "author_url": "https://www.google.com/maps/contrib/111181889747479167126/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJbaRLtoI1OuBRr3Avv-i_vcmlTSeqmrLJrk5mVALqc0vz8cA=s128-c0x00000000-cc-rp-mo",
+      "rating": 4,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1795938225,
+      "translated": false
+    },
+    {
       "author_name": "Sabine XXX",
       "author_url": "https://www.google.com/maps/contrib/104280431499452957449/reviews",
       "language": "de",
@@ -782,11 +792,11 @@
     }
   ],
   "rating": 4.2,
-  "reviewCount": 48,
+  "reviewCount": 49,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-11-28T13:52:31.775Z"
+  "lastUpdated": "2026-12-01T23:26:53.223Z"
 }

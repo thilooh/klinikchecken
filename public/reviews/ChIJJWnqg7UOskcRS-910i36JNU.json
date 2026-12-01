@@ -1,6 +1,64 @@
 {
   "reviews": [
     {
+      "author_name": "angelika ludwig",
+      "author_url": "https://www.google.com/maps/contrib/104094016717155685427/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJwP7IjWYCE6SE64vSH3xDurTti3kQUctLuTRM_7aCuhXSKxQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Konnte mich schnell für die \"Flecken-Sprechstunde\" anmelden. Wollte sicher gehen, dass eine Rötung im Gesicht harmlos ist. Ging schnell und kompetent. Gut, dass es diese kurzfristige Möglichkeit gibt, \"einen Fleck\" begutachten zu lassen. Danke!",
+      "time": 1796151643,
+      "translated": false
+    },
+    {
+      "author_name": "Michael Rade",
+      "author_url": "https://www.google.com/maps/contrib/118252091832059036632/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKgi9lkdZ33t9SR6CpglnWq_-67WnHz6DliDTiw5lnwso0nUw=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796123229,
+      "translated": false
+    },
+    {
+      "author_name": "Markus S.",
+      "author_url": "https://www.google.com/maps/contrib/114846215584596338135/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLQIf_uhPtbGOsw2ObYZmy_szGesMCVfYeCKvtPJ9-zoHWIfTw=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Online Terminvergabe klappt bestens, aber natürlich für reine Kontrolltermine mit entsprechendem zeitlichen Vorlauf, bei akuten Beschwerden gibt es auch immer eine Lösung…\nKeine lange Wartezeit im Termin, unkomplizierte Folgeterminvergabe bei Bedarf.\nProf. Krengel ist nahbar, sehr freundlich und immer für einen guten Spruch „zu haben“. Tolle Praxis!",
+      "time": 1796117123,
+      "translated": false
+    },
+    {
+      "author_name": "Witali Lapkin",
+      "author_url": "https://www.google.com/maps/contrib/118063695684362971821/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKCnEGTmsSNUjLDLRP1qhMH6EJzcgCHmJXZ-cYDEEW8EcjfaQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Alles bestens",
+      "time": 1796051640,
+      "translated": false
+    },
+    {
+      "author_name": "Kathrin Klein",
+      "author_url": "https://www.google.com/maps/contrib/112255335929995144222/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLiFJSN8eSKpNszIoIgavpnE1V5CVsx5OQIOOXbJ3a7Ks0ltw=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Besser geht's nicht !!!",
+      "time": 1796045499,
+      "translated": false
+    },
+    {
       "author_name": "gu t",
       "author_url": "https://www.google.com/maps/contrib/118196761787075425700/reviews",
       "language": "de",
@@ -2938,11 +2996,11 @@
     }
   ],
   "rating": 4.8,
-  "reviewCount": 2495,
+  "reviewCount": 2502,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Vereinzelt werden längere Wartezeiten erwähnt, Termine sind gut planbar",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt"
   ],
-  "lastUpdated": "2026-11-28T13:52:23.050Z"
+  "lastUpdated": "2026-12-01T23:26:43.589Z"
 }

@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Helena Sch.",
+      "author_url": "https://www.google.com/maps/contrib/104328956956590098359/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIlPPrG7dACuLbXSirmGrB6eJSMs4wrmrzqNvodoaki5AnEpw=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Wir sind sehr zufrieden mit der Dermatologie am Luegplatz. Frau Dr. Inselmann ist unglaublich freundlich, einfühlsam und nimmt sich Zeit. Wir fühlen uns mit unserem zweijährigen Sohn bestens aufgehoben und können sie uneingeschränkt weiterempfehlen! 😊",
+      "time": 1796046873,
+      "translated": false
+    },
+    {
       "author_name": "Rico",
       "author_url": "https://www.google.com/maps/contrib/114829198772616176111/reviews",
       "language": "de",
@@ -1775,7 +1787,7 @@
     }
   ],
   "rating": 4.5,
-  "reviewCount": 246,
+  "reviewCount": 247,
   "summary": [],
-  "lastUpdated": "2026-11-28T13:52:11.181Z"
+  "lastUpdated": "2026-12-01T23:26:30.619Z"
 }

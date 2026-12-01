@@ -11,6 +11,16 @@
       "translated": false
     },
     {
+      "author_name": "Sonja Kury",
+      "author_url": "https://www.google.com/maps/contrib/105737091130822048904/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIw4mUKQr_Aa62Qt9Frji_Q1k1_LqOhLLbeqBIL1PtuOVn0nA=s128-c0x00000000-cc-rp-mo",
+      "rating": 4,
+      "relative_time_description": "vor einer Woche",
+      "text": "",
+      "time": 1795530774,
+      "translated": false
+    },
+    {
       "author_name": "Ottmar Blansche",
       "author_url": "https://www.google.com/maps/contrib/106816491231794326893/reviews",
       "language": "de",
@@ -18,6 +28,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKDfZ8c093BBqfnbUw4DwWD9SK6Xa3sq2moZKXZNalsC4bxFQ=s128-c0x00000000-cc-rp-mo-ba5",
       "rating": 5,
       "relative_time_description": "in der letzten Woche",
+      "text": "Sehr guter Venen Spezialist. Sehr gut funktionierende modernste Laser Behandlungsgeräte. Freundliches Personalinnen.",
+      "time": 1795332654,
+      "translated": false
+    },
+    {
+      "author_name": "Ottmar Blansche",
+      "author_url": "https://www.google.com/maps/contrib/106816491231794326893/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKDfZ8c093BBqfnbUw4DwWD9SK6Xa3sq2moZKXZNalsC4bxFQ=s128-c0x00000000-cc-rp-mo-ba5",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
       "text": "Sehr guter Venen Spezialist. Sehr gut funktionierende modernste Laser Behandlungsgeräte. Freundliches Personalinnen.",
       "time": 1795332654,
       "translated": false
@@ -78,6 +100,16 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUzl3hkfkr6DiITZJvVYzwEud45i7CGTT4LSRLqPwO4XVtuZQk=s128-c0x00000000-cc-rp-mo-ba3",
       "rating": 5,
       "relative_time_description": "vor einem Monat",
+      "text": "",
+      "time": 1790856306,
+      "translated": false
+    },
+    {
+      "author_name": "Wolfgang Burger",
+      "author_url": "https://www.google.com/maps/contrib/100358309763355409008/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUzl3hkfkr6DiITZJvVYzwEud45i7CGTT4LSRLqPwO4XVtuZQk=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "vor 2 Monaten",
       "text": "",
       "time": 1790856306,
       "translated": false
@@ -838,5 +870,5 @@
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-11-28T13:52:28.801Z"
+  "lastUpdated": "2026-12-01T23:26:49.911Z"
 }

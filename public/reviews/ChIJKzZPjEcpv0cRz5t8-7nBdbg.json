@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Nihilowski",
+      "author_url": "https://www.google.com/maps/contrib/100271503375281568714/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKL5D9VUGLObpcg14fHMgTnTzW-vfFscH_PFs0vueYpMcTj=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Ich hab schnell einen Termin bekommen und alle Test wurden sehr ausführlich durchgeführt und es wurde schnell eine Diagnose gegeben, die mir wahrscheinlich das Leben gerettet hat. Nach vielen Arztbesuchen wurde ich hier endlich ernstgenommen. Danke an Herr Dr. Linz.",
+      "time": 1796118023,
+      "translated": false
+    },
+    {
       "author_name": "Hildegard Dudziak",
       "author_url": "https://www.google.com/maps/contrib/115003576273681149469/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJCKYEMX_yosaN4KdUW-th4nKIPb0e9oWH8eZqPXQICX0Y5xw=s128-c0x00000000-cc-rp-mo-ba4",
@@ -40,6 +52,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJ4cDMxdnYSeRJqDVeYPpqbAuyDHC4qSTBT5urKJJpbEhT_fA=s128-c0x00000000-cc-rp-mo-ba4",
       "rating": 5,
       "relative_time_description": "vor einer Woche",
+      "text": "Sehr kompetent und freundliches Personal.",
+      "time": 1794666524,
+      "translated": false
+    },
+    {
+      "author_name": "Frank Molitor",
+      "author_url": "https://www.google.com/maps/contrib/114730319136032249701/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJ4cDMxdnYSeRJqDVeYPpqbAuyDHC4qSTBT5urKJJpbEhT_fA=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 5,
+      "relative_time_description": "vor 2 Wochen",
       "text": "Sehr kompetent und freundliches Personal.",
       "time": 1794666524,
       "translated": false
@@ -64,6 +88,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIWhEOTergSHs5i2uQF7kFMGi41UE9H0kEYroiNkZCN9cH4=s128-c0x00000000-cc-rp-mo-ba2",
       "rating": 1,
       "relative_time_description": "vor 2 Wochen",
+      "text": "Ohne weiter auf die genauen Geschehnisse eingehen zu wollen kann ich sagen, dass ich geschockt darüber bin, was ich hier erlebt habe.\n\nDr Linz ist kein Arzt, dem man seine Gesundheit anvertrauen sollte. Wenn Sie echte Beschwerden haben und als hysterisch abgestempelt werden möchten, sind Sie hier leider richtig",
+      "time": 1794344671,
+      "translated": false
+    },
+    {
+      "author_name": "A",
+      "author_url": "https://www.google.com/maps/contrib/106983647145553071843/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIWhEOTergSHs5i2uQF7kFMGi41UE9H0kEYroiNkZCN9cH4=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 1,
+      "relative_time_description": "vor 3 Wochen",
       "text": "Ohne weiter auf die genauen Geschehnisse eingehen zu wollen kann ich sagen, dass ich geschockt darüber bin, was ich hier erlebt habe.\n\nDr Linz ist kein Arzt, dem man seine Gesundheit anvertrauen sollte. Wenn Sie echte Beschwerden haben und als hysterisch abgestempelt werden möchten, sind Sie hier leider richtig",
       "time": 1794344671,
       "translated": false
@@ -1830,11 +1866,11 @@
     }
   ],
   "rating": 4.4,
-  "reviewCount": 249,
+  "reviewCount": 250,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt"
   ],
-  "lastUpdated": "2026-11-28T13:52:45.603Z"
+  "lastUpdated": "2026-12-01T23:27:08.398Z"
 }

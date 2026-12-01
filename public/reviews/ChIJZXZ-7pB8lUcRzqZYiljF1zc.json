@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Armin Mayer",
+      "author_url": "https://www.google.com/maps/contrib/102116511803100963894/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKx7r0_PTe8qEn810FsaytN84sf5J00qfvQQ-V6TRlVqsffLQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Ich bin seit Jahren bei Dr. Steinmann in Behandlung und sehr zufrieden. Bei mir trat eine akute Situation ein, Dr. Steinmann hat sofort gehandelt, trotz vollem OP Kalender. Ich bin ihm sehr dankbar dafür. Auch sein Team ist sehr freundlich und zuvorkommend. Ich fühle mich gut aufgehoben.",
+      "time": 1796058588,
+      "translated": false
+    },
+    {
       "author_name": "Horst Schmitz",
       "author_url": "https://www.google.com/maps/contrib/113113065759812067324/reviews",
       "language": "de",
@@ -172,6 +184,16 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjW8lF0taTBZD8Edt1Pv-FjESGb1wzigfL9_WdOma4C27_zMxKY=s128-c0x00000000-cc-rp-mo-ba4",
       "rating": 5,
       "relative_time_description": "vor 3 Monaten",
+      "text": "",
+      "time": 1785700761,
+      "translated": false
+    },
+    {
+      "author_name": "Urlaub ist toll!",
+      "author_url": "https://www.google.com/maps/contrib/105431714385560027705/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjW8lF0taTBZD8Edt1Pv-FjESGb1wzigfL9_WdOma4C27_zMxKY=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 5,
+      "relative_time_description": "vor 4 Monaten",
       "text": "",
       "time": 1785700761,
       "translated": false
@@ -996,11 +1018,11 @@
     }
   ],
   "rating": 5,
-  "reviewCount": 83,
+  "reviewCount": 84,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Moderne Behandlungsmethoden werden professionell eingesetzt",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-11-28T13:52:54.786Z"
+  "lastUpdated": "2026-12-01T23:27:18.361Z"
 }

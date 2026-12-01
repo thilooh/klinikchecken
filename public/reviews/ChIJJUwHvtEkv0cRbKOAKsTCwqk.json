@@ -11,6 +11,16 @@
       "translated": false
     },
     {
+      "author_name": "Elke Budde",
+      "author_url": "https://www.google.com/maps/contrib/106998122518500851162/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUyWkwq20y8GHfhaVk_w3h5oBBBKpCETpEb1mRyIPtWXOYbBf6m=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 4,
+      "relative_time_description": "vor einer Woche",
+      "text": "",
+      "time": 1795339707,
+      "translated": false
+    },
+    {
       "author_name": "Heinz-Gerd Fischer",
       "author_url": "https://www.google.com/maps/contrib/116099626657692678983/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocL6uhD8YAIxVqn6D6Ev_BDrVWLLd8yXawu96RpeO3OuRaYHEw=s128-c0x00000000-cc-rp-mo",
@@ -126,6 +136,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUZbgw4xTUn2KVT8Z3DFXfIzltmU_qCtlbXklRflW14u4RZvOg=s128-c0x00000000-cc-rp-mo-ba3",
       "rating": 5,
       "relative_time_description": "vor 4 Wochen",
+      "text": "Herzlichen Dank an Frau Dr. Lorenz und das gesamte Team, die mich äußerst freundlich und fachkompetent behandelt haben. Ich war sehr zufrieden und empfehle die Praxis sehr gerne.",
+      "time": 1793382883,
+      "translated": false
+    },
+    {
+      "author_name": "Manolo Link freier Schriftsteller",
+      "author_url": "https://www.google.com/maps/contrib/105922606370450710840/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUZbgw4xTUn2KVT8Z3DFXfIzltmU_qCtlbXklRflW14u4RZvOg=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "vor einem Monat",
       "text": "Herzlichen Dank an Frau Dr. Lorenz und das gesamte Team, die mich äußerst freundlich und fachkompetent behandelt haben. Ich war sehr zufrieden und empfehle die Praxis sehr gerne.",
       "time": 1793382883,
       "translated": false
@@ -991,5 +1013,5 @@
   "rating": 4.8,
   "reviewCount": 84,
   "summary": [],
-  "lastUpdated": "2026-11-28T13:52:09.640Z"
+  "lastUpdated": "2026-12-01T23:26:29.106Z"
 }

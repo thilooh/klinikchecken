@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Sabine Herdam",
+      "author_url": "https://www.google.com/maps/contrib/109397114606884641313/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLEEfYTQ3u4GjTagAMp_CeSwxFFDOTBqHvjBq9igfLyVYN74u8=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Ich war das erste Mal in der Praxis: sehr nettes Praxis Team und ein sehr kompetenter Arzt, der mich gründlich untersucht hat. Ich fühlte mich die ganze Zeit sehr gut aufgehoben und ich kann die Praxis sehr empfehlen! Vielen Dank!",
+      "time": 1796118997,
+      "translated": false
+    },
+    {
       "author_name": "Stefanie Schmidt",
       "author_url": "https://www.google.com/maps/contrib/112515155242460361058/reviews",
       "language": "de",
@@ -56,6 +68,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVkczX21CQbXa3PUukmM-wzWE1k_RtKf4v24-qO6jZPCF27SW4=s128-c0x00000000-cc-rp-mo",
       "rating": 1,
       "relative_time_description": "vor 2 Wochen",
+      "text": "Es erfordert schon eine ausgesprochen schlechte Behandlung, um mich dazu zu bringen, meine Zeit für eine Google Bewertung zu opfern..\nMeine Frau und ich wurden selten so unfreundlich und respektlos behandelt wie in diesem Laden.\n\nAußerdem kann man vor Ort keinen Termin ausmachen. Man MUSS sich versuchen telefonisch zu melden. Das ist allerdings kaum möglich, da das Telefon einfach nur klingelt und das Personal mit den einfachsten Aufgaben komplett überfordert ist.\nDas lässt es dann auch die Patienten spüren ;)",
+      "time": 1794212005,
+      "translated": false
+    },
+    {
+      "author_name": "Jan",
+      "author_url": "https://www.google.com/maps/contrib/107081411613225946387/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVkczX21CQbXa3PUukmM-wzWE1k_RtKf4v24-qO6jZPCF27SW4=s128-c0x00000000-cc-rp-mo",
+      "rating": 1,
+      "relative_time_description": "vor 3 Wochen",
       "text": "Es erfordert schon eine ausgesprochen schlechte Behandlung, um mich dazu zu bringen, meine Zeit für eine Google Bewertung zu opfern..\nMeine Frau und ich wurden selten so unfreundlich und respektlos behandelt wie in diesem Laden.\n\nAußerdem kann man vor Ort keinen Termin ausmachen. Man MUSS sich versuchen telefonisch zu melden. Das ist allerdings kaum möglich, da das Telefon einfach nur klingelt und das Personal mit den einfachsten Aufgaben komplett überfordert ist.\nDas lässt es dann auch die Patienten spüren ;)",
       "time": 1794212005,
       "translated": false
@@ -976,11 +1000,11 @@
     }
   ],
   "rating": 4.1,
-  "reviewCount": 33,
+  "reviewCount": 34,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-11-28T13:52:52.987Z"
+  "lastUpdated": "2026-12-01T23:27:16.401Z"
 }

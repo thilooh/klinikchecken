@@ -1,6 +1,16 @@
 {
   "reviews": [
     {
+      "author_name": "Stefanie Janßen",
+      "author_url": "https://www.google.com/maps/contrib/106601950583027190968/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUTjAqGXb0Z9jVlXcXqV4UQrLWzsXWpYK-muBOA_jOpcjcz9CANVw=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796019435,
+      "translated": false
+    },
+    {
       "author_name": "Santoryu Sanzen Sekai",
       "author_url": "https://www.google.com/maps/contrib/100590028731909289242/reviews",
       "language": "de",
@@ -2204,11 +2214,11 @@
     }
   ],
   "rating": 4.4,
-  "reviewCount": 418,
+  "reviewCount": 419,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-11-28T13:52:40.614Z"
+  "lastUpdated": "2026-12-01T23:27:02.843Z"
 }

@@ -71,6 +71,18 @@
       "translated": false
     },
     {
+      "author_name": "Julia N",
+      "author_url": "https://www.google.com/maps/contrib/117132707539876754716/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWXBbL6Z6G7ChhGhMPDAgqUXKbpfXmd1TGKR-pDs9JFh3zV2P4y=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 3,
+      "relative_time_description": "vor 2 Wochen",
+      "text": "Sehr kompetenter Arzt, er hat mir mit der Creme für die Schuppenflechte sehr geholfen. Er ist etwas wortkarg, aber das stört nicht, wenn man geholfen bekommt.",
+      "time": 1794916663,
+      "translated": false
+    },
+    {
       "author_name": "BW Brazil Beauty Studio",
       "author_url": "https://www.google.com/maps/contrib/103309888946186219697/reviews",
       "language": "de",
@@ -102,6 +114,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVeVK4osR6TihR6oCQSKlvzyPZY7hJAnVUj843kg9dqEXScKtY=s128-c0x00000000-cc-rp-mo-ba2",
       "rating": 5,
       "relative_time_description": "vor 2 Wochen",
+      "text": "Toller Ort",
+      "time": 1794327368,
+      "translated": true
+    },
+    {
+      "author_name": "BW Brazil Beauty Studio",
+      "author_url": "https://www.google.com/maps/contrib/103309888946186219697/reviews",
+      "language": "de",
+      "original_language": "it",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVeVK4osR6TihR6oCQSKlvzyPZY7hJAnVUj843kg9dqEXScKtY=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "vor 3 Wochen",
       "text": "Toller Ort",
       "time": 1794327368,
       "translated": true
@@ -2070,5 +2094,5 @@
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-11-28T13:52:36.639Z"
+  "lastUpdated": "2026-12-01T23:26:58.467Z"
 }

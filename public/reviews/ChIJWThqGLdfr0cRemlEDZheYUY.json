@@ -1,6 +1,42 @@
 {
   "reviews": [
     {
+      "author_name": "Nicole Goeldner",
+      "author_url": "https://www.google.com/maps/contrib/115086129589364874373/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocL_LjSsnaZeRMxStELADKmo3xehUIYLN0imHrFIBtQ83Bmw7A=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Rundum top betreut! Ein riesiges Dankeschön an das komplette Team auf der Station, im Narkoseteam und im Aufwachraum. Alle waren unglaublich freundlich, einfühlsam und professionell, sodass mir sofort jede Aufregung genommen wurde. Besonders gefreut habe ich mich darüber, dass es meine erste Narkose war, bei der ich im Aufwachraum ein Wassereis bekommen habe – eine kleine Geste mit großer Wirkung! Absolute Empfehlung",
+      "time": 1796128680,
+      "translated": false
+    },
+    {
+      "author_name": "Rüdiger Thormeier",
+      "author_url": "https://www.google.com/maps/contrib/103547270766626995690/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKg1W9WjT7671c2k6CTnQNI-njXdLN3w0UvUvMOeeVE259ASw=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Es ist sehr angenehm auf der Station die Schwestern sind sehr freundlich und aufmerksam. Einfach ein tolles Team",
+      "time": 1796124390,
+      "translated": false
+    },
+    {
+      "author_name": "Jana B.",
+      "author_url": "https://www.google.com/maps/contrib/114176491178182055387/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLBJksV-N1lpY1UY80IViAanZlVbgbBnMIsoRSie-wtV9FkmA=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Ich war für eine Operation im MVZ im Altstadtquartier und bin rundum begeistert! Hier wird eindrucksvoll bewiesen, dass Gesundheitsökonomie auch anders funktionieren kann – nämlich mit Menschlichkeit, Empathie und höchster fachlicher Kompetenz.\n\nVon der Vorbereitung über den Eingriff bis hin zur Nachsorge war alles hervorragend organisiert und lief absolut reibungslos. Das gesamte Pflegepersonal war ausgesprochen freundlich, aufmerksam und einfühlsam. Auch mein behandelnder Arzt, Dr. Dalicho, überzeugte durch Kompetenz, Ruhe und Menschlichkeit.\n\nMan fühlt sich hier nicht einfach als Patient, sondern als Mensch wahrgenommen und bestens aufgehoben.\n\nEin großes Dankeschön an das gesamte Team! So sollte moderne Medizin sein. Eine absolute Empfehlung!",
+      "time": 1795947923,
+      "translated": false
+    },
+    {
       "author_name": "Antje Michaelis",
       "author_url": "https://www.google.com/maps/contrib/110263453987985170121/reviews",
       "language": "de",
@@ -2250,11 +2286,11 @@
     }
   ],
   "rating": 4.8,
-  "reviewCount": 550,
+  "reviewCount": 553,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Moderne Behandlungsmethoden werden professionell und sorgfältig eingesetzt",
     "Vereinzelt werden längere Wartezeiten erwähnt, Termine sind gut planbar"
   ],
-  "lastUpdated": "2026-11-28T13:52:22.361Z"
+  "lastUpdated": "2026-12-01T23:26:42.798Z"
 }

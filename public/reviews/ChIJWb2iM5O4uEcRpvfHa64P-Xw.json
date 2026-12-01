@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Joachim Redmann",
+      "author_url": "https://www.google.com/maps/contrib/114306048493772788018/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKXmM5OlCMjkBSbbQQ9N2LuAUsNsPbxFaCVE04ZBexOo9Kt6w=s128-c0x00000000-cc-rp-mo-ba5",
+      "rating": 4,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Keine lange Wartezeit mit Termin.",
+      "time": 1795987776,
+      "translated": false
+    },
+    {
       "author_name": "Andrea Heumueller",
       "author_url": "https://www.google.com/maps/contrib/108777598152048303436/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLJ3VkxcSBr1Pr346P4Pv94BwatUdLv0yt70U0SLEpRUZvAEg=s128-c0x00000000-cc-rp-mo-ba3",
@@ -36,6 +48,16 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIXngZd2xQG1ZtqVpgTI6oSE4fRQFtaJQ0SNfkUQ8QhbHr-eA=s128-c0x00000000-cc-rp-mo-ba3",
       "rating": 5,
       "relative_time_description": "vor einer Woche",
+      "text": "",
+      "time": 1794942894,
+      "translated": false
+    },
+    {
+      "author_name": "Manuela Ortiz",
+      "author_url": "https://www.google.com/maps/contrib/114583403644429992812/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIXngZd2xQG1ZtqVpgTI6oSE4fRQFtaJQ0SNfkUQ8QhbHr-eA=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "vor 2 Wochen",
       "text": "",
       "time": 1794942894,
       "translated": false
@@ -1608,11 +1630,11 @@
     }
   ],
   "rating": 4.6,
-  "reviewCount": 134,
+  "reviewCount": 135,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Moderne Behandlungsmethoden werden professionell und sorgfältig eingesetzt",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt"
   ],
-  "lastUpdated": "2026-11-28T13:52:27.655Z"
+  "lastUpdated": "2026-12-01T23:26:48.665Z"
 }

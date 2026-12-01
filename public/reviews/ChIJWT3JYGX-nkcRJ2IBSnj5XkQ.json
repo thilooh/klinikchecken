@@ -89,6 +89,18 @@
       "translated": false
     },
     {
+      "author_name": "El Dorado",
+      "author_url": "https://www.google.com/maps/contrib/106618539441832278071/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjX9dxrHFZem2dXNYFYSkpuM8ZdVQDPE6sL7-zJIlk9pzO2mR4E=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "vor 4 Wochen",
+      "text": "Sehr zufrieden.",
+      "time": 1793722959,
+      "translated": false
+    },
+    {
       "author_name": "YLDM",
       "author_url": "https://www.google.com/maps/contrib/100048068068639798197/reviews",
       "language": "de",
@@ -288,6 +300,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWqyDCvEKe8v5vc_8XTmciDtCmsXevvO_7SinjEpQR95vF3innY=s128-c0x00000000-cc-rp-mo-ba3",
       "rating": 5,
       "relative_time_description": "vor einem Monat",
+      "text": "Hat top funktioniert.\nTermin bzw. Uhrzeit ohne Warten eingehalten, top Empfehlung!",
+      "time": 1790948121,
+      "translated": false
+    },
+    {
+      "author_name": "Freddy Brauner",
+      "author_url": "https://www.google.com/maps/contrib/110237944386170286686/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWqyDCvEKe8v5vc_8XTmciDtCmsXevvO_7SinjEpQR95vF3innY=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "vor 2 Monaten",
       "text": "Hat top funktioniert.\nTermin bzw. Uhrzeit ohne Warten eingehalten, top Empfehlung!",
       "time": 1790948121,
       "translated": false
@@ -1268,5 +1292,5 @@
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-11-28T13:52:49.000Z"
+  "lastUpdated": "2026-12-01T23:27:12.101Z"
 }

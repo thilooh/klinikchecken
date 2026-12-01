@@ -1,6 +1,30 @@
 {
   "reviews": [
     {
+      "author_name": "Ellen Andre",
+      "author_url": "https://www.google.com/maps/contrib/108791811331785009608/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJbKu7rx6HNOqopthSyDWQRFXUq5HkiDT8hFiEuLRNaeZRxjA=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Ich habe schon seit Jahren versucht herauszufinden was mit meiner Haut ist und kein Arzt konnte mir helfen. Eva hat mir nicht nur innerhalb von Minuten mein Problem erklärt sondern auch noch mehrere Lösungen vorgeschlagen. Ich bin unglaublich froh und dankbar dass ich sie gefunden habe. Meine Akne zeigt schon deutliche Besserung nach nur 2 Wochen Behandlung!!🙏❤️DANKE EVA ISLAMIDOU",
+      "time": 1796060602,
+      "translated": false
+    },
+    {
+      "author_name": "Andrea Karanovic",
+      "author_url": "https://www.google.com/maps/contrib/115789439800206138940/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKt9i8jPertVdA2c6V4eCpo7q7d7ljrkDONCzwFaGMCup1_3A=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Ich bin nun schon seit circa drei Jahren als Patientin bei Frau Islamidou in Behandlung und rundum begeistert. Sie ist immer freundlich, zuvorkommend und fachlich auf dem allerhöchsten Niveau – egal um welches Anliegen es geht, sie findet sofort die richtige Lösung. Neben der erstklassigen Behandlung von Hautkrankheiten überzeugt sie auch im ästhetischen und regenerativen Bereich, etwa bei Exosomen-, PRP- oder Botox-Behandlungen, durch beeindruckende Ergebnisse. Auch als ich mit meiner Tochter dort war, wurden wir beide sehr herzlich und aufmerksam betreut. Dazu kommt eine angenehm ruhige und sehr saubere Praxis. Egal in welchem Bereich – sie ist wirklich eine der besten Hautärztinnen",
+      "time": 1795877027,
+      "translated": false
+    },
+    {
       "author_name": "Mohamad Sido",
       "author_url": "https://www.google.com/maps/contrib/114673593691256787246/reviews",
       "language": "de",
@@ -48,6 +72,16 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJji01mUxC1tiErOPAftwdT7kF9qWEvmj9tPVIJAnkz7lEUdQ=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor 3 Wochen",
+      "text": "",
+      "time": 1793600417,
+      "translated": false
+    },
+    {
+      "author_name": "Mathias Faiß",
+      "author_url": "https://www.google.com/maps/contrib/110630160984964689474/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJji01mUxC1tiErOPAftwdT7kF9qWEvmj9tPVIJAnkz7lEUdQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 4 Wochen",
       "text": "",
       "time": 1793600417,
       "translated": false
@@ -830,11 +864,11 @@
     }
   ],
   "rating": 4.8,
-  "reviewCount": 112,
+  "reviewCount": 114,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Moderne Behandlungsmethoden werden professionell eingesetzt",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt"
   ],
-  "lastUpdated": "2026-11-28T13:52:50.819Z"
+  "lastUpdated": "2026-12-01T23:27:14.105Z"
 }

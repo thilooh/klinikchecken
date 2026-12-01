@@ -1,6 +1,30 @@
 {
   "reviews": [
     {
+      "author_name": "Klaus Kurrek",
+      "author_url": "https://www.google.com/maps/contrib/101694574663091114163/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIAtlGzKg-BeNRMgz00fAZK8ORGZjXn61e5z4L6unH-fOXwoA=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Ich bin rundum begeistert von dieser Hautarztpraxis!  Das gesamte Praxisteam ist ausgesprochen nett, hilfsbereit und professionell. Man fühlt sich willkommen und bestens aufgehoben.\n\nDie Hautärztin selbst ist äußerst kompetent, einfühlsam und nimmt sich Zeit für ihre Patientinnen und Patienten.  Besonders schätze ich ihre freundliche Art, ihre Sorgfalt und die professionelle Behandlung. Hier fühlt man sich wirklich ernst genommen und gut betreut.\n\nEine Praxis, in der sowohl die medizinische Kompetenz als auch die menschliche Seite stimmen. Ein großes Lob und herzliches Dankeschön an die Ärztin und das gesamte Praxisteam.\n\nIch kann diese Praxis uneingeschränkt weiterempfehlen! ⭐⭐⭐⭐⭐",
+      "time": 1796057438,
+      "translated": false
+    },
+    {
+      "author_name": "Stefan Helpenstein",
+      "author_url": "https://www.google.com/maps/contrib/102864089325054114932/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLUtBTK7DTP_jBsvldHcvQTl9ytglllpOwI_l3QU2kiPn6Idg=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Ich war jetzt zweimal bei Frau Dr. Dith in Behandlung und kann nur positives berichten. Mit Termin keine Wartezeiten; prompte \"Bedienung\". Sehr nettes Team und gute, angenehme Kommunikation. Aufklärung und Nachsorge sorgfältig. Danke !",
+      "time": 1796039242,
+      "translated": false
+    },
+    {
       "author_name": "Тигра Полосатая",
       "author_url": "https://www.google.com/maps/contrib/106944357157872021992/reviews",
       "language": "de",
@@ -1832,11 +1856,11 @@
     }
   ],
   "rating": 4.6,
-  "reviewCount": 249,
+  "reviewCount": 251,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-11-28T13:52:26.061Z"
+  "lastUpdated": "2026-12-01T23:26:46.946Z"
 }

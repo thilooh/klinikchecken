@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Siglinde Kuderna",
+      "author_url": "https://www.google.com/maps/contrib/105673884544056697121/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKmhj7OP5S9X2Yih8EYx3wC3K5Bg9LwSt1AaRoVwa-KBnXacQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Herr Tesmann ist ein sehr kompetenter und freundlicher Arzt. Bei mir wurde eine endovenöse Lasertherapie durchgeführt, alles ist schmerzfrei und gut verlaufen. Das Hautzentrum kann ich sehr empfehlen",
+      "time": 1796132497,
+      "translated": false
+    },
+    {
       "author_name": "Hans-Jürgen",
       "author_url": "https://www.google.com/maps/contrib/114647622430801075638/reviews",
       "language": "de",
@@ -8,6 +20,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJ2Gobe7jYHSmOA0hdEiZNiUMo4c8-scuQKm7g0_0IE-BeWPQ=s128-c0x00000000-cc-rp-mo-ba3",
       "rating": 1,
       "relative_time_description": "in der letzten Woche",
+      "text": "Behandlung: Laserbehandlungsberatung.\n\n75 Euro Selbstzahlertermin für eine Laserbehandlungsberatung.\n\nEs wurde keine Beratung für die Laserbehandlung geliefert sondern nur eine allgemeine Hautuntersuchung.\n\nEs wurde nur eine Broschüre ausgegeben mit den Preisen und kurz darüber gespochen dass es Sinn macht. Nach dem Termin auf Anfrage zum Preis kam dann im Gegensatz zur Broschüre ein erhöhtes Angebot (ca Doppelt so hoch). Es gab im Anschluss auch kein Einvernehmen trotz mehrfachem Kontakt für eine weitere anschließende Kostenlose Beratung (kostenlos) um das Angebot zu besprechen. Ich hätte wieder 75 Euro zahlen müssen. Fazit: Leider sehr kundenunfreundlich, schade. Ich hab mich nun für eine andere Praxis entschieden aufgrund günstigerem Preis aber auch einer deutlich ausführlicheren Beratung.",
+      "time": 1795171877,
+      "translated": false
+    },
+    {
+      "author_name": "Hans-Jürgen",
+      "author_url": "https://www.google.com/maps/contrib/114647622430801075638/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJ2Gobe7jYHSmOA0hdEiZNiUMo4c8-scuQKm7g0_0IE-BeWPQ=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 1,
+      "relative_time_description": "vor einer Woche",
       "text": "Behandlung: Laserbehandlungsberatung.\n\n75 Euro Selbstzahlertermin für eine Laserbehandlungsberatung.\n\nEs wurde keine Beratung für die Laserbehandlung geliefert sondern nur eine allgemeine Hautuntersuchung.\n\nEs wurde nur eine Broschüre ausgegeben mit den Preisen und kurz darüber gespochen dass es Sinn macht. Nach dem Termin auf Anfrage zum Preis kam dann im Gegensatz zur Broschüre ein erhöhtes Angebot (ca Doppelt so hoch). Es gab im Anschluss auch kein Einvernehmen trotz mehrfachem Kontakt für eine weitere anschließende Kostenlose Beratung (kostenlos) um das Angebot zu besprechen. Ich hätte wieder 75 Euro zahlen müssen. Fazit: Leider sehr kundenunfreundlich, schade. Ich hab mich nun für eine andere Praxis entschieden aufgrund günstigerem Preis aber auch einer deutlich ausführlicheren Beratung.",
       "time": 1795171877,
       "translated": false
@@ -80,6 +104,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIl0iK4bDu3XB-qfPWEQAlnDq4GK5710VRwQWmIv_gTm-1g8g=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor einer Woche",
+      "text": "Gerne schreibe ich eine sehr gute Rezension!\nDr. Tesmann und sein Team arbeiten hocheffizient, professionell, fachlich kompetent und zudem noch sehr freundlich und empathisch.\nEs kann sich jeder glücklich schätzen, wenn er das Glück hat, einen Termin in dieser Praxis zu bekommen!",
+      "time": 1794918934,
+      "translated": false
+    },
+    {
+      "author_name": "Katrin",
+      "author_url": "https://www.google.com/maps/contrib/107750626673197243151/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIl0iK4bDu3XB-qfPWEQAlnDq4GK5710VRwQWmIv_gTm-1g8g=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 2 Wochen",
       "text": "Gerne schreibe ich eine sehr gute Rezension!\nDr. Tesmann und sein Team arbeiten hocheffizient, professionell, fachlich kompetent und zudem noch sehr freundlich und empathisch.\nEs kann sich jeder glücklich schätzen, wenn er das Glück hat, einen Termin in dieser Praxis zu bekommen!",
       "time": 1794918934,
       "translated": false
@@ -2052,7 +2088,7 @@
     }
   ],
   "rating": 4.8,
-  "reviewCount": 315,
+  "reviewCount": 317,
   "summary": [],
-  "lastUpdated": "2026-11-28T13:52:18.451Z"
+  "lastUpdated": "2026-12-01T23:26:38.389Z"
 }

@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Aaliyah Chamdine",
+      "author_url": "https://www.google.com/maps/contrib/116700081682419456035/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXMJQ-2cqRFHPcx4K8WsU9VJ82fwpEcS7shT72l_EzlpKpj18fS=s128-c0x00000000-cc-rp-mo",
+      "rating": 1,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Schrecklich schon am Telefon!!! Ich hab heute um 11:05 Uhr telefoniert und die erste Frage war „wollen sie nur die Gratis Op?!“ wie frech ist das? Kennt weder meine Geschichte noch mein Krankheitsbild Und redet so frech mit mir!!",
+      "time": 1796035038,
+      "translated": false
+    },
+    {
       "author_name": "Fateme H",
       "author_url": "https://www.google.com/maps/contrib/104672259638003090227/reviews",
       "language": "de",
@@ -941,8 +953,8 @@
       "translated": false
     }
   ],
-  "rating": 4.5,
-  "reviewCount": 79,
+  "rating": 4.4,
+  "reviewCount": 80,
   "summary": [],
-  "lastUpdated": "2026-11-28T13:52:16.070Z"
+  "lastUpdated": "2026-12-01T23:26:35.957Z"
 }

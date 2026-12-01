@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Mar Kleinert",
+      "author_url": "https://www.google.com/maps/contrib/100336283772367593346/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLh41XGI0fgK4aNKRRiZUVjDTtiP-Z1SrRs5tWb1L0R3cIOEQ=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Nochmals vielen Dank für die herzliche, sehr gute Betreuung vom gesamten Team und die einfühlsame und emphatische ärztliche Behandlung. Ich habe mich bei Ihnen sehr gut aufgehoben gefühlt.\nLiebe Grüße Marlies",
+      "time": 1796057823,
+      "translated": false
+    },
+    {
       "author_name": "Anette Begau",
       "author_url": "https://www.google.com/maps/contrib/104226138053706671199/reviews",
       "language": "de",
@@ -20,6 +32,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLfdSraEM8oxWT6cqktFgoVXxu7IAI5Q4LStyt0SrEw-AhbOD0=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "in der letzten Woche",
+      "text": "Vielen lieben Dank an Frau Dr. Christina Lemanczyk und dem Praxis Team für die tolle Behandlung! Ich habe mich sehr gut aufgehoben und bestens betreut gefühlt.",
+      "time": 1795426882,
+      "translated": false
+    },
+    {
+      "author_name": "lolo",
+      "author_url": "https://www.google.com/maps/contrib/117461887242345456749/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLfdSraEM8oxWT6cqktFgoVXxu7IAI5Q4LStyt0SrEw-AhbOD0=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
       "text": "Vielen lieben Dank an Frau Dr. Christina Lemanczyk und dem Praxis Team für die tolle Behandlung! Ich habe mich sehr gut aufgehoben und bestens betreut gefühlt.",
       "time": 1795426882,
       "translated": false
@@ -1034,11 +1058,11 @@
     }
   ],
   "rating": 4.7,
-  "reviewCount": 71,
+  "reviewCount": 72,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-11-28T13:52:35.022Z"
+  "lastUpdated": "2026-12-01T23:26:56.707Z"
 }

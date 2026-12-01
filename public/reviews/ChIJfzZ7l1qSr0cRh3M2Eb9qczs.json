@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Tino Krause",
+      "author_url": "https://www.google.com/maps/contrib/109763881390174041544/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJKLQ-txpLrV-dycQU8pOUbRTJkCnQxK9NDw0UcXTKRXBVDcA=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Eine der besten Praxen in denen ich bisher war. Telefonisch sehr gut erreichbar, immer hilfsbereit. Die Ärzte sind sehr kompetent und erklären ausführlich und gut. Ich habe nur die besten Erfahrungen hier gemacht.",
+      "time": 1796114283,
+      "translated": false
+    },
+    {
       "author_name": "Jenny Duwe",
       "author_url": "https://www.google.com/maps/contrib/110591513068056911460/reviews",
       "language": "de",
@@ -855,12 +867,12 @@
       "translated": false
     }
   ],
-  "rating": 4,
-  "reviewCount": 112,
+  "rating": 4.1,
+  "reviewCount": 113,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt"
   ],
-  "lastUpdated": "2026-11-28T13:52:51.476Z"
+  "lastUpdated": "2026-12-01T23:27:14.828Z"
 }
