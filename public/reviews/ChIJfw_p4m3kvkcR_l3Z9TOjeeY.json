@@ -37,6 +37,18 @@
       "translated": false
     },
     {
+      "author_name": "Edgar Allan Flow",
+      "author_url": "https://www.google.com/maps/contrib/111110364503415607875/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocL6TfHJSWwk59y8DTr9LPIh3QAxvu_hc9uTO0ruiJVuLaUY_Q=s128-c0x00000000-cc-rp-mo",
+      "rating": 1,
+      "relative_time_description": "vor 3 Wochen",
+      "text": "Leider ist keinerlei Erreichbarkeit gegeben: Bei mehreren Versuchen stand ich während der angegebenen Öffnungszeiten (die je nach Plattform leider auch noch unterschiedlich sind) vor verschlossener Tür. Telefonisch habe ich bisher noch nie jemanden erreicht: Festnetz wird ignoriert, die angegebene Mobilnummer ist nicht vergeben. Auf meine E-Mails habe ich keine Antwort erhalten. Für mich insgesamt leider sehr unzufriedenstellend.",
+      "time": 1794576209,
+      "translated": false
+    },
+    {
       "author_name": "Leo Wegner",
       "author_url": "https://www.google.com/maps/contrib/106093624838425762717/reviews",
       "language": "de",
@@ -316,6 +328,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocK_nLiESKtMGvJxaLyRTXMOBuxlg4flrA87N3sQyYK2uqc-Ww=s128-c0x00000000-cc-rp-mo",
       "rating": 4,
       "relative_time_description": "vor einem Monat",
+      "text": "Russischsprachiger Dermatologe.",
+      "time": 1791138624,
+      "translated": true
+    },
+    {
+      "author_name": "Oleg Luchnikov",
+      "author_url": "https://www.google.com/maps/contrib/106272529493716568939/reviews",
+      "language": "de",
+      "original_language": "ru",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocK_nLiESKtMGvJxaLyRTXMOBuxlg4flrA87N3sQyYK2uqc-Ww=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 4,
+      "relative_time_description": "vor 2 Monaten",
       "text": "Russischsprachiger Dermatologe.",
       "time": 1791138624,
       "translated": true
@@ -1798,5 +1822,5 @@
     "Moderne Behandlungsmethoden werden professionell und sorgfältig eingesetzt",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-01T23:26:44.591Z"
+  "lastUpdated": "2026-12-04T13:58:57.080Z"
 }

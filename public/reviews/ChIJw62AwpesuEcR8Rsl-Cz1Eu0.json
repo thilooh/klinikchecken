@@ -1,6 +1,16 @@
 {
   "reviews": [
     {
+      "author_name": "Anna N",
+      "author_url": "https://www.google.com/maps/contrib/111480149255098542308/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKaBQvHR0qzAQsN3vC4wrrhGX3l222dj_QijgMgcF3sv5YqQA=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796388042,
+      "translated": false
+    },
+    {
       "author_name": "Sven Beuster",
       "author_url": "https://www.google.com/maps/contrib/103508793846222997152/reviews",
       "language": "de",
@@ -1426,11 +1436,11 @@
     }
   ],
   "rating": 4.8,
-  "reviewCount": 108,
+  "reviewCount": 109,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt"
   ],
-  "lastUpdated": "2026-12-01T23:27:02.105Z"
+  "lastUpdated": "2026-12-04T13:59:13.694Z"
 }

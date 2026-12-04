@@ -1,6 +1,30 @@
 {
   "reviews": [
     {
+      "author_name": "R.M.",
+      "author_url": "https://www.google.com/maps/contrib/107127212075939976849/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocILkZWrcIr6oOincAMp6SsqmPeBmxaBNc_-a_Q_D2Jyes-lpZg=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "OP vor gut 3 Wochen von Hr. Dr. Scheffer. Vom ersten Termin an alles bestens. Sowohl das Team in der Praxis als auch im AOZ hervorragend, alle freundlich und hilfsbereit. Hr. Dr. Scheffer ist sehr kompetent, freundlich, hat eine ruhige Art, erklärt alles top. Ich würde jederzeit wieder hin.",
+      "time": 1796301364,
+      "translated": false
+    },
+    {
+      "author_name": "Jürgen Gerards",
+      "author_url": "https://www.google.com/maps/contrib/115115209463565891593/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLK2xSnF0H1jTTOVt8fGhGU6e-Fmj4dtzQ7l_uebn0s-L6_7g=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Super Behandlung durch Dr. Puschmann. Vielen Dank auch an das ganze Team für die tolle Betreuung!",
+      "time": 1796286269,
+      "translated": false
+    },
+    {
       "author_name": "sineeemnur",
       "author_url": "https://www.google.com/maps/contrib/112261779940926614013/reviews",
       "language": "de",
@@ -1246,11 +1270,11 @@
     }
   ],
   "rating": 4.2,
-  "reviewCount": 96,
+  "reviewCount": 98,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-01T23:26:45.108Z"
+  "lastUpdated": "2026-12-04T13:58:57.545Z"
 }

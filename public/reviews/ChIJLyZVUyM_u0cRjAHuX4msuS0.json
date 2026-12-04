@@ -1,11 +1,33 @@
 {
   "reviews": [
     {
+      "author_name": "Mike S.",
+      "author_url": "https://www.google.com/maps/contrib/100773983681727543889/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXcMGSKVc56rNCQaL8X1KA9t953qgVkyo3I5saz0I3TDguIxh9S=s128-c0x00000000-cc-rp-mo-ba5",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Für mich die erste Anlaufstelle, wenn man mit Venen beschwerden hat. Super freundlich und schnelle Termine (für einen Facharzt). Kann es wirklich nur empfehlen.\n\nViele grüße an das Liebe Team und eine schöne Weihnachtszeit😊",
+      "time": 1796204662,
+      "translated": false
+    },
+    {
       "author_name": "Andrea Kluge",
       "author_url": "https://www.google.com/maps/contrib/115855109626870674773/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocL6o1QjIsLI_lMzANHS9rbVm_lNM4kmbkpingkgxZJvA5AWHg=s128-c0x00000000-cc-rp-mo-ba2",
       "rating": 5,
       "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1795637863,
+      "translated": false
+    },
+    {
+      "author_name": "Andrea Kluge",
+      "author_url": "https://www.google.com/maps/contrib/115855109626870674773/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocL6o1QjIsLI_lMzANHS9rbVm_lNM4kmbkpingkgxZJvA5AWHg=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
       "text": "",
       "time": 1795637863,
       "translated": false
@@ -54,6 +76,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLb9nfsWVfVcdhvfY5XQ9Zx9gMBK6-iaR7N_gzweP7VzoCvMg=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor 3 Wochen",
+      "text": "Super Praxis,nette Schwestern und super Ärzte.Ich habe mich sehr wohl gefühlt,wird alles super erklärt und jede Frage beantwortet.Danke",
+      "time": 1793817414,
+      "translated": false
+    },
+    {
+      "author_name": "Heike Tittmar",
+      "author_url": "https://www.google.com/maps/contrib/109484830001553559981/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLb9nfsWVfVcdhvfY5XQ9Zx9gMBK6-iaR7N_gzweP7VzoCvMg=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 4 Wochen",
       "text": "Super Praxis,nette Schwestern und super Ärzte.Ich habe mich sehr wohl gefühlt,wird alles super erklärt und jede Frage beantwortet.Danke",
       "time": 1793817414,
       "translated": false
@@ -114,6 +148,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjV6rQIL4fRSVoXHV9gJwkZdc8I70qWJlBouikBQlK8oPVPAvy0v=s128-c0x00000000-cc-rp-mo",
       "rating": 2,
       "relative_time_description": "vor 4 Wochen",
+      "text": "Habe am 22. Oktober 2026 von meiner Hausärztin einen Überweisungsschein zwecks Abklärung über eine meiner Beinvenen bekommen. Als ich noch am selben Tag in der Praxis Sharaf anrief, war eine junge Dame am Apparat die sich wie ein Roboter anhörte, da sie sich auf keinen Dialog einließ, sondern nur Antworten auf ihre Fragen hören wollte. Sie bot mir einen Termin für den 4. August 2027 an, also 4 Quartale später. Da es auch in anderen Praxen keine Termine für dieses Jahr zu geben scheint, wo teilweise gar nicht erst ans Telefon gegangen wird, warte ich also diesen Termin ab und bin gespannt wie lange ich dann auf eine Behandlung würde warten müssen. Bis dahin vergebe ich 2 Sterne.",
+      "time": 1793619980,
+      "translated": false
+    },
+    {
+      "author_name": "Karin Böhm",
+      "author_url": "https://www.google.com/maps/contrib/113882937261575693179/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjV6rQIL4fRSVoXHV9gJwkZdc8I70qWJlBouikBQlK8oPVPAvy0v=s128-c0x00000000-cc-rp-mo",
+      "rating": 2,
+      "relative_time_description": "vor einem Monat",
       "text": "Habe am 22. Oktober 2026 von meiner Hausärztin einen Überweisungsschein zwecks Abklärung über eine meiner Beinvenen bekommen. Als ich noch am selben Tag in der Praxis Sharaf anrief, war eine junge Dame am Apparat die sich wie ein Roboter anhörte, da sie sich auf keinen Dialog einließ, sondern nur Antworten auf ihre Fragen hören wollte. Sie bot mir einen Termin für den 4. August 2027 an, also 4 Quartale später. Da es auch in anderen Praxen keine Termine für dieses Jahr zu geben scheint, wo teilweise gar nicht erst ans Telefon gegangen wird, warte ich also diesen Termin ab und bin gespannt wie lange ich dann auf eine Behandlung würde warten müssen. Bis dahin vergebe ich 2 Sterne.",
       "time": 1793619980,
       "translated": false
@@ -1372,11 +1418,11 @@
     }
   ],
   "rating": 4.8,
-  "reviewCount": 84,
+  "reviewCount": 85,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-01T23:26:59.497Z"
+  "lastUpdated": "2026-12-04T13:59:11.271Z"
 }

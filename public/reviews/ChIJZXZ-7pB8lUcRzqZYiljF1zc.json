@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Anna-Lena Gaab",
+      "author_url": "https://www.google.com/maps/contrib/111434665124250191843/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJZmp8PSqVNYEG1ionl833bV_F5X6XDai9AW7soSqMTuM0v1w=s128-c0x00000000-cc-rp-mo",
+      "rating": 1,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Die Mitarbeiterinnen am Empfang waren sehr freundlich und hilfsbereit. Auch bei der ursprünglichen Behandlung fühlte ich mich gut aufgehoben. Der weitere Verlauf war jedoch sehr enttäuschend. Ich erhielt unterschiedliche, widersprüchliche Aussagen, empfohlene Schritte wurden nicht wie vorgesehen umgesetzt und Zuständigkeiten waren häufig unklar. Besonders enttäuschend war mein letzter Termin bei der Kosmetikerin. Da die ursprüngliche Behandlung keinerlei Erfolg brachte und sich meine Beschwerden sogar verschlimmert haben, hatte ich bei diesem Zwischentermin Fragen zum weiteren Vorgehen und einer erneuten Behandlung. Statt Verständnis zu zeigen, reagierte sie zunehmend genervt und unfreundlich. Ich fühlte mich mit meinem Anliegen überhaupt nicht ernstgenommen. Im Rahmen dieses Termins wurde trotz mehrfacher Hinweise auf Schmerzen grob weiterbehandelt, bis der Termin schließlich, aufgrund des Gesprächs, abgebrochen wurde. Ich wurde letztlich ohne die Behandlung und mit stärkeren Beschwerden nach Hause geschickt.",
+      "time": 1796383767,
+      "translated": false
+    },
+    {
       "author_name": "Armin Mayer",
       "author_url": "https://www.google.com/maps/contrib/102116511803100963894/reviews",
       "language": "de",
@@ -44,6 +56,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocI-JbHiXtX2x38SEgWAYEdIS4-TEcNhMEOKSwV0sfv6kdya3g=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor 2 Wochen",
+      "text": "Ich bin seit seit Jahren bei Dr. Steinmann in Behandlung, fachlich sehr kompetent.\nIn der Rechnungsstellung kommt er mir ebenfalls entgegen( man kann mit Ihm darüber sprechen)🐶",
+      "time": 1794388126,
+      "translated": false
+    },
+    {
+      "author_name": "Horst Schmitz",
+      "author_url": "https://www.google.com/maps/contrib/113113065759812067324/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocI-JbHiXtX2x38SEgWAYEdIS4-TEcNhMEOKSwV0sfv6kdya3g=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 3 Wochen",
       "text": "Ich bin seit seit Jahren bei Dr. Steinmann in Behandlung, fachlich sehr kompetent.\nIn der Rechnungsstellung kommt er mir ebenfalls entgegen( man kann mit Ihm darüber sprechen)🐶",
       "time": 1794388126,
       "translated": false
@@ -1017,12 +1041,12 @@
       "translated": false
     }
   ],
-  "rating": 5,
-  "reviewCount": 84,
+  "rating": 4.9,
+  "reviewCount": 85,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Moderne Behandlungsmethoden werden professionell eingesetzt",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-01T23:27:18.361Z"
+  "lastUpdated": "2026-12-04T13:59:29.032Z"
 }

@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Franz Ost",
+      "author_url": "https://www.google.com/maps/contrib/116779455065745201241/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLR2mhg8q6_lXLij3oYLeeAt_hPxonqawCAyn0yXD9wfxJK2w=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Heute war meine Schwägerin.   Sabine H. bei Frau Ionna Gkata.\nTolle Praxis sauber clean.\nNette  freundliche Damen an der Annahme. Respekt\nDie Ärztin ist ein Vorbild von freundlichkeit.\nSehr nett und kompetent. Da fühlt man sich gut aufgehoben.\nWar das erste mal dort wurden 2 warzen weg geläsert.\nTop super. Werde diese Ärztin weiterempfehlen.\nDankeschön für ihre tolle Behandlung.\nSabine Hüttenhofer",
+      "time": 1796382780,
+      "translated": false
+    },
+    {
       "author_name": "panagiotis theofanidis",
       "author_url": "https://www.google.com/maps/contrib/116236083917077387870/reviews",
       "language": "de",
@@ -56,6 +68,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocK9zP6R8q53ejm7cDdtLaPIWNlQYsVBYjvmZYpGbALM46er=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor 3 Wochen",
+      "text": "Ich bin absolut begeistert von Frau Dr. Gkata und ihrem gesamten Praxisteam! Man fühlt sich hier vom ersten Moment an rundum wohl und gut aufgehoben.\nFrau Gkata ist eine unglaublich empathische, kompetente und zugewandte Ärztin, die sich wirklich Zeit für ihre Patienten nimmt, genau zuhört und alles verständlich erklärt. Vielen Dank!",
+      "time": 1793776158,
+      "translated": false
+    },
+    {
+      "author_name": "Kelly Mautner",
+      "author_url": "https://www.google.com/maps/contrib/113322099982770570686/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocK9zP6R8q53ejm7cDdtLaPIWNlQYsVBYjvmZYpGbALM46er=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor einem Monat",
       "text": "Ich bin absolut begeistert von Frau Dr. Gkata und ihrem gesamten Praxisteam! Man fühlt sich hier vom ersten Moment an rundum wohl und gut aufgehoben.\nFrau Gkata ist eine unglaublich empathische, kompetente und zugewandte Ärztin, die sich wirklich Zeit für ihre Patienten nimmt, genau zuhört und alles verständlich erklärt. Vielen Dank!",
       "time": 1793776158,
       "translated": false
@@ -1612,11 +1636,11 @@
     }
   ],
   "rating": 4.7,
-  "reviewCount": 166,
+  "reviewCount": 167,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Vereinzelt werden längere Wartezeiten erwähnt, Termine sind gut planbar",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt"
   ],
-  "lastUpdated": "2026-12-01T23:26:49.431Z"
+  "lastUpdated": "2026-12-04T13:59:01.930Z"
 }

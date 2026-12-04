@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "C C",
+      "author_url": "https://www.google.com/maps/contrib/112159004969876738266/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLm_izYzNnCHgb4A-DNFBW9vDDF78rBrS3-qWbDKhNZzEdobg=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 1,
+      "relative_time_description": "in der letzten Woche",
+      "text": "\"0\" Sterne sind leider nicht möglich. Zunächst musste ich Monate auf den Termin warten.  Dann ist Dr. Zucha unfreundlich und hat keine Zeit oder Lust dem Patienten zuzuhören. Das Lipödem hat er nicht untersucht sondern nur die Gefäße und haut noch den Spruch raus \" ich bin ja kein Phlebologe\". Warum wurde der Termin dann überhaupt gemacht?? Nachdem ich mehrfach darauf bestanden habe, dass ich dass Lypödem behandeln und evtl. später operieren lassen möchte, meinte er doch tatsächlich zu mir \" es würde mir wohl Spaß mich mehrfach operieren zu lassen\". Und das nachdem das Leiden seit 20 Jahren bei mir bekannt und diagnostiziert ist.\nMir fehlen die Worte für dieses Auftreten, daher lasse ich das mal so stehen.\nErstaunlicherweise ist die Praxis im Internet so verlinkt, dass sie immer wieder als Anlaufstelle für Lipödem angezeigt wird. Das scheint ein fataler Irrtum zu sein!!!",
+      "time": 1796212895,
+      "translated": false
+    },
+    {
       "author_name": "Kirsten Wurm",
       "author_url": "https://www.google.com/maps/contrib/105986710747338599967/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKm__zYv8QcDPPe1WFusyUgVMcycffK1uO7_Dk9u4pBFXCY9g=s128-c0x00000000-cc-rp-mo-ba2",
@@ -8,6 +20,18 @@
       "relative_time_description": "in der letzten Woche",
       "text": "",
       "time": 1795980806,
+      "translated": false
+    },
+    {
+      "author_name": "Suzan Baran",
+      "author_url": "https://www.google.com/maps/contrib/102592170448529554198/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLxatUpYfGUypqJcv8t_bwF9c4GJVI5NI-oH3FT4f2fWdY8yQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 1,
+      "relative_time_description": "vor einer Woche",
+      "text": "Ich war gemeinsam mit meiner Mutter in dieser Praxis und bin wirklich enttäuscht. Die Art und Weise, wie hier mit Patienten umgegangen wird, empfinde ich als äußerst unfreundlich und respektlos. Besonders eine der medizinischen Fachangestellten fiel durch unangebrachte Kommentare und einen sehr unangenehmen Umgangston auf. Auch der Arzt wirkte sehr unfreundlich und nahm sich nicht die Zeit, auf die Sorgen meiner Mutter einzugehen.\n\nVor allem, da in der Praxis kein erkennbarer Stress herrschte, ist ein solches Verhalten für mich absolut nicht nachvollziehbar. Gerade in einer Arztpraxis sollte ein respektvoller und empathischer Umgang selbstverständlich sein.\n\nWir werden diese Praxis definitiv nicht noch einmal aufsuchen. Ich kann sie aufgrund unserer Erfahrung keinesfalls weiterempfehlen.",
+      "time": 1795597236,
       "translated": false
     },
     {
@@ -1391,8 +1415,8 @@
       "translated": false
     }
   ],
-  "rating": 3.7,
-  "reviewCount": 134,
+  "rating": 3.6,
+  "reviewCount": 136,
   "summary": [],
-  "lastUpdated": "2026-12-01T23:26:32.766Z"
+  "lastUpdated": "2026-12-04T13:58:45.887Z"
 }

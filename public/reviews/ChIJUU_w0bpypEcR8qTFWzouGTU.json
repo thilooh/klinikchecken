@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Simone Hermes",
+      "author_url": "https://www.google.com/maps/contrib/104455002068145181758/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKgbn59CepdwhKhWU7y0vL71Eo_VRwXNTLO1JESb_nUJfNRZA=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Sehr zuvorkommendes Fachpersonal vom ersten Tag an, sehr gute Erläuterung der Fachärzte vor der OP. Liebevolle Betreuung vor, während und nach dem Eingriff. Entlassungsgespräch durch Dr. Hartmut Henkel mit Fragen die ausführlich beantwortet wurden. Ich kann das Venen - und OP Zentrum nur empfehlen.\nVielen herzlichen Dank⭐️⭐️⭐️⭐️⭐️",
+      "time": 1796223436,
+      "translated": false
+    },
+    {
       "author_name": "Mar Kleinert",
       "author_url": "https://www.google.com/maps/contrib/100336283772367593346/reviews",
       "language": "de",
@@ -46,6 +58,18 @@
       "relative_time_description": "vor einer Woche",
       "text": "Vielen lieben Dank an Frau Dr. Christina Lemanczyk und dem Praxis Team für die tolle Behandlung! Ich habe mich sehr gut aufgehoben und bestens betreut gefühlt.",
       "time": 1795426882,
+      "translated": false
+    },
+    {
+      "author_name": "Nick P",
+      "author_url": "https://www.google.com/maps/contrib/104037631634763268204/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJW6m_-akoXdBTklNczjVl4yxXqzNgp8UiWW4fpSwBowmUmQw=s128-c0x00000000-cc-rp-mo",
+      "rating": 1,
+      "relative_time_description": "vor 2 Wochen",
+      "text": "Das erste mal bat ich Ende Juni 2026 per E-Mail um einen Termin, nachdem ich von meiner Hausärztin eine Überweisung bekommen habe. Als Antwort bekam ich, dass aktuell keine Termin frei sind, und ich im September/Oktober wieder nachfragen solle.\n\nAnfang September bat ich erneut per E-Mail um einen Termin und erhielt als Antwort, dass sich die Terminplanung intern verzögert habe, so dass das System ab dem 15. Oktober 2026 für die offizielle Vergabe geöffnet werden kann. Ich brauche mich um nichts weiter kümmern, man melde sich ab dem 15. Oktober bei mir um einen Termin zu vereinbaren.\n\nNun warte ich auch am 9. November 2026 noch darauf, dass sich jemand zwecks Terminvereinbarung bei mir meldet. Auf eine weitere E-Mail, wann ich denn einen Termin erhalte, erhielt ich keine Antwort mehr.\n\nUpdate: Mittlerweile habe ich eine Antwort erhalten. In der hieß es nur lapidar, dass ich mich weiter in Geduld üben soll und neue Termine auf der Homepage veröffentlicht werden. Keine Rede mehr davon, dass man sich zwecks eines Termins mit mir in Verbindung setzt.",
+      "time": 1795155767,
       "translated": false
     },
     {
@@ -1058,11 +1082,11 @@
     }
   ],
   "rating": 4.7,
-  "reviewCount": 72,
+  "reviewCount": 73,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-01T23:26:56.707Z"
+  "lastUpdated": "2026-12-04T13:59:08.534Z"
 }

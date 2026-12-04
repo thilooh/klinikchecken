@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Susanne Harper",
+      "author_url": "https://www.google.com/maps/contrib/113137130040042547153/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKNAvNA8iUBYB3ZNI4iRFaBMzBC-lvzE69Rko4-RlC8luEBYQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 1,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Ich war heute zutiefst schockiert, wie der Chef mit seinen Mitarbeitern umgeht.\nVor aller Augen und Ohren haben diese einen Kollektivanschiss bekommen, der an Arroganz, Herabwürdigung, Abwertung und Schreckensherrschaft nicht zu überbieten ist. Ich war sprachlos. Wer so mit seinen Mitarbeitern sprich Menschen umgeht, hat mein Vertrauen verloren. Kompetenz hin oder her. Das war echt grenzwertig Herr Doktor. Eine Entschuldigung an Ihre Mitarbeiter wäre angebracht und wünschenswert.",
+      "time": 1796331326,
+      "translated": false
+    },
+    {
       "author_name": "klaus thole",
       "author_url": "https://www.google.com/maps/contrib/115827465584209427862/reviews",
       "language": "de",
@@ -8,6 +20,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUrtIYsOJNvjFnKEQCMgNBQUvF9mYHtO4SXUr0pj6H30Psb-mf23w=s128-c0x00000000-cc-rp-mo-ba4",
       "rating": 5,
       "relative_time_description": "in der letzten Woche",
+      "text": "Sehr termintreu und aus meiner Laienperspektive professionell.",
+      "time": 1795632467,
+      "translated": false
+    },
+    {
+      "author_name": "klaus thole",
+      "author_url": "https://www.google.com/maps/contrib/115827465584209427862/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUrtIYsOJNvjFnKEQCMgNBQUvF9mYHtO4SXUr0pj6H30Psb-mf23w=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
       "text": "Sehr termintreu und aus meiner Laienperspektive professionell.",
       "time": 1795632467,
       "translated": false
@@ -92,6 +116,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJfZXm96JslQgRfAtwaLv6dFMJSfBjUJ487pKrwlpoz-J8bmA=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor 3 Wochen",
+      "text": "Ich habe mich gestern am 4.11. ,einer Venen Op unterzogen . Alle waren sehr freundlich ,arbeiteten zielgerichtet , der Chef hat ein lustige Art an sich (mit seinen Sprüchen) . Habe keine Schmerzen , weder gestern ,noch heute bei der Kontrolluntersuchung bei  Frau Doktor 🐝 super nett 💐 tolles Ergebnis 👍🏿",
+      "time": 1793885783,
+      "translated": false
+    },
+    {
+      "author_name": "Regina Langenau",
+      "author_url": "https://www.google.com/maps/contrib/107529161811052469532/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJfZXm96JslQgRfAtwaLv6dFMJSfBjUJ487pKrwlpoz-J8bmA=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 4 Wochen",
       "text": "Ich habe mich gestern am 4.11. ,einer Venen Op unterzogen . Alle waren sehr freundlich ,arbeiteten zielgerichtet , der Chef hat ein lustige Art an sich (mit seinen Sprüchen) . Habe keine Schmerzen , weder gestern ,noch heute bei der Kontrolluntersuchung bei  Frau Doktor 🐝 super nett 💐 tolles Ergebnis 👍🏿",
       "time": 1793885783,
       "translated": false
@@ -1912,5 +1948,5 @@
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-01T23:27:11.858Z"
+  "lastUpdated": "2026-12-04T13:59:22.823Z"
 }

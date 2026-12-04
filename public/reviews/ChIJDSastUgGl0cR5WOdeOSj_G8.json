@@ -65,6 +65,18 @@
       "translated": false
     },
     {
+      "author_name": "Ali Jahan",
+      "author_url": "https://www.google.com/maps/contrib/111675730716974351026/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXenUG-1k0eRGblFha-tWX83Cae1xm8dPVIl5sXm_LeUmJW2Pw7=s128-c0x00000000-cc-rp-mo",
+      "rating": 1,
+      "relative_time_description": "vor 2 Wochen",
+      "text": "Keine Aufnahme neue Patienten",
+      "time": 1795098111,
+      "translated": false
+    },
+    {
       "author_name": "Max Schönfeld",
       "author_url": "https://www.google.com/maps/contrib/110621394678682670827/reviews",
       "language": "de",
@@ -2106,11 +2118,11 @@
     }
   ],
   "rating": 4.5,
-  "reviewCount": 252,
+  "reviewCount": 251,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-01T23:26:52.218Z"
+  "lastUpdated": "2026-12-04T13:59:04.430Z"
 }

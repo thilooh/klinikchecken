@@ -1,6 +1,16 @@
 {
   "reviews": [
     {
+      "author_name": "Petro Krivich",
+      "author_url": "https://www.google.com/maps/contrib/117555945686246592643/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjU__OCGHZoo-sxB1DDWo58Bi7u5I26eOCi51eLoFt4Tl7FtSSo=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796302175,
+      "translated": false
+    },
+    {
       "author_name": "Patrick Brouba",
       "author_url": "https://www.google.com/maps/contrib/117157722282951168521/reviews",
       "language": "de",
@@ -8,6 +18,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKWIIOXSBaPSXvxHFGDQuDZ0tLc_NUOe_KOMeqUjtDK18ZjFg=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "in der letzten Woche",
+      "text": "⭐⭐⭐⭐⭐\n\nIch bin rundum zufrieden und kann Dr. Abu Nasir uneingeschränkt weiterempfehlen! Meine Behandlung ist hervorragend verlaufen und ich bin mit dem Ergebnis mehr als zufrieden. Vom ersten Gespräch über die Behandlung bis zur Nachsorge habe ich mich jederzeit bestens aufgehoben und professionell betreut gefühlt. Sehr freundlicher Umgang, kompetente Beratung und eine Behandlung, bei der man merkt, dass man in guten Händen ist.\n\nVielen Dank an Dr. Abu Nasir und das gesamte Team! Absolute 5 Sterne und eine klare Empfehlung!",
+      "time": 1795602103,
+      "translated": false
+    },
+    {
+      "author_name": "Patrick Brouba",
+      "author_url": "https://www.google.com/maps/contrib/117157722282951168521/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKWIIOXSBaPSXvxHFGDQuDZ0tLc_NUOe_KOMeqUjtDK18ZjFg=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
       "text": "⭐⭐⭐⭐⭐\n\nIch bin rundum zufrieden und kann Dr. Abu Nasir uneingeschränkt weiterempfehlen! Meine Behandlung ist hervorragend verlaufen und ich bin mit dem Ergebnis mehr als zufrieden. Vom ersten Gespräch über die Behandlung bis zur Nachsorge habe ich mich jederzeit bestens aufgehoben und professionell betreut gefühlt. Sehr freundlicher Umgang, kompetente Beratung und eine Behandlung, bei der man merkt, dass man in guten Händen ist.\n\nVielen Dank an Dr. Abu Nasir und das gesamte Team! Absolute 5 Sterne und eine klare Empfehlung!",
       "time": 1795602103,
       "translated": false
@@ -1794,11 +1816,11 @@
     }
   ],
   "rating": 4.5,
-  "reviewCount": 85,
+  "reviewCount": 86,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt"
   ],
-  "lastUpdated": "2026-12-01T23:27:09.156Z"
+  "lastUpdated": "2026-12-04T13:59:20.274Z"
 }

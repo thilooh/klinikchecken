@@ -1,6 +1,30 @@
 {
   "reviews": [
     {
+      "author_name": "Madalena Azevedo",
+      "author_url": "https://www.google.com/maps/contrib/116984427937871501752/reviews",
+      "language": "de",
+      "original_language": "en",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVLVrcZALGxlB98n0ww8qEFfCxSH38R97zPPmBGXeZ5_27CNXB_zQ=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Spitze",
+      "time": 1796372574,
+      "translated": true
+    },
+    {
+      "author_name": "Andrea Seekircher",
+      "author_url": "https://www.google.com/maps/contrib/113504605162742664660/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJqJGO_8J4BazYPXEQKN_iBtLjHAyoz19wKKcU6x0NAaaZsPw=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Ich hatte heute dort einen Termin, wegen meinem weißen Hautkrebs. Es wurden Proben genommen. Es war ganz toll, wie man dort behandelt und versorgt wird, diese Praxis ist nur zu empfehlen. Einfach toll sind die alle.",
+      "time": 1796315529,
+      "translated": false
+    },
+    {
       "author_name": "Roman Burghartz",
       "author_url": "https://www.google.com/maps/contrib/117824258527345079391/reviews",
       "language": "de",
@@ -2144,11 +2168,11 @@
     }
   ],
   "rating": 4.9,
-  "reviewCount": 362,
+  "reviewCount": 364,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Vereinzelt werden längere Wartezeiten erwähnt",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt"
   ],
-  "lastUpdated": "2026-12-01T23:27:11.598Z"
+  "lastUpdated": "2026-12-04T13:59:22.561Z"
 }

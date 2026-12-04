@@ -1,6 +1,30 @@
 {
   "reviews": [
     {
+      "author_name": "Kurt Epperlein",
+      "author_url": "https://www.google.com/maps/contrib/100369686288790151784/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocI_2KjvCDFvFfiqK_e2rrzdGOxkcUXSqlkUUO12jc53IIOeOQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Frau Dr Larissa Schaffert-Stone ist eine sehr kompetente, freundliche Ärztin, die Fragen verständlich und geduldig beantwortet. Eine tolle Bereicherung des Praxis Teams.",
+      "time": 1796299084,
+      "translated": false
+    },
+    {
+      "author_name": "Adrian Koch",
+      "author_url": "https://www.google.com/maps/contrib/100940192766514783055/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocI55qWjerGWZ9gerK2rRBkfl3nvyEJsvEDC2VXk5yFa3Y3Ydg=s128-c0x00000000-cc-rp-mo",
+      "rating": 1,
+      "relative_time_description": "in der letzten Woche",
+      "text": "SozialMedia Praxis.\nLive Stream auf TikTok vom Empfang aus.\nProst Mahlzeit!\nVermute wohl die sind deutlich unterbezahlt und müssen ihr Gehalt aufbessern. Das sowas dann vom Arzt geduldet wird….",
+      "time": 1796281867,
+      "translated": false
+    },
+    {
       "author_name": "Shawn Boynton",
       "author_url": "https://www.google.com/maps/contrib/107597943311800557007/reviews",
       "language": "de",
@@ -25,6 +49,18 @@
       "translated": false
     },
     {
+      "author_name": "R. Urban",
+      "author_url": "https://www.google.com/maps/contrib/117828157859082682752/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKLC6-tnvmpljGlhNIJxiAGUWQH-f8wki7CsNHPm_xeMTpuDA=s128-c0x00000000-cc-rp-mo",
+      "rating": 1,
+      "relative_time_description": "vor einer Woche",
+      "text": "Ich habe im August 2026 für den 24.11. einen Termin online gebucht. Zweimal wurde dieser Termin online abgesagt. Von uns allerdings nicht. Ich hatte Glück und konnte den Termin gleich wieder buchen. Trotzdem habe ich per Mail nachgefragt, ob der Termin eingetragen ist. Ich erhielt die Information, dass der Termin für den 24.11. um 14:00 Uhr eingetragen ist und es sich wahrscheinlich um einen Systemfehler gehandelt hat. Gestern erhielt ich sogar die Terminerinnerung. Heute weist man uns in der Praxis ab. Man würde keine Neukunden annehmen.... Das ist echt eine Frechheit.",
+      "time": 1795579471,
+      "translated": false
+    },
+    {
       "author_name": "D “SH-SH”",
       "author_url": "https://www.google.com/maps/contrib/102072202600121066698/reviews",
       "language": "de",
@@ -32,6 +68,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJmVzlRijq5S8T3dw1lq1Vxwn3mKw4JkBl2AKLqEhgMOwxFsA=s128-c0x00000000-cc-rp-mo",
       "rating": 1,
       "relative_time_description": "in der letzten Woche",
+      "text": "Kontrolle, Einhaltung und Durchsetzung des Schutzes der Daten der Patienten wurde während meines Besuches nicht eingehalten. Zusätzlich scheinen die Mitarbeiter sehr schlecht geschult zu sein.",
+      "time": 1795572828,
+      "translated": false
+    },
+    {
+      "author_name": "D “SH-SH”",
+      "author_url": "https://www.google.com/maps/contrib/102072202600121066698/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJmVzlRijq5S8T3dw1lq1Vxwn3mKw4JkBl2AKLqEhgMOwxFsA=s128-c0x00000000-cc-rp-mo",
+      "rating": 1,
+      "relative_time_description": "vor einer Woche",
       "text": "Kontrolle, Einhaltung und Durchsetzung des Schutzes der Daten der Patienten wurde während meines Besuches nicht eingehalten. Zusätzlich scheinen die Mitarbeiter sehr schlecht geschult zu sein.",
       "time": 1795572828,
       "translated": false
@@ -1790,11 +1838,11 @@
     }
   ],
   "rating": 4.4,
-  "reviewCount": 297,
+  "reviewCount": 296,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Vereinzelt werden längere Wartezeiten erwähnt, Termine sind gut planbar"
   ],
-  "lastUpdated": "2026-12-01T23:26:52.711Z"
+  "lastUpdated": "2026-12-04T13:59:04.921Z"
 }

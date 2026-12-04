@@ -9259,7 +9259,7 @@ export const clinics: Clinic[] = [
     ratenzahlung: false,
     parking: false,
     certified: true,
-    media: { logo: '/images/clinic-156/logo.svg', streetview: '/images/clinic-156/streetview.webp', map: '/images/clinic-156/map.webp' },
+    media: { logo: '/images/clinic-156/logo.png', streetview: '/images/clinic-156/streetview.webp', map: '/images/clinic-156/map.webp' },
     photoCount: 3,
     lastInquiry: 'vor 30 Min.',
     featured: false,

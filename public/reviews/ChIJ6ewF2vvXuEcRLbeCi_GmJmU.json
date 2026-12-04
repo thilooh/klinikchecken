@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Lina Sinning",
+      "author_url": "https://www.google.com/maps/contrib/112891135833304829923/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjV_G-GFy4rOWnPjmzKmCSRXrcS_mU1Kk8jIbxz0W9yTVWPOR90=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Eine rundum großartige Hautärztin! Sie leistet perfekte Arbeit, ist fachlich absolut professionell und dabei unglaublich sympathisch und empathisch. Man fühlt sich bei ihr sofort bestens aufgehoben. Uneingeschränkte Empfehlung!",
+      "time": 1796295262,
+      "translated": false
+    },
+    {
       "author_name": "Klaus Kurrek",
       "author_url": "https://www.google.com/maps/contrib/101694574663091114163/reviews",
       "language": "de",
@@ -37,6 +49,18 @@
       "translated": false
     },
     {
+      "author_name": "Тигра Полосатая",
+      "author_url": "https://www.google.com/maps/contrib/106944357157872021992/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXSFsI8LaRTaNOaOHBgEdc6CVb8iNbDAYTySI7ALhvgOl21-xq9=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
+      "text": "Ich bedanke mich sehr bei Frau Doktor und bei alle Mädell die da arbeiten für schnelle Hilfe. Alle sind nett, freundlich und sehr professionel. Ich empfehle diese Ärztin und ihre Praxis.",
+      "time": 1795691637,
+      "translated": false
+    },
+    {
       "author_name": "clarissa Attanasio",
       "author_url": "https://www.google.com/maps/contrib/107578072886870642116/reviews",
       "language": "de",
@@ -56,6 +80,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKuvEYGC1AjDVhDsHN7uNV2HjmYPlqOZ60Pp3iAa0oMmmDsPg=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor einer Woche",
+      "text": "Ich bin sehr zufrieden mit der Behandlung und Betreuung in dieser Hautarztpraxis. Vor zwei Wochen wurde bei mir ein Melanom entdeckt und anschließend entfernt. Vom ersten Moment an habe ich mich sehr gut aufgehoben und wohlgefühlt.\n\nDer Arzt hat alles sehr professionell, sorgfältig und verständlich durchgeführt. Auch das gesamte Team war freundlich und einfühlsam.\n\nGerade bei einer solchen Diagnose ist es besonders wichtig, Vertrauen zu haben und sich gut betreut zu fühlen. Dafür möchte ich mich ganz herzlich bedanken.\n\nIch kann diese Praxis uneingeschränkt weiterempfehlen!",
+      "time": 1795157553,
+      "translated": false
+    },
+    {
+      "author_name": "clarissa Attanasio",
+      "author_url": "https://www.google.com/maps/contrib/107578072886870642116/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKuvEYGC1AjDVhDsHN7uNV2HjmYPlqOZ60Pp3iAa0oMmmDsPg=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 2 Wochen",
       "text": "Ich bin sehr zufrieden mit der Behandlung und Betreuung in dieser Hautarztpraxis. Vor zwei Wochen wurde bei mir ein Melanom entdeckt und anschließend entfernt. Vom ersten Moment an habe ich mich sehr gut aufgehoben und wohlgefühlt.\n\nDer Arzt hat alles sehr professionell, sorgfältig und verständlich durchgeführt. Auch das gesamte Team war freundlich und einfühlsam.\n\nGerade bei einer solchen Diagnose ist es besonders wichtig, Vertrauen zu haben und sich gut betreut zu fühlen. Dafür möchte ich mich ganz herzlich bedanken.\n\nIch kann diese Praxis uneingeschränkt weiterempfehlen!",
       "time": 1795157553,
       "translated": false
@@ -1856,11 +1892,11 @@
     }
   ],
   "rating": 4.6,
-  "reviewCount": 251,
+  "reviewCount": 252,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-01T23:26:46.946Z"
+  "lastUpdated": "2026-12-04T13:58:59.224Z"
 }

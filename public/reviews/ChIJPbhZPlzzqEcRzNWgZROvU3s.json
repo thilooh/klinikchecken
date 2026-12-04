@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Franzi Fe",
+      "author_url": "https://www.google.com/maps/contrib/117823499432314450096/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjU8EmIi9H8QPJWby3Liwg2Iqn3xS6d9X_MLpjQcitJEnOZSOk8=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Liebe einfach alles! Frau Dr. Last ist sehr professionell und kompetent. Gebe mich immer voller Vertrauen in ihre Hände.",
+      "time": 1796389325,
+      "translated": false
+    },
+    {
       "author_name": "Jessica Witt",
       "author_url": "https://www.google.com/maps/contrib/115819626294939836959/reviews",
       "language": "de",
@@ -1808,11 +1820,11 @@
     }
   ],
   "rating": 4.9,
-  "reviewCount": 151,
+  "reviewCount": 152,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-01T23:26:57.705Z"
+  "lastUpdated": "2026-12-04T13:59:09.497Z"
 }

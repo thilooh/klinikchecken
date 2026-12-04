@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Kira Stedronsky",
+      "author_url": "https://www.google.com/maps/contrib/110426912141832535397/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLt3-d65zu6GCKQTtVG9rwC4leGGiu-DlNeV20szoDwpiE5iQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Ich habe mich bei KÖ-Aesthetics für eine Brustvergrößerung mit B light Implantaten und gleichzeitiger Bruststraffung entschieden. Ich kann heute sagen, dass ich mit meiner Entscheidung wirklich glücklich bin.\n\nVon Anfang an habe ich mich gut aufgehoben und ernst genommen gefühlt. Die Beratung war ausführlich und ehrlich, und ich hatte jederzeit das Gefühl, dass auf meine Wünsche und Vorstellungen eingegangen wird.\n\nEin ganz besonderes Dankeschön gilt Dr. Massud Hosseini. Ich habe mich bei ihm fachlich und menschlich sehr gut aufgehoben gefühlt. Auch das gesamte Team war immer freundlich, herzlich und hilfsbereit.\n\nGerade nach einer Operation ist es schön, zu wissen, dass man nicht einfach nur eine Patientin ist, sondern dass sich gekümmert wird.\n\nMittlerweile bin ich mit dem Ergebnis sehr glücklich. Es ist genau das, was ich mir gewünscht habe, und ich würde mich jederzeit wieder dafür entscheiden.\n\nVielen Dank an Dr. Hosseini und das gesamte Team von KÖ-Aesthetics für die tolle Betreuung und das schöne Ergebnis! ❤️\n\nIch kann die Praxis aus meiner persönlichen Erfahrung wirklich weiterempfehlen.",
+      "time": 1796311284,
+      "translated": false
+    },
+    {
       "author_name": "Christian Lamberti",
       "author_url": "https://www.google.com/maps/contrib/115457550594267005966/reviews",
       "language": "de",
@@ -44,6 +56,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIDpR4L7GYGjp_LnLPAHjy9iSKuzFJrmAPc1ef5W5XJjb6iog=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor einer Woche",
+      "text": "Ich war mit der Beratung durch Herrn Prof. Dr. Matthias zu Schwarzburg sehr zufrieden. Er hat mir alles ausführlich, verständlich und sehr freundlich erklärt. Auf alle meine Fragen ist er in Ruhe eingegangen und hat sich ausreichend Zeit genommen. Ich habe mich sehr gut beraten und aufgehoben gefühlt. Absolut empfehlenswert! Vielen Dank für die kompetente und ausführliche Beratung.",
+      "time": 1795097642,
+      "translated": false
+    },
+    {
+      "author_name": "Joni M",
+      "author_url": "https://www.google.com/maps/contrib/113379053504560220053/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIDpR4L7GYGjp_LnLPAHjy9iSKuzFJrmAPc1ef5W5XJjb6iog=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 2 Wochen",
       "text": "Ich war mit der Beratung durch Herrn Prof. Dr. Matthias zu Schwarzburg sehr zufrieden. Er hat mir alles ausführlich, verständlich und sehr freundlich erklärt. Auf alle meine Fragen ist er in Ruhe eingegangen und hat sich ausreichend Zeit genommen. Ich habe mich sehr gut beraten und aufgehoben gefühlt. Absolut empfehlenswert! Vielen Dank für die kompetente und ausführliche Beratung.",
       "time": 1795097642,
       "translated": false
@@ -68,6 +92,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWCQoB4695Cr4iVW3O3f0bU95RRtHcwq_Gx_4RnFioCQ8XwetwB=s128-c0x00000000-cc-rp-mo-ba2",
       "rating": 5,
       "relative_time_description": "vor einer Woche",
+      "text": "Vom ersten Beratungstermin über das Vorgespräch die OP ist alles super gelaufen, sehr nettes und zuvorkommendes Personal am Empfang, sowie über meinen Behandelnden Arzt und das OP Team kann ich nur positives berichten und die Klinik weiter empfehlen.",
+      "time": 1795075882,
+      "translated": false
+    },
+    {
+      "author_name": "Daniela Heinrichs",
+      "author_url": "https://www.google.com/maps/contrib/118199209442777639038/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWCQoB4695Cr4iVW3O3f0bU95RRtHcwq_Gx_4RnFioCQ8XwetwB=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "vor 2 Wochen",
       "text": "Vom ersten Beratungstermin über das Vorgespräch die OP ist alles super gelaufen, sehr nettes und zuvorkommendes Personal am Empfang, sowie über meinen Behandelnden Arzt und das OP Team kann ich nur positives berichten und die Klinik weiter empfehlen.",
       "time": 1795075882,
       "translated": false
@@ -2103,7 +2139,7 @@
     }
   ],
   "rating": 4.8,
-  "reviewCount": 403,
+  "reviewCount": 404,
   "summary": [],
-  "lastUpdated": "2026-12-01T23:26:30.368Z"
+  "lastUpdated": "2026-12-04T13:58:43.492Z"
 }

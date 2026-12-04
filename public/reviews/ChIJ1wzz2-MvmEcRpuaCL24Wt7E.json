@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Katrin Gerber",
+      "author_url": "https://www.google.com/maps/contrib/116254477462224857570/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKFVRBvenh9JgwsXyDb7scd6_DSBrTfNyZuQ5qQLLQJeHLzJw=s128-c0x00000000-cc-rp-mo",
+      "rating": 1,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Unorganisierte Praxis, nicht einmal telefonisch erreichbar, Website online eine Katastrophe kannst nicht einmal Behandlungen anklicken steht nichts zur Verfügüng wirst auch noch von den Helferinnen blöd angemacht das man doch bitte verstehen soll was da steht dass Neupatienten in einem halben Jahr erst Termine zur Verfügung stehen obwohl da klar und deutlich stand NEUPATIENT!",
+      "time": 1796205191,
+      "translated": false
+    },
+    {
       "author_name": "Karl-Heinz Sammet",
       "author_url": "https://www.google.com/maps/contrib/107754802187554927068/reviews",
       "language": "de",
@@ -64,6 +76,16 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUFt2xL959AstDIEIVPnnN7QuC_KY7wnTywU6JzC97UDhZ-D8U=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor einer Woche",
+      "text": "",
+      "time": 1795163359,
+      "translated": false
+    },
+    {
+      "author_name": "Gelu Emilian Cirstea",
+      "author_url": "https://www.google.com/maps/contrib/118128125470897113002/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUFt2xL959AstDIEIVPnnN7QuC_KY7wnTywU6JzC97UDhZ-D8U=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 2 Wochen",
       "text": "",
       "time": 1795163359,
       "translated": false
@@ -100,6 +122,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKjTAO5c2vV5eI0b0mRw6dW43x0lTUTDQEMbibv-YEqjHz64A=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor 2 Wochen",
+      "text": "Gute Arzt und freundliche Team,\nKann nur weiterempfehlen.",
+      "time": 1794390369,
+      "translated": false
+    },
+    {
+      "author_name": "Goran Lukic",
+      "author_url": "https://www.google.com/maps/contrib/114002668426559964106/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKjTAO5c2vV5eI0b0mRw6dW43x0lTUTDQEMbibv-YEqjHz64A=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 3 Wochen",
       "text": "Gute Arzt und freundliche Team,\nKann nur weiterempfehlen.",
       "time": 1794390369,
       "translated": false
@@ -1560,11 +1594,11 @@
     }
   ],
   "rating": 3.8,
-  "reviewCount": 104,
+  "reviewCount": 105,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-01T23:27:12.844Z"
+  "lastUpdated": "2026-12-04T13:59:23.750Z"
 }

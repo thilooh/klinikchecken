@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Lieselotte Bayer",
+      "author_url": "https://www.google.com/maps/contrib/107250404769874719785/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLcg67yJP-P6ZfO1pUzt---tl5Vai1gbVFPQXNRgB4UXx94iQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Tolle Praxis ! Man fühlt sich sofort gut aufgehoben.\nFrau Dr. Haut und ihr Team absolut freundlich und kompetent.",
+      "time": 1796296474,
+      "translated": false
+    },
+    {
       "author_name": "Ralf Soehner",
       "author_url": "https://www.google.com/maps/contrib/109061185462553300329/reviews",
       "language": "de",
@@ -108,6 +120,16 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJYn1gOVnN3tP9Gg-dW7rjRuEM9ngSz_tVaDWz2yvs1y4PcUg=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor 3 Wochen",
+      "text": "",
+      "time": 1793893180,
+      "translated": false
+    },
+    {
+      "author_name": "mario Bütow",
+      "author_url": "https://www.google.com/maps/contrib/117696100146591586284/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJYn1gOVnN3tP9Gg-dW7rjRuEM9ngSz_tVaDWz2yvs1y4PcUg=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 4 Wochen",
       "text": "",
       "time": 1793893180,
       "translated": false
@@ -1872,11 +1894,11 @@
     }
   ],
   "rating": 5,
-  "reviewCount": 101,
+  "reviewCount": 102,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Moderne Behandlungsmethoden werden professionell eingesetzt",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt"
   ],
-  "lastUpdated": "2026-12-01T23:27:22.048Z"
+  "lastUpdated": "2026-12-04T13:59:32.448Z"
 }

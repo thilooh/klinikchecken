@@ -1,6 +1,28 @@
 {
   "reviews": [
     {
+      "author_name": "Jürgen Baade",
+      "author_url": "https://www.google.com/maps/contrib/112003455776797402519/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocK2pWqcnJCskDGmec9mVHyORmtxwVnwXjvYAswak3JTXPRimQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796322551,
+      "translated": false
+    },
+    {
+      "author_name": "Martin Müller",
+      "author_url": "https://www.google.com/maps/contrib/116053155559124168968/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVhqIWNReu7usu95AuY2GuehGSsbmTdMyKG7e90RpzYfnvuEw=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Kompetente Praxis, tolles Team. Bin überaus zufrieden",
+      "time": 1796300289,
+      "translated": false
+    },
+    {
       "author_name": "Werner Drichelt",
       "author_url": "https://www.google.com/maps/contrib/104600121696325066827/reviews",
       "language": "de",
@@ -37,6 +59,18 @@
       "translated": false
     },
     {
+      "author_name": "Angela Krüger",
+      "author_url": "https://www.google.com/maps/contrib/105218438365410494121/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJq5yxyfQm7C-hGXcOVuY9yZPmZl0Hs6lAJm5GY1dVU0LHXwmB2=s128-c0x00000000-cc-rp-mo",
+      "rating": 4,
+      "relative_time_description": "vor 2 Wochen",
+      "text": "Ich fühle mich dort gut aufgehoben.",
+      "time": 1795026752,
+      "translated": false
+    },
+    {
       "author_name": "Sabine Sabine",
       "author_url": "https://www.google.com/maps/contrib/113722965663360647075/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLNHBo2axzQNYlIBDE4-uUXx4rhYfs1Bv2aV37nC9A0gtqbmQ=s128-c0x00000000-cc-rp-mo",
@@ -62,6 +96,16 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLNHBo2axzQNYlIBDE4-uUXx4rhYfs1Bv2aV37nC9A0gtqbmQ=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor 2 Wochen",
+      "text": "",
+      "time": 1794517869,
+      "translated": false
+    },
+    {
+      "author_name": "Sabine Sabine",
+      "author_url": "https://www.google.com/maps/contrib/113722965663360647075/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLNHBo2axzQNYlIBDE4-uUXx4rhYfs1Bv2aV37nC9A0gtqbmQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 3 Wochen",
       "text": "",
       "time": 1794517869,
       "translated": false
@@ -1766,11 +1810,11 @@
     }
   ],
   "rating": 4.3,
-  "reviewCount": 154,
+  "reviewCount": 156,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Moderne Behandlungsmethoden werden professionell und sorgfältig eingesetzt",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-01T23:26:40.919Z"
+  "lastUpdated": "2026-12-04T13:58:53.512Z"
 }

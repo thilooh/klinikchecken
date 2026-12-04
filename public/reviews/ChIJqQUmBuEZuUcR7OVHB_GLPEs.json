@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Sophia Müller",
+      "author_url": "https://www.google.com/maps/contrib/111295333286868607014/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWGAw1iHOL87Aff0VMgCyn1PTKqjpigMMnyUes2N0IjRMd_z_E=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Wir waren mit meiner Mutter mal vor Ort. Frau Ebbinghaus hat uns so toll beraten, auch wenn sie tatsächlich aushelfen musste. Wir haben uns in dieser Praxis richtig wohlgefühlt und können, spezifisch wegen dem fantastischen Personal, die Praxis weiterempfehlen.\nSchön, dass sich das Personal so gegenseitig unterstützt. Wir kommen mit Problemen gerne wieder. ☺️",
+      "time": 1796380205,
+      "translated": false
+    },
+    {
       "author_name": "Gerhard Fröhlich",
       "author_url": "https://www.google.com/maps/contrib/115451707557099234016/reviews",
       "language": "de",
@@ -45,6 +57,16 @@
       "translated": false
     },
     {
+      "author_name": "Sandra Clasen",
+      "author_url": "https://www.google.com/maps/contrib/102736178287784082052/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLRLOHFz4lcEZf5-rWDQb5rbtWsQbA6o3nHP_fT02CbLbcq3g=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 2 Wochen",
+      "text": "",
+      "time": 1795113386,
+      "translated": false
+    },
+    {
       "author_name": "Silvia Fuchs",
       "author_url": "https://www.google.com/maps/contrib/107844429672611812304/reviews",
       "language": "de",
@@ -64,6 +86,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKnLWRcB51T5IiUsE_Afs7BMsVJPFC6updds8m416lxtbe0Rg=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor einer Woche",
+      "text": "Ich wurde von Frau Dr. Sippel gelasert. Das Ergebnis war grandios.\nSo eine emphatische und kompetente Ärztin  kann ich nur weiterempfehlen.\nIch bin super zufrieden. Vielen Dank.\n\nBei Herrn  Dr. Hofmayer und Frau Dr. Steinberg haben ich mich genauso gut aufgehoben gefühlt. Sehr kompetent und emphatische Ärzte. Tolles Team, kann ich auch nur weiterempfehlen. Ich bin super zufrieden.",
+      "time": 1795095703,
+      "translated": false
+    },
+    {
+      "author_name": "Silvia Fuchs",
+      "author_url": "https://www.google.com/maps/contrib/107844429672611812304/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKnLWRcB51T5IiUsE_Afs7BMsVJPFC6updds8m416lxtbe0Rg=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 2 Wochen",
       "text": "Ich wurde von Frau Dr. Sippel gelasert. Das Ergebnis war grandios.\nSo eine emphatische und kompetente Ärztin  kann ich nur weiterempfehlen.\nIch bin super zufrieden. Vielen Dank.\n\nBei Herrn  Dr. Hofmayer und Frau Dr. Steinberg haben ich mich genauso gut aufgehoben gefühlt. Sehr kompetent und emphatische Ärzte. Tolles Team, kann ich auch nur weiterempfehlen. Ich bin super zufrieden.",
       "time": 1795095703,
       "translated": false
@@ -2154,7 +2188,7 @@
     }
   ],
   "rating": 4.6,
-  "reviewCount": 320,
+  "reviewCount": 321,
   "summary": [],
-  "lastUpdated": "2026-12-01T23:26:33.025Z"
+  "lastUpdated": "2026-12-04T13:58:46.145Z"
 }

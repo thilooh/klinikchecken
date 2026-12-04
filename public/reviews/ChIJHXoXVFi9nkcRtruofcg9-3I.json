@@ -1,6 +1,26 @@
 {
   "reviews": [
     {
+      "author_name": "Zana Khalvandi",
+      "author_url": "https://www.google.com/maps/contrib/107076724967434783617/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJzUCfYoS8KnIaJFt6vf5_u6SE3al4Xqbdz1407Zz0nC-PuPQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796386641,
+      "translated": false
+    },
+    {
+      "author_name": "Robert Jakob",
+      "author_url": "https://www.google.com/maps/contrib/100525377057572837292/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIKRIzbghxQL3YrdPuKKnpDPwpRjpCsW9Tuj8-2QWfQMVUseg=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 2,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796283275,
+      "translated": false
+    },
+    {
       "author_name": "Eva Zinkl",
       "author_url": "https://www.google.com/maps/contrib/114945408602584822782/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLuoZ_dNzcKWUL5lOdrkzc3jEPnYkF9hKdMoqkgixoY-meipg=s128-c0x00000000-cc-rp-mo-ba2",
@@ -2152,11 +2172,11 @@
     }
   ],
   "rating": 4.7,
-  "reviewCount": 471,
+  "reviewCount": 474,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt",
     "Praxis mit sehr guten Bewertungen für Besenreiser-Behandlung"
   ],
-  "lastUpdated": "2026-12-01T23:26:48.924Z"
+  "lastUpdated": "2026-12-04T13:59:01.482Z"
 }

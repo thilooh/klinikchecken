@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Alona Müller-Groth",
+      "author_url": "https://www.google.com/maps/contrib/108806269661452818383/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUjhBHb3gGsCjJyOIGxpN6gI7V9jZvCefMJfMryvPdjf1BSUFDf=s128-c0x00000000-cc-rp-mo-ba5",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Sehr schnell einen Termin bekommen Arzt und Ärztin super nett und die MFA's sehr nett. 👍👍",
+      "time": 1796371454,
+      "translated": false
+    },
+    {
       "author_name": "Stefanie Janßen",
       "author_url": "https://www.google.com/maps/contrib/106601950583027190968/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUTjAqGXb0Z9jVlXcXqV4UQrLWzsXWpYK-muBOA_jOpcjcz9CANVw=s128-c0x00000000-cc-rp-mo-ba3",
@@ -35,6 +47,18 @@
       "translated": false
     },
     {
+      "author_name": "Max M.",
+      "author_url": "https://www.google.com/maps/contrib/105600298187764444851/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKkicDytUBFq_oHFLIzdZGF-poXTN_oLN1rfEJ4i74m5gGu2g=s128-c0x00000000-cc-rp-mo",
+      "rating": 1,
+      "relative_time_description": "vor einer Woche",
+      "text": "Ohne Worte...",
+      "time": 1795702852,
+      "translated": false
+    },
+    {
       "author_name": "Benni",
       "author_url": "https://www.google.com/maps/contrib/118357365865329257102/reviews",
       "language": "de",
@@ -42,6 +66,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJTM54xmWghAVZmtJE6SO1plkbgJC2P-3rLF7L9xA8uLD5Tvg=s128-c0x00000000-cc-rp-mo",
       "rating": 2,
       "relative_time_description": "in der letzten Woche",
+      "text": "Praxis chaotisch und schmutzig. Manche Mitarbeiter sind freundlich, andere nicht.\nBehandelnder Arzt hat maximal 5 Minuten Zeit und fällt während des Gesprächs ständig ins Wort. Allg. herablassender Tonfall und Wortwahl.",
+      "time": 1795620917,
+      "translated": false
+    },
+    {
+      "author_name": "Benni",
+      "author_url": "https://www.google.com/maps/contrib/118357365865329257102/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJTM54xmWghAVZmtJE6SO1plkbgJC2P-3rLF7L9xA8uLD5Tvg=s128-c0x00000000-cc-rp-mo",
+      "rating": 2,
+      "relative_time_description": "vor einer Woche",
       "text": "Praxis chaotisch und schmutzig. Manche Mitarbeiter sind freundlich, andere nicht.\nBehandelnder Arzt hat maximal 5 Minuten Zeit und fällt während des Gesprächs ständig ins Wort. Allg. herablassender Tonfall und Wortwahl.",
       "time": 1795620917,
       "translated": false
@@ -2213,12 +2249,12 @@
       "translated": false
     }
   ],
-  "rating": 4.4,
-  "reviewCount": 419,
+  "rating": 4.5,
+  "reviewCount": 417,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-01T23:27:02.843Z"
+  "lastUpdated": "2026-12-04T13:59:14.455Z"
 }

@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Christella",
+      "author_url": "https://www.google.com/maps/contrib/110868647376111535939/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIiAit4KVt6Rfk0p6TCIOXuMZby57eEfjhFPcLh5vHFsUBkSA=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Von der Aufnahme bis hin zur Operation und gefolgt vom Entlassungsgespräch war ich rundum sehr zufrieden. Das Team von Fr.dr.med.Wübbeke ist nicht zu toppen. Möchte auf diesem Wege nochmal danke sagen. Mit freundlichen Grüßen Christel Heinen",
+      "time": 1796284796,
+      "translated": false
+    },
+    {
       "author_name": "Helmut Schirmacher",
       "author_url": "https://www.google.com/maps/contrib/105105249490297656574/reviews",
       "language": "de",
@@ -262,6 +274,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXIHVu9OOJCAXO5Tzy3CvoRrUFdvVpY4nZR21kvHv0wcYLASZt2=s128-c0x00000000-cc-rp-mo",
       "rating": 1,
       "relative_time_description": "vor 5 Monaten",
+      "text": "Leider wird man hier überhaupt nicht ernstgenommen. Nicht einmal, wenn man Schmerzen hat und auf Hilfe angewiesen ist. Ich wurde dauernd von der Ärztin unterbrochen und mir wurde dann ins Gesicht gesagt, dass sie nichts mit meinen Beschwerden zu tun haben wollen und sie mir nicht helfen werden. Völlig gleichgültig wurde ich abgewiesen.",
+      "time": 1780832369,
+      "translated": false
+    },
+    {
+      "author_name": "Rose M.",
+      "author_url": "https://www.google.com/maps/contrib/111739622373395068413/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXIHVu9OOJCAXO5Tzy3CvoRrUFdvVpY4nZR21kvHv0wcYLASZt2=s128-c0x00000000-cc-rp-mo",
+      "rating": 1,
+      "relative_time_description": "vor 6 Monaten",
       "text": "Leider wird man hier überhaupt nicht ernstgenommen. Nicht einmal, wenn man Schmerzen hat und auf Hilfe angewiesen ist. Ich wurde dauernd von der Ärztin unterbrochen und mir wurde dann ins Gesicht gesagt, dass sie nichts mit meinen Beschwerden zu tun haben wollen und sie mir nicht helfen werden. Völlig gleichgültig wurde ich abgewiesen.",
       "time": 1780832369,
       "translated": false
@@ -724,11 +748,11 @@
     }
   ],
   "rating": 4.3,
-  "reviewCount": 57,
+  "reviewCount": 58,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Vereinzelt werden längere Wartezeiten erwähnt, Termine sind gut planbar"
   ],
-  "lastUpdated": "2026-12-01T23:26:46.449Z"
+  "lastUpdated": "2026-12-04T13:58:58.767Z"
 }

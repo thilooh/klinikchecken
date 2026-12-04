@@ -1,6 +1,28 @@
 {
   "reviews": [
     {
+      "author_name": "Lale Lu",
+      "author_url": "https://www.google.com/maps/contrib/111486047093465261179/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKa-9hQiQS1Bdis0F-6K7B7Y6guluH9A83Vfm4aSb7tHsgeXBU=s128-c0x00000000-cc-rp-mo",
+      "rating": 1,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Fachlich top, aber telefonisch und organisatorisch leider kaum erreichbar\n​Ich bin grundsätzlich sehr zufrieden mit der medizinischen Arbeit des Arztes: Er ist freundlich, kompetent und nimmt sich Zeit – das steht für mich außer Frage. Als Selbstzahlerin habe ich hier bereits einiges durchführen lassen und möchte die Behandlung eigentlich gerne fortsetzen.\n​Leider hakt es aktuell massiv an der Organisation und Erreichbarkeit. Anfang des Jahres musste ich einen Termin kurzfristig (innerhalb der 24-Stunden-Frist über Doctolib) absagen. Da eine Absage über das Portal nicht mehr möglich war und ich telefonisch nicht durchkam, habe ich aus Höflichkeit und Verlässlichkeit per E-Mail abgesagt.\n​Seit mehreren Wochen versuche ich nun, erneut einen Termin zu vereinbaren. Über Doctolib klappt es nicht (vermutlich durch eine automatische Sperre nach der kurzfristigen Absage), und telefonisch ist trotz zahlreicher Versuche zu unterschiedlichen Zeiten innerhalb der angegebenen Sprechzeiten kein Durchkommen.\n​Dass ein Folgetermin an mangelnder telefonischer Erreichbarkeit und starren Systemprozessen scheitert, ist gerade für treue und selbstzahlende Patientinnen und Patienten sehr frustrierend. Ich schätze das Fachwissen des Arztes wirklich sehr, wünsche mir aber dringend eine unkompliziertere Möglichkeit zur Terminvereinbarung und Rücksprache.",
+      "time": 1796382009,
+      "translated": false
+    },
+    {
+      "author_name": "S O",
+      "author_url": "https://www.google.com/maps/contrib/102410948743921978300/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKxGaQVJFSf3uDjpDowYljcAZ-msf0hi7vVq9_-WS6PpIovcQA=s128-c0x00000000-cc-rp-mo",
+      "rating": 1,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796239459,
+      "translated": false
+    },
+    {
       "author_name": "Nina Block",
       "author_url": "https://www.google.com/maps/contrib/110729196277045520708/reviews",
       "language": "de",
@@ -1515,12 +1537,12 @@
       "translated": false
     }
   ],
-  "rating": 4.1,
-  "reviewCount": 56,
+  "rating": 4,
+  "reviewCount": 58,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Moderne Behandlungsmethoden werden professionell eingesetzt",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt"
   ],
-  "lastUpdated": "2026-12-01T23:27:03.083Z"
+  "lastUpdated": "2026-12-04T13:59:14.683Z"
 }

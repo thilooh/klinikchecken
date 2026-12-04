@@ -1,6 +1,64 @@
 {
   "reviews": [
     {
+      "author_name": "Egal-Egal Egal",
+      "author_url": "https://www.google.com/maps/contrib/100767408150023371324/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKrGVeh5oqATXYJWcK45bOdtRmAp2HBC8sFidIsnvUIGjqraw=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Sollten mal andere Praxen ein Beispiel daran nehmen. Super freundlich und schnell, ohne lange Wartezeit! Mehr geht nicht!Wenn alle Ärzte so arbeiten würden, wäre es ein Traum. Super Ärztinnen/Frauen Dr. Mrowka, Frau Thönnissen – sehr, sehr kompetent. Die Wartezeit beim Termin ist fast null. Grüße, Zel.  - Ergänzung: Heute, am 04.12.2026, war ich in der Hautarztpraxis und wurde wieder einmal sehr kompetent und professionell behandelt. Die Ärztin war sehr höflich und hat sich Zeit für mich genommen. Von Fließbandabfertigung war hier keine Spur.",
+      "time": 1796385393,
+      "translated": false
+    },
+    {
+      "author_name": "Malte Eberhardt",
+      "author_url": "https://www.google.com/maps/contrib/111573537264386571946/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjX3HV6FE9-EgeZd3JU9h-sDKgcIvpQYZCnJeWCkycKlbQzT5k8h=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Ich fühlte mich sehr gut aufgehoben und kompetent betreut.",
+      "time": 1796384896,
+      "translated": false
+    },
+    {
+      "author_name": "Christian",
+      "author_url": "https://www.google.com/maps/contrib/107513899781225016042/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJsKg9XoqD1ypGihvfgjiiYWSiD_UgGSNMG3WXqaSW60Jtbww=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796230796,
+      "translated": false
+    },
+    {
+      "author_name": "Rolf-Axel Kriszun",
+      "author_url": "https://www.google.com/maps/contrib/106347455056426109081/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJjlxhHAQQsDarl-D8NQCtiW6MhFTcBOYzupEJGIvE4hoUNvw=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Für die Behandlung durch Dr. Haase am 30.11. möchte ich mich sehr bedanken! Sowohl sein professioneller Umgang mit mir wie auch die menschliche Kommunikation zwischen uns habe ich als sehr angenehm empfunden. Dank auch an die empathische  OP-Schwester.",
+      "time": 1796215754,
+      "translated": false
+    },
+    {
+      "author_name": "Guido Ott",
+      "author_url": "https://www.google.com/maps/contrib/106284138010915347883/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIgWHwvz0Ugt5EhBphZGhTCo-XYD_K_DByoxizv7K0crQmceg=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Von der Terminvergabe bis zur Untersuchung. Alles Mega professionell. Nahezu Null Wartezeiten. Und alle sehr freundlich.",
+      "time": 1796211116,
+      "translated": false
+    },
+    {
       "author_name": "angelika ludwig",
       "author_url": "https://www.google.com/maps/contrib/104094016717155685427/reviews",
       "language": "de",
@@ -2996,11 +3054,11 @@
     }
   ],
   "rating": 4.8,
-  "reviewCount": 2502,
+  "reviewCount": 2505,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Vereinzelt werden längere Wartezeiten erwähnt, Termine sind gut planbar",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt"
   ],
-  "lastUpdated": "2026-12-01T23:26:43.589Z"
+  "lastUpdated": "2026-12-04T13:58:56.149Z"
 }

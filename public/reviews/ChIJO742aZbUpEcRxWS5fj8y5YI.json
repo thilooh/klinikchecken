@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Wiktoria Szczygielska",
+      "author_url": "https://www.google.com/maps/contrib/110311449474735055231/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocK1UthFB1d9XO2tdyEoGlGrALFVIP-3WhpsXoiYUKLmTpWzDQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Ich gehe seit einem halben Jahr zu Angelina um mir meine Lippen zu machen und ich bin sehr zufrieden. Die Mitarbeiter alle sehr freundlich , die Beratung immer sehr herzlich und professionell. Ich hab mich von Anfang an sehr wohlgefühlt und würde jederzeit wieder kommen . Ich kann die Praxis wirklich nur weiterempfehlen! 🫶🏻",
+      "time": 1796200676,
+      "translated": false
+    },
+    {
       "author_name": "Vanessa",
       "author_url": "https://www.google.com/maps/contrib/110250606179484626205/reviews",
       "language": "de",
@@ -308,6 +320,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWJmCaZoBfcK70ssN2uoD72agFAmBOPfu7smOZHhbZ8-FpTeSTP=s128-c0x00000000-cc-rp-mo-ba3",
       "rating": 5,
       "relative_time_description": "vor 3 Monaten",
+      "text": "Alle sind sehr nett dort, habe mich direkt wohl gefühlt. Von der Beratung über bis hin zur Behandlung war ich vollsten zufrieden.",
+      "time": 1785854481,
+      "translated": false
+    },
+    {
+      "author_name": "Vi virgo",
+      "author_url": "https://www.google.com/maps/contrib/108320497734990605939/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWJmCaZoBfcK70ssN2uoD72agFAmBOPfu7smOZHhbZ8-FpTeSTP=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "vor 4 Monaten",
       "text": "Alle sind sehr nett dort, habe mich direkt wohl gefühlt. Von der Beratung über bis hin zur Behandlung war ich vollsten zufrieden.",
       "time": 1785854481,
       "translated": false
@@ -972,11 +996,11 @@
     }
   ],
   "rating": 5,
-  "reviewCount": 120,
+  "reviewCount": 121,
   "summary": [
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt",
     "Praxis mit exzellenten Bewertungen für Besenreiser-Behandlung",
     "Patienten empfehlen die Praxis weiter"
   ],
-  "lastUpdated": "2026-12-01T23:27:00.743Z"
+  "lastUpdated": "2026-12-04T13:59:12.463Z"
 }

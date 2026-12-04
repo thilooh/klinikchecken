@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Johä Hä",
+      "author_url": "https://www.google.com/maps/contrib/114309889643516935877/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLP5nip-PyiTIj0U1m1D2LacAbSXml0kkTwLmx_xsctSuU3RA=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Ich bin schon ewig bei Dr Kochen in Behandlung und war nun schon mehrmals bei Frau Dr Kochen und bin auch hier sehr sehr zufrieden! Sie sind sehr freundlich, kompetent und nehmen sich viel Zeit für einen. Auch die Behandlung und Diagnosen erklären sie sehr ausführlich. Würde sie sofort weiterempfehlen!",
+      "time": 1796191045,
+      "translated": false
+    },
+    {
       "author_name": "Siggi Stamm",
       "author_url": "https://www.google.com/maps/contrib/111591893236455133759/reviews",
       "language": "de",
@@ -484,11 +496,11 @@
     }
   ],
   "rating": 4.2,
-  "reviewCount": 21,
+  "reviewCount": 22,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Moderne Behandlungsmethoden werden professionell eingesetzt",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt"
   ],
-  "lastUpdated": "2026-12-01T23:27:09.391Z"
+  "lastUpdated": "2026-12-04T13:59:20.497Z"
 }

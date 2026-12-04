@@ -1,6 +1,42 @@
 {
   "reviews": [
     {
+      "author_name": "Klaus",
+      "author_url": "https://www.google.com/maps/contrib/105667204422722305754/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJ2Ycsu7iKxeravLZWPJ68U2RTPeTUIeRqx-o3wpJDwsV2Lvg=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Sehr kompetent Beratung und Behandlung. Individuelle und pragmatisch Lösungen. Geringe Wartezeiten, trotz großer Praxis.",
+      "time": 1796381883,
+      "translated": false
+    },
+    {
+      "author_name": "Aln K",
+      "author_url": "https://www.google.com/maps/contrib/107130708142536618315/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIvliDEorhwIB6BSwuWf2QS6M7d_Wt_0-ZwTG3qQInlcqnYow=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 1,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Leider bin ich vom Service dieser Praxis sehr enttäuscht.\n\nSelbst für Bestandspatientinnen, die schwanger sind und einen dringenden medizinischen Behandlungsbedarf haben – in meinem Fall sogar mit einer Überweisung vom Hausarzt –, werden keine Termine angeboten.\nBesonders enttäuschend ist die mangelnde telefonische Erreichbarkeit. Man muss sich stattdessen mit einer KI am Telefon auseinandersetzen. Zwar meldet sich die Praxis anschließend relativ zeitnah per SMS bzw. Nachricht zurück, allerdings funktionierte auch dieser Kommunikationsweg zunächst nicht, sodass ich zusätzlich E-Mails schreiben musste.\nEs ist für mich absolut unverständlich, dass eine Praxis zwar offenbar in der Lage ist, zeitnah auf Nachrichten zu reagieren, telefonisch aber praktisch nicht erreichbar ist.\nGerade bei schwangeren Bestandspatientinnen mit einem akuten Anliegen hätte ich mir deutlich mehr Entgegenkommen, eine unkomplizierte Kommunikation und vor allem einen angemessenen Service gewünscht.\n\nInsgesamt ein enttäuschendes und unfassbares Serviceerlebnis.",
+      "time": 1796329240,
+      "translated": false
+    },
+    {
+      "author_name": "Wilfried Stapper",
+      "author_url": "https://www.google.com/maps/contrib/101661941957138612005/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXfgjl79IO8BkXAqj_uhs7udWH09dfZgoe6CGrXpLAOIt68_kk=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Heute wurde ich von Frau Dr. T. Schilling zum ersten Mal betreut. Mein Eindruck war ausgesprochen positiv. Frau Dr. Schilling war sehr freundlich / emphatisch und gründlich und hat meine seit längerer Zeit existierenden Probleme (Vorstufe von weißem Hautkrebs an mehrerer Stellen im Gesicht) gut erklärt und eine Lichttherapie als Behandlungsmaßnahme sowie einen raschen Termin vorgeschlagen. Kurz: Erster Eindruck: sehr gut!",
+      "time": 1796202344,
+      "translated": false
+    },
+    {
       "author_name": "Isabel Ruiz",
       "author_url": "https://www.google.com/maps/contrib/106918340456724314041/reviews",
       "language": "de",
@@ -2370,11 +2406,11 @@
     }
   ],
   "rating": 4.7,
-  "reviewCount": 393,
+  "reviewCount": 396,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-01T23:26:58.744Z"
+  "lastUpdated": "2026-12-04T13:59:10.549Z"
 }

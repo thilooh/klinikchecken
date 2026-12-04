@@ -1,6 +1,28 @@
 {
   "reviews": [
     {
+      "author_name": "Alexandra",
+      "author_url": "https://www.google.com/maps/contrib/105271156276204397621/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIF6Bw2F54j8oaVslQn_qqX0hQz_nD6AQDrUpLCpcm624GQ_w=s128-c0x00000000-cc-rp-mo",
+      "rating": 1,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Leider keine empfehlenswerte Praxis. Der erste Kontakt mit dieser Hautarztpraxis war äußerst enttäuschend. Besonders der Empfang durch die Sekretärin, Frau Simon, war von einer ausgesprochen unfreundlichen und wenig professionellen Art geprägt. Ein freundlicher und respektvoller Umgang sollte gerade in einer Arztpraxis selbstverständlich sein. Leider war davon hier nichts zu merken. Der erste Eindruck war entsprechend negativ.\nAufgrund dessen kann ich die Praxis definitiv nicht weiterempfehlen.",
+      "time": 1796379412,
+      "translated": false
+    },
+    {
+      "author_name": "Marlene Nadir odisch",
+      "author_url": "https://www.google.com/maps/contrib/105763273948603080149/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocI4QPUsGFjwIsx46iMxCy4ECKH00cl_ip3zdBvnU1s8WkRxZQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 3,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796282565,
+      "translated": false
+    },
+    {
       "author_name": "Michael Fischer",
       "author_url": "https://www.google.com/maps/contrib/113729343586259396646/reviews",
       "language": "de",
@@ -8,6 +30,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocK4Z1k-h1JQnxefzf9KpCoPJtW0y7_8IDZU7ZQW426h6qTAhA=s128-c0x00000000-cc-rp-mo-ba4",
       "rating": 1,
       "relative_time_description": "in der letzten Woche",
+      "text": "1,5 Stunden in der Warteschleife und es ging immer noch keiner hin . Frechheit",
+      "time": 1795602350,
+      "translated": false
+    },
+    {
+      "author_name": "Michael Fischer",
+      "author_url": "https://www.google.com/maps/contrib/113729343586259396646/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocK4Z1k-h1JQnxefzf9KpCoPJtW0y7_8IDZU7ZQW426h6qTAhA=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 1,
+      "relative_time_description": "vor einer Woche",
       "text": "1,5 Stunden in der Warteschleife und es ging immer noch keiner hin . Frechheit",
       "time": 1795602350,
       "translated": false
@@ -2011,12 +2045,12 @@
       "translated": false
     }
   ],
-  "rating": 4.5,
-  "reviewCount": 186,
+  "rating": 4.4,
+  "reviewCount": 188,
   "summary": [
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt",
     "Praxis mit sehr guten Bewertungen für Besenreiser-Behandlung"
   ],
-  "lastUpdated": "2026-12-01T23:26:49.172Z"
+  "lastUpdated": "2026-12-04T13:59:01.705Z"
 }

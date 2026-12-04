@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Mattin",
+      "author_url": "https://www.google.com/maps/contrib/116711846239736681586/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVVBWCPx9i3GKQpLMaEb_36Jf4BPORHIVQN_oQ8WKPkOtdoT3O-=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Ich kann mich allen positiven Bewertungen nur anschließen und mich bei Herrn Dr. Wais, seinem gesamtem Team und auch dem Anästhesisten Herrn Grundmann und seinem Team bedanken, dass sowohl die OP/Narkose selbst, als auch die gesamte Betreuung und Kommunikation vor- und nachher rundherum positiv verlief.\nInsbesondere das Thema Kommunikation mit dem Patienten scheint bei dem ein oder anderen Arzt immer noch als Ärgernis wahrgenommen zu werden. Nicht so bei Dr. Wais und allen Beteiligten. Danke dafür! Eine rundum gute Erfahrung.",
+      "time": 1796219470,
+      "translated": false
+    },
+    {
       "author_name": "Emer Bingöl",
       "author_url": "https://www.google.com/maps/contrib/114941803530427987740/reviews",
       "language": "de",
@@ -20,6 +32,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocK3Fd0Xm4eX85dkivK9sNeo9QdVJ69yfl6n-277Skl5zpi2cg=s128-c0x00000000-cc-rp-mo",
       "rating": 3,
       "relative_time_description": "vor einer Woche",
+      "text": "Mir wird gesagt du kannst rein kommen mir Wartezeit, dann geh ich dahin und werde zurück gewiesen, sehr unfreundlich, mir wurde keiner Weise geholfen.\nWürde nie wieder dahin und empfehle ich auch nicht.",
+      "time": 1795103666,
+      "translated": false
+    },
+    {
+      "author_name": "Emer Bingöl",
+      "author_url": "https://www.google.com/maps/contrib/114941803530427987740/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocK3Fd0Xm4eX85dkivK9sNeo9QdVJ69yfl6n-277Skl5zpi2cg=s128-c0x00000000-cc-rp-mo",
+      "rating": 3,
+      "relative_time_description": "vor 2 Wochen",
       "text": "Mir wird gesagt du kannst rein kommen mir Wartezeit, dann geh ich dahin und werde zurück gewiesen, sehr unfreundlich, mir wurde keiner Weise geholfen.\nWürde nie wieder dahin und empfehle ich auch nicht.",
       "time": 1795103666,
       "translated": false
@@ -92,6 +116,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocK50AMAs7QkTDjeBqdVJm5_tKkuFaWzz1BAF8AHQIog6YY9WA=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor 2 Wochen",
+      "text": "Ich war (leider 🫢) zum zweiten Mal bei Herrn Dr. Wais in Behandlung und kann erneut sagen, dass ich mich rundum wohl gefühlt habe. Von den Vorgesprächen, über die Operation bis zur Nachsorge wurde ich top betreut. Medizinische Kompetenz gepaart mit einer tollen und sympathischen zwischenmenschlichen Ebene - ich kann die Praxis, Herrn Dr. Wais und sein Team wärmstens empfehlen!",
+      "time": 1794488209,
+      "translated": false
+    },
+    {
+      "author_name": "Alexander Just",
+      "author_url": "https://www.google.com/maps/contrib/112884793373450712348/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocK50AMAs7QkTDjeBqdVJm5_tKkuFaWzz1BAF8AHQIog6YY9WA=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 3 Wochen",
       "text": "Ich war (leider 🫢) zum zweiten Mal bei Herrn Dr. Wais in Behandlung und kann erneut sagen, dass ich mich rundum wohl gefühlt habe. Von den Vorgesprächen, über die Operation bis zur Nachsorge wurde ich top betreut. Medizinische Kompetenz gepaart mit einer tollen und sympathischen zwischenmenschlichen Ebene - ich kann die Praxis, Herrn Dr. Wais und sein Team wärmstens empfehlen!",
       "time": 1794488209,
       "translated": false
@@ -128,6 +164,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWOpkIgSnpI-y21HDRcDHTGLfrbnIXZzgrxRhI0d2BdkaOefRNx=s128-c0x00000000-cc-rp-mo-ba5",
       "rating": 5,
       "relative_time_description": "vor 2 Wochen",
+      "text": "Bin bei Dr Webels in Behandlung. Tolles Team und ein Arzt der weiß was er macht",
+      "time": 1794383628,
+      "translated": false
+    },
+    {
+      "author_name": "Silvia Reese Peiker",
+      "author_url": "https://www.google.com/maps/contrib/100263894744200089653/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWOpkIgSnpI-y21HDRcDHTGLfrbnIXZzgrxRhI0d2BdkaOefRNx=s128-c0x00000000-cc-rp-mo-ba5",
+      "rating": 5,
+      "relative_time_description": "vor 3 Wochen",
       "text": "Bin bei Dr Webels in Behandlung. Tolles Team und ein Arzt der weiß was er macht",
       "time": 1794383628,
       "translated": false
@@ -1756,11 +1804,11 @@
     }
   ],
   "rating": 4.8,
-  "reviewCount": 157,
+  "reviewCount": 158,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-01T23:27:04.315Z"
+  "lastUpdated": "2026-12-04T13:59:15.890Z"
 }

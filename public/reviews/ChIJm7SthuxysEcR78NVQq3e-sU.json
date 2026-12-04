@@ -1,6 +1,28 @@
 {
   "reviews": [
     {
+      "author_name": "K. T.",
+      "author_url": "https://www.google.com/maps/contrib/105237647909120970590/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocItuQzjh58dAAiKX5HBi-7ONCbZg-cyojvjTfE4X83yqhyiXg=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796288224,
+      "translated": false
+    },
+    {
+      "author_name": "Henrike Milchers",
+      "author_url": "https://www.google.com/maps/contrib/111527057286878736533/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKRlAjnkoYeUBq3hJOJzU7E2rCA9HxPWrchcznUyuQzffPYvg=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Herr Dr. Wahn hat hervorragende Abeit geleistet.\nDanke schön!!!",
+      "time": 1796209642,
+      "translated": false
+    },
+    {
       "author_name": "Maike Witte",
       "author_url": "https://www.google.com/maps/contrib/105931577159543552795/reviews",
       "language": "de",
@@ -2250,11 +2272,11 @@
     }
   ],
   "rating": 4.4,
-  "reviewCount": 296,
+  "reviewCount": 298,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Vereinzelt werden längere Wartezeiten erwähnt, Termine sind gut planbar"
   ],
-  "lastUpdated": "2026-12-01T23:26:39.386Z"
+  "lastUpdated": "2026-12-04T13:58:52.119Z"
 }

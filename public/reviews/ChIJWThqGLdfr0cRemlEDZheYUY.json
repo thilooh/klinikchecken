@@ -1,6 +1,42 @@
 {
   "reviews": [
     {
+      "author_name": "Claudia K.",
+      "author_url": "https://www.google.com/maps/contrib/116843629470169248789/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKjndkJeL-UHlXd3RwNywFs9rMvsWCshFXUAHTcW6_lRtCL5Q=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Das MVZ „Altstadtquartier“ ist strukturiert aufgebaut. Mit seinen verschiedenen Fachbereichen erleichtert es vielen Patienten die Wege und vor allem Kommunikation. Ich bin als Hausarztpatientin hier und hatte Probleme mit Krampfadern. Nach Vorstellung in der Venensprechstunde wurde ein OP-Termin festgelegt. Die OP wurde in der Tagesklinik des MVZ durchgeführt. Ich kann sagen, das ist das professionellste und netteste Klinikpersonal was ich kennengelernt habe. Von der Einrichtung bis zum Personal, das liebevoll die Patienten versorgt, war alles stimmig. Selbst die Weihnachtsdekoration verbreitet Gemütlichkeit. Man fühlt sich einfach trotz der Umstände wohl. Ein großer Schritt zur Genesung. Danke an alle, die eine solche Einrichtung beleben. 👍👍👍",
+      "time": 1796362687,
+      "translated": false
+    },
+    {
+      "author_name": "Julia Grimm",
+      "author_url": "https://www.google.com/maps/contrib/102261508867439900580/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWlnvQYegabAn2TXUnwi_lnsb21PMRANNbDNV3kAY7Y3aXoKXiX=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Alle Schwestern und OP Personal waren sehr sympathisch, nett und super freundlich. Man wurde über alles gut aufgeklärt und informiert am OP Tag. Das Einzelzimmer war sehr schön und gemütlich  eingerichtet. Somit war der gesamte Aufenthalt nur halb so schlimm.",
+      "time": 1796316846,
+      "translated": false
+    },
+    {
+      "author_name": "Hagen Artur",
+      "author_url": "https://www.google.com/maps/contrib/110097659915968576161/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVB7Yj34BsxgXsduQf88chA-gtGM4JNej2nw7Iv_xDlI9qjJt4=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Wer ein freundliches Team sucht und sich gut aufgehoben fühlen möchte, der ist hier genau richtig.\nEin angenehmes Team und eine für die Jahreszeit schön dekorierte Station lässt den Grund vergessen, weshalb man eigentlich hier ist.\nEs ist alles sehr geordnet und es fehlt an keiner Erklärung.\nDas Personal hat sicherlich auch genug um die Ohren, vergleichsweise kann ich aber sagen, dass sich so mache Einrichtung eine dicke Scheibe abschneiden kann.\nIch bin froh, dass ich mich für diese Adresse entschieden habe.",
+      "time": 1796296621,
+      "translated": false
+    },
+    {
       "author_name": "Nicole Goeldner",
       "author_url": "https://www.google.com/maps/contrib/115086129589364874373/reviews",
       "language": "de",
@@ -2286,11 +2322,11 @@
     }
   ],
   "rating": 4.8,
-  "reviewCount": 553,
+  "reviewCount": 556,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Moderne Behandlungsmethoden werden professionell und sorgfältig eingesetzt",
     "Vereinzelt werden längere Wartezeiten erwähnt, Termine sind gut planbar"
   ],
-  "lastUpdated": "2026-12-01T23:26:42.798Z"
+  "lastUpdated": "2026-12-04T13:58:55.112Z"
 }
