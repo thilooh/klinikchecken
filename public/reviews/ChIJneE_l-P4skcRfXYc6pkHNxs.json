@@ -165,6 +165,16 @@
       "translated": false
     },
     {
+      "author_name": "Thomas Vogt",
+      "author_url": "https://www.google.com/maps/contrib/113223290206140199949/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjX6QDfx-u9FGUwh4-BBN9BUXstHXwpQiqFqYH6QvYQejQLFbEo=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 5,
+      "relative_time_description": "vor 4 Wochen",
+      "text": "",
+      "time": 1794212070,
+      "translated": false
+    },
+    {
       "author_name": "F.R. K.",
       "author_url": "https://www.google.com/maps/contrib/104163245580414534428/reviews",
       "language": "de",
@@ -208,6 +218,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUjR1Ws2HtTE09WpOxQ0l77jL3vDQm2a2xI-UHQvER3Ex1S2ts=s128-c0x00000000-cc-rp-mo-ba3",
       "rating": 5,
       "relative_time_description": "vor 3 Wochen",
+      "text": "Sehr Freundlich und Kompetent!",
+      "time": 1794052145,
+      "translated": false
+    },
+    {
+      "author_name": "F.R. K.",
+      "author_url": "https://www.google.com/maps/contrib/104163245580414534428/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUjR1Ws2HtTE09WpOxQ0l77jL3vDQm2a2xI-UHQvER3Ex1S2ts=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "vor einem Monat",
       "text": "Sehr Freundlich und Kompetent!",
       "time": 1794052145,
       "translated": false
@@ -364,6 +386,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJvs-msxjX4-jhUgM4Ox3JkyD00M2KVC6NXIBB4hDJXAqI5QA=s128-c0x00000000-cc-rp-mo-ba2",
       "rating": 5,
       "relative_time_description": "vor einem Monat",
+      "text": "Mein Vater und ich waren beide bei Doktor Eyad! Toller Arzt. Nimmt sich Zeit und erklärt alles ganz in Ruhe! Top!",
+      "time": 1790493165,
+      "translated": false
+    },
+    {
+      "author_name": "Yasemin Priv",
+      "author_url": "https://www.google.com/maps/contrib/110996806746429836247/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJvs-msxjX4-jhUgM4Ox3JkyD00M2KVC6NXIBB4hDJXAqI5QA=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "vor 2 Monaten",
       "text": "Mein Vater und ich waren beide bei Doktor Eyad! Toller Arzt. Nimmt sich Zeit und erklärt alles ganz in Ruhe! Top!",
       "time": 1790493165,
       "translated": false
@@ -1447,12 +1481,12 @@
       "translated": false
     }
   ],
-  "rating": 4.3,
-  "reviewCount": 105,
+  "rating": 4.4,
+  "reviewCount": 104,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Moderne Behandlungsmethoden werden professionell und sorgfältig eingesetzt",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-04T13:58:53.961Z"
+  "lastUpdated": "2026-12-07T16:39:21.513Z"
 }

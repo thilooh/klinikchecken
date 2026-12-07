@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "leben rennt",
+      "author_url": "https://www.google.com/maps/contrib/100866043746925330439/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocK0Ijsk7kaG8FhbJXBB4A87qi9C0u7_hD_lgyarCCBpFpiYiw=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 2,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Die Sprechstundenhilfe sehr nett. Das Beratungsgespräch für die Krampfaderentfernung war aber sehr unsensibel. Ich hatte nicht das Gefühl, dass meine Fragen geklärt wurden. Ich wurde nicht vom Arzt behandelt, der die OP durchführte.\n\nIch sollte außerdem nochmal Rücksprache mit meinem Hausarzt halten und mich dann melden. Das habe ich dann auch gemacht. Mir wurde versprochen, dass ich noch Mal kontaktiert werde. Ist allerdings nie passiert. Auch nach Nachfragen kam keine Antwort.\nDas kam mir so unprofessionell vor, dass ich mich entschied mich doch woanders operieren zu lassen.\n\nIch bin 150km bis nach Koblenz gefahren für diesen Termin für nichts.",
+      "time": 1796653859,
+      "translated": false
+    },
+    {
       "author_name": "Sabine Herdam",
       "author_url": "https://www.google.com/maps/contrib/109397114606884641313/reviews",
       "language": "de",
@@ -104,6 +116,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVkczX21CQbXa3PUukmM-wzWE1k_RtKf4v24-qO6jZPCF27SW4=s128-c0x00000000-cc-rp-mo",
       "rating": 1,
       "relative_time_description": "vor 3 Wochen",
+      "text": "Es erfordert schon eine ausgesprochen schlechte Behandlung, um mich dazu zu bringen, meine Zeit für eine Google Bewertung zu opfern..\nMeine Frau und ich wurden selten so unfreundlich und respektlos behandelt wie in diesem Laden.\n\nAußerdem kann man vor Ort keinen Termin ausmachen. Man MUSS sich versuchen telefonisch zu melden. Das ist allerdings kaum möglich, da das Telefon einfach nur klingelt und das Personal mit den einfachsten Aufgaben komplett überfordert ist.\nDas lässt es dann auch die Patienten spüren ;)",
+      "time": 1794212005,
+      "translated": false
+    },
+    {
+      "author_name": "Jan",
+      "author_url": "https://www.google.com/maps/contrib/107081411613225946387/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVkczX21CQbXa3PUukmM-wzWE1k_RtKf4v24-qO6jZPCF27SW4=s128-c0x00000000-cc-rp-mo",
+      "rating": 1,
+      "relative_time_description": "vor 4 Wochen",
       "text": "Es erfordert schon eine ausgesprochen schlechte Behandlung, um mich dazu zu bringen, meine Zeit für eine Google Bewertung zu opfern..\nMeine Frau und ich wurden selten so unfreundlich und respektlos behandelt wie in diesem Laden.\n\nAußerdem kann man vor Ort keinen Termin ausmachen. Man MUSS sich versuchen telefonisch zu melden. Das ist allerdings kaum möglich, da das Telefon einfach nur klingelt und das Personal mit den einfachsten Aufgaben komplett überfordert ist.\nDas lässt es dann auch die Patienten spüren ;)",
       "time": 1794212005,
       "translated": false
@@ -1036,11 +1060,11 @@
     }
   ],
   "rating": 4.1,
-  "reviewCount": 34,
+  "reviewCount": 35,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-04T13:59:27.224Z"
+  "lastUpdated": "2026-12-07T16:39:56.073Z"
 }

@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Lilia Meider",
+      "author_url": "https://www.google.com/maps/contrib/112051740761064594627/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKpIGGTpyqn8Xc3mP2g9e3rAOiC1abtjZ0LPSUtD_K0JdLbdg=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Ich kann die Kölnik in Düsseldorf von Herzen weiterempfehlen! ❤️ Ich habe mir dort mein Ohr anlegen lassen und bin mit dem Ergebnis unglaublich glücklich.\n\nAuch die gesamte Betreuung war einfach toll. Ich habe mich von Anfang an super aufgehoben gefühlt, tolle Gespräche geführt und hatte jederzeit das Gefühl, dass sich wirklich liebevoll und aufmerksam um mich gekümmert wird.\n\nDas gesamte Team ist unglaublich freundlich, herzlich und professionell. Ein ganz besonderer Dank gilt Herrn Prof. Dr. Matthias Prinz zu Schwarzburg für die hervorragende Arbeit, das wunderschöne Ergebnis und die tolle Betreuung!\n\nEine absolute Herzensempfehlung! 🥰",
+      "time": 1796461770,
+      "translated": false
+    },
+    {
       "author_name": "Kira Stedronsky",
       "author_url": "https://www.google.com/maps/contrib/110426912141832535397/reviews",
       "language": "de",
@@ -32,6 +44,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLtQcI6qOKhqqNdp7GV_OrtkT9ohdBsd0nnscPL1t84oZaevg=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor einer Woche",
+      "text": "Ich war bei Dr. Alexandros Ignatiadis zur Beratung. Die Klinik ist super einfach zu finden. Die Räumlichkeiten sind modern, stilvoll und sauber. Die Damen am Empfang haben mich herzlich begrüßt, so dass ich mich von Anfang an direkt wohl gefühlt habe. Dr. Ignatiadis hat auf mich einen sehr sympathischen Eindruck gemacht und mich persönlich aus dem Wartezimmer abgeholt. Das Beratungsgespräch war kompetent und alle meine Fragen und Ängste wurden ernst genommen. Ich wurde auch nicht direkt dazu gedrängt einen Termin zur OP zu vereinbaren, da es absolut klar war, dass man erstmal Bedenkzeit benötigt und alle Informationen zuhause besprechen muss.\nMir hat es sehr gut gefallen und man ist dort in der Klinik sehr gut aufgehoben.",
+      "time": 1795334759,
+      "translated": false
+    },
+    {
+      "author_name": "Christian Lamberti",
+      "author_url": "https://www.google.com/maps/contrib/115457550594267005966/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLtQcI6qOKhqqNdp7GV_OrtkT9ohdBsd0nnscPL1t84oZaevg=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 2 Wochen",
       "text": "Ich war bei Dr. Alexandros Ignatiadis zur Beratung. Die Klinik ist super einfach zu finden. Die Räumlichkeiten sind modern, stilvoll und sauber. Die Damen am Empfang haben mich herzlich begrüßt, so dass ich mich von Anfang an direkt wohl gefühlt habe. Dr. Ignatiadis hat auf mich einen sehr sympathischen Eindruck gemacht und mich persönlich aus dem Wartezimmer abgeholt. Das Beratungsgespräch war kompetent und alle meine Fragen und Ängste wurden ernst genommen. Ich wurde auch nicht direkt dazu gedrängt einen Termin zur OP zu vereinbaren, da es absolut klar war, dass man erstmal Bedenkzeit benötigt und alle Informationen zuhause besprechen muss.\nMir hat es sehr gut gefallen und man ist dort in der Klinik sehr gut aufgehoben.",
       "time": 1795334759,
       "translated": false
@@ -2139,7 +2163,7 @@
     }
   ],
   "rating": 4.8,
-  "reviewCount": 404,
+  "reviewCount": 405,
   "summary": [],
-  "lastUpdated": "2026-12-04T13:58:43.492Z"
+  "lastUpdated": "2026-12-07T16:39:10.540Z"
 }

@@ -23,6 +23,16 @@
       "translated": false
     },
     {
+      "author_name": "Kirsten Wurm",
+      "author_url": "https://www.google.com/maps/contrib/105986710747338599967/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKm__zYv8QcDPPe1WFusyUgVMcycffK1uO7_Dk9u4pBFXCY9g=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
+      "text": "",
+      "time": 1795980806,
+      "translated": false
+    },
+    {
       "author_name": "Suzan Baran",
       "author_url": "https://www.google.com/maps/contrib/102592170448529554198/reviews",
       "language": "de",
@@ -70,6 +80,16 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWnJOemFqp1Yp-7A89m319arxy_CSMK6ekV2zbDSeYBiSv0wO0=s128-c0x00000000-cc-rp-mo-ba4",
       "rating": 5,
       "relative_time_description": "vor 3 Wochen",
+      "text": "",
+      "time": 1793989287,
+      "translated": false
+    },
+    {
+      "author_name": "Heike Hebler",
+      "author_url": "https://www.google.com/maps/contrib/109266919637348770372/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWnJOemFqp1Yp-7A89m319arxy_CSMK6ekV2zbDSeYBiSv0wO0=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 5,
+      "relative_time_description": "vor einem Monat",
       "text": "",
       "time": 1793989287,
       "translated": false
@@ -1418,5 +1438,5 @@
   "rating": 3.6,
   "reviewCount": 136,
   "summary": [],
-  "lastUpdated": "2026-12-04T13:58:45.887Z"
+  "lastUpdated": "2026-12-07T16:39:12.888Z"
 }

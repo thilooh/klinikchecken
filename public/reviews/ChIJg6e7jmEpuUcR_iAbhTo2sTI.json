@@ -1,6 +1,16 @@
 {
   "reviews": [
     {
+      "author_name": "Dania Aldershawi",
+      "author_url": "https://www.google.com/maps/contrib/110093216833182551097/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLD8o5YlgOGSMNm7TJ5UlLvLKmmA2PPhufyhex9JzZv4CqIAw=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796420529,
+      "translated": false
+    },
+    {
       "author_name": "Majed Juma",
       "author_url": "https://www.google.com/maps/contrib/114714853783937092260/reviews",
       "language": "de",
@@ -44,6 +54,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLTZ2lNZUE2QLfdfhc3l8ptex97Vq_sDv584WPH5jzZnbpVQA=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor einer Woche",
+      "text": "Super arzt.klärt immer gut auf.\nUnd super Team.\nEgal wie voll die Praxis ist,\nDoe mädels haben immer ein Lächeln 😃\n⭐️⭐️⭐️⭐️⭐️⭐️⭐️⭐️⭐️⭐️⭐️⭐️",
+      "time": 1795432787,
+      "translated": false
+    },
+    {
+      "author_name": "Melanie Löwer",
+      "author_url": "https://www.google.com/maps/contrib/100877577459351243351/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLTZ2lNZUE2QLfdfhc3l8ptex97Vq_sDv584WPH5jzZnbpVQA=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 2 Wochen",
       "text": "Super arzt.klärt immer gut auf.\nUnd super Team.\nEgal wie voll die Praxis ist,\nDoe mädels haben immer ein Lächeln 😃\n⭐️⭐️⭐️⭐️⭐️⭐️⭐️⭐️⭐️⭐️⭐️⭐️",
       "time": 1795432787,
       "translated": false
@@ -68,6 +90,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWDK-wqHohNSykPYuSQPysUM3JRdMfW_6Zpw4l2imVVZj8ufnHL=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor einer Woche",
+      "text": "Mein Vater war über zwei Jahre bei Dr. Nasif in Behandlung und wir sind rundum zufrieden. Er wurde während der gesamten Zeit hervorragend betreut und behandelt. Dr. Nasif ist sehr kompetent, freundlich und nimmt sich Zeit für seine Patienten.\nAuch das gesamte Praxisteam, insbesondere die Helferinnen, war stets unglaublich freundlich, herzlich und hilfsbereit.\nEin großes Dankeschön an Dr. Nasif und sein gesamtes Team für die tolle Betreuung. Wir können die Praxis uneingeschränkt weiterempfehlen!",
+      "time": 1795196520,
+      "translated": false
+    },
+    {
+      "author_name": "Taroub El.",
+      "author_url": "https://www.google.com/maps/contrib/105001558504390350153/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWDK-wqHohNSykPYuSQPysUM3JRdMfW_6Zpw4l2imVVZj8ufnHL=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 2 Wochen",
       "text": "Mein Vater war über zwei Jahre bei Dr. Nasif in Behandlung und wir sind rundum zufrieden. Er wurde während der gesamten Zeit hervorragend betreut und behandelt. Dr. Nasif ist sehr kompetent, freundlich und nimmt sich Zeit für seine Patienten.\nAuch das gesamte Praxisteam, insbesondere die Helferinnen, war stets unglaublich freundlich, herzlich und hilfsbereit.\nEin großes Dankeschön an Dr. Nasif und sein gesamtes Team für die tolle Betreuung. Wir können die Praxis uneingeschränkt weiterempfehlen!",
       "time": 1795196520,
       "translated": false
@@ -98,6 +132,16 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocI__G1IK2jtMjqlEitAC531wyPB_5Ky2aNAui7vJdxMmyGeYg=s128-c0x00000000-cc-rp-mo-ba3",
       "rating": 5,
       "relative_time_description": "vor 2 Wochen",
+      "text": "",
+      "time": 1794845775,
+      "translated": false
+    },
+    {
+      "author_name": "Khadija",
+      "author_url": "https://www.google.com/maps/contrib/117410373275856929447/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocI__G1IK2jtMjqlEitAC531wyPB_5Ky2aNAui7vJdxMmyGeYg=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "vor 3 Wochen",
       "text": "",
       "time": 1794845775,
       "translated": false
@@ -1766,11 +1810,11 @@
     }
   ],
   "rating": 4.9,
-  "reviewCount": 189,
+  "reviewCount": 190,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-04T13:58:59.453Z"
+  "lastUpdated": "2026-12-07T16:39:26.962Z"
 }

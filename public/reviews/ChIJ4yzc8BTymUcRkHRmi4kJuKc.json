@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "WK International",
+      "author_url": "https://www.google.com/maps/contrib/104898704031912328162/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXkjNUMLatWQTsCj56M2ZkJMHtLm1psr4bDZB1U6lakrv0k30A=s128-c0x00000000-cc-rp-mo",
+      "rating": 1,
+      "relative_time_description": "vor einer Woche",
+      "text": "Frau Dr Brück war als Hautärztin eine Persönlichkeit in Reutlingen und mehr als nur kompetent in allen Anforderungen.\nIch wünsche dem Nachfolger eine ähnliche Kompetenz und vor allen Dingen mehr Einfühlungsvermögen in den Patienten.\nDas Durchlaufprozedere von 7 Minuten pro Patient wie in den Krankenhäusern ist in privaten Praxen, nicht unbedingt angebracht. Vor allen Dingen, um Vertrauen beim Patienten aufzubauen.",
+      "time": 1795973635,
+      "translated": false
+    },
+    {
       "author_name": "Nicky",
       "author_url": "https://www.google.com/maps/contrib/116904432208621912626/reviews",
       "language": "de",
@@ -8,6 +20,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKfVLcgxJoKhya5OPowMGDkxexStxipjvm8X5P0_n6n7x-KrQM=s128-c0x00000000-cc-rp-mo-ba2",
       "rating": 1,
       "relative_time_description": "in der letzten Woche",
+      "text": "Ich kann die vielen guten Rezessionen leider überhaupt nicht nachvollziehen. Ich war bei der Ärztin in Weiterbildung in Behandlung. Noch nie so eine schlechte Hautkrebsvorsorge erlebt. Weder Kopf noch Mundinnenraum, Zehenzwischenräume oder Intimbereich wurden angeschaut. Dass hab ich woanders sehr viel gründlicher erlebt. Es kann sehr gut sein dass an diesen Stellen etwas auffälliges war dass übersehen würde. Habe den Vorfall der Krankenkasse gemeldet. Sowas geht gar nicht. Hauptsache das Geld für die Vorsorge kassieren.",
+      "time": 1795792102,
+      "translated": false
+    },
+    {
+      "author_name": "Nicky",
+      "author_url": "https://www.google.com/maps/contrib/116904432208621912626/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKfVLcgxJoKhya5OPowMGDkxexStxipjvm8X5P0_n6n7x-KrQM=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 1,
+      "relative_time_description": "vor einer Woche",
       "text": "Ich kann die vielen guten Rezessionen leider überhaupt nicht nachvollziehen. Ich war bei der Ärztin in Weiterbildung in Behandlung. Noch nie so eine schlechte Hautkrebsvorsorge erlebt. Weder Kopf noch Mundinnenraum, Zehenzwischenräume oder Intimbereich wurden angeschaut. Dass hab ich woanders sehr viel gründlicher erlebt. Es kann sehr gut sein dass an diesen Stellen etwas auffälliges war dass übersehen würde. Habe den Vorfall der Krankenkasse gemeldet. Sowas geht gar nicht. Hauptsache das Geld für die Vorsorge kassieren.",
       "time": 1795792102,
       "translated": false
@@ -136,6 +160,16 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocL3q-rnAw_02OKTHb78uVHsSlHcn8Dns02fICXtdGmvXDA3ow=s128-c0x00000000-cc-rp-mo-ba2",
       "rating": 4,
       "relative_time_description": "vor 4 Wochen",
+      "text": "",
+      "time": 1793966258,
+      "translated": false
+    },
+    {
+      "author_name": "Mutschler Klaus",
+      "author_url": "https://www.google.com/maps/contrib/109056610850584568709/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocL3q-rnAw_02OKTHb78uVHsSlHcn8Dns02fICXtdGmvXDA3ow=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 4,
+      "relative_time_description": "vor einem Monat",
       "text": "",
       "time": 1793966258,
       "translated": false
@@ -1579,12 +1613,12 @@
       "translated": false
     }
   ],
-  "rating": 4.6,
-  "reviewCount": 99,
+  "rating": 4.5,
+  "reviewCount": 100,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-04T13:59:26.761Z"
+  "lastUpdated": "2026-12-07T16:39:55.585Z"
 }

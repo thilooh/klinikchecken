@@ -1,6 +1,26 @@
 {
   "reviews": [
     {
+      "author_name": "Julia S",
+      "author_url": "https://www.google.com/maps/contrib/100937223862405505121/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocL7MiqXGYe_fFAjhsesEWc99qNH_2CSby0YPhYihI8B692Eww=s128-c0x00000000-cc-rp-mo",
+      "rating": 1,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796659901,
+      "translated": false
+    },
+    {
+      "author_name": "Klaus Weisensee",
+      "author_url": "https://www.google.com/maps/contrib/103269319164777834461/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjV39n-bBcUnoTOARw_qR7OqosDLskp5R5eL4-2iVuj9rIIVX73y=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796572225,
+      "translated": false
+    },
+    {
       "author_name": "Susanne Harper",
       "author_url": "https://www.google.com/maps/contrib/113137130040042547153/reviews",
       "language": "de",
@@ -128,6 +148,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJfZXm96JslQgRfAtwaLv6dFMJSfBjUJ487pKrwlpoz-J8bmA=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor 4 Wochen",
+      "text": "Ich habe mich gestern am 4.11. ,einer Venen Op unterzogen . Alle waren sehr freundlich ,arbeiteten zielgerichtet , der Chef hat ein lustige Art an sich (mit seinen Sprüchen) . Habe keine Schmerzen , weder gestern ,noch heute bei der Kontrolluntersuchung bei  Frau Doktor 🐝 super nett 💐 tolles Ergebnis 👍🏿",
+      "time": 1793885783,
+      "translated": false
+    },
+    {
+      "author_name": "Regina Langenau",
+      "author_url": "https://www.google.com/maps/contrib/107529161811052469532/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJfZXm96JslQgRfAtwaLv6dFMJSfBjUJ487pKrwlpoz-J8bmA=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor einem Monat",
       "text": "Ich habe mich gestern am 4.11. ,einer Venen Op unterzogen . Alle waren sehr freundlich ,arbeiteten zielgerichtet , der Chef hat ein lustige Art an sich (mit seinen Sprüchen) . Habe keine Schmerzen , weder gestern ,noch heute bei der Kontrolluntersuchung bei  Frau Doktor 🐝 super nett 💐 tolles Ergebnis 👍🏿",
       "time": 1793885783,
       "translated": false
@@ -1942,11 +1974,11 @@
     }
   ],
   "rating": 4.5,
-  "reviewCount": 209,
+  "reviewCount": 210,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-04T13:59:22.823Z"
+  "lastUpdated": "2026-12-07T16:39:51.544Z"
 }

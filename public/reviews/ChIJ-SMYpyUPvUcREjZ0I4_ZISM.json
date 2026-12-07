@@ -13,6 +13,18 @@
       "translated": false
     },
     {
+      "author_name": "IGOR PFC",
+      "author_url": "https://www.google.com/maps/contrib/118301335024058213005/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWCl9w0te_lj7p8Kl4qRDiuHojE5KaslRTOiR3QUVAqDFxSQ7bi=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
+      "text": "„Meine Frau wurde am 18. November im Venenzentrum in Frankfurt an den Venen operiert und fühlt sich nach dem Eingriff sehr wohl. Von Anfang bis Ende war alles völlig transparent und verlief ohne jegliche Komplikationen. Das gesamte Personal war äußerst freundlich und zuvorkommend, sodass niemand zögern muss, sich hier operieren zu lassen – man fühlt sich wirklich in sicheren Händen. Wir hatten befürchtet, dass eine große Narbe zurückbleibt, aber nachdem alles verheilt ist, sieht man überhaupt nichts mehr – als hätte es gar keine Operation gegeben. Wir sind rundum zufrieden und können dieses Zentrum jedem wärmstens empfehlen!“",
+      "time": 1795951618,
+      "translated": false
+    },
+    {
       "author_name": "Katrin Mariacher",
       "author_url": "https://www.google.com/maps/contrib/113871503058535118643/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLuiDD7PLTji4kXmvJNeIm2T6hWiOnexOpn_VrSEp5WFiPLRg=s128-c0x00000000-cc-rp-mo",
@@ -28,6 +40,16 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLuiDD7PLTji4kXmvJNeIm2T6hWiOnexOpn_VrSEp5WFiPLRg=s128-c0x00000000-cc-rp-mo",
       "rating": 4,
       "relative_time_description": "vor einer Woche",
+      "text": "",
+      "time": 1795192165,
+      "translated": false
+    },
+    {
+      "author_name": "Katrin Mariacher",
+      "author_url": "https://www.google.com/maps/contrib/113871503058535118643/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLuiDD7PLTji4kXmvJNeIm2T6hWiOnexOpn_VrSEp5WFiPLRg=s128-c0x00000000-cc-rp-mo",
+      "rating": 4,
+      "relative_time_description": "vor 2 Wochen",
       "text": "",
       "time": 1795192165,
       "translated": false
@@ -128,6 +150,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIrRnMjk7WfrTIBz1NliWdkzgS-8lxH_Gfouepdef4W2zn1ag=s128-c0x00000000-cc-rp-mo-ba3",
       "rating": 5,
       "relative_time_description": "vor 4 Wochen",
+      "text": "Tolles Team, tolle Praxis.\nOP ist super verlaufen. Keine Schmerzen oder irgendwelche Probleme. Alles wurde verständlich erklärt.\nKann man definitiv nur weiterempfehlen 👌.",
+      "time": 1793881729,
+      "translated": false
+    },
+    {
+      "author_name": "U. Caspar",
+      "author_url": "https://www.google.com/maps/contrib/115647247824651067527/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIrRnMjk7WfrTIBz1NliWdkzgS-8lxH_Gfouepdef4W2zn1ag=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "vor einem Monat",
       "text": "Tolles Team, tolle Praxis.\nOP ist super verlaufen. Keine Schmerzen oder irgendwelche Probleme. Alles wurde verständlich erklärt.\nKann man definitiv nur weiterempfehlen 👌.",
       "time": 1793881729,
       "translated": false
@@ -1760,5 +1794,5 @@
   "rating": 4.9,
   "reviewCount": 177,
   "summary": [],
-  "lastUpdated": "2026-12-04T13:58:44.970Z"
+  "lastUpdated": "2026-12-07T16:39:11.874Z"
 }

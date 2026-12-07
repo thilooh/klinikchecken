@@ -1,6 +1,30 @@
 {
   "reviews": [
     {
+      "author_name": "Pınar Alsan",
+      "author_url": "https://www.google.com/maps/contrib/118291740190778492759/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjU5DWZbnx0nThX9HMtFUf890osDgNTwKNeLjV190_pPVt_uHfAr=s128-c0x00000000-cc-rp-mo",
+      "rating": 1,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Bei meinem Termin wirkte Dr. Broichmann sehr lustlos. Er hat mich während des Gesprächs kaum angesehen, und ich hatte das Gefühl, dass er mich schnell abfertigen wollte. Er hat mir ein Medikament verschrieben, aber mir nicht verständlich erklärt, was ich habe oder wofür das Medikament gedacht ist. Ich bin mit offenen Fragen nach Hause gegangen und habe mich mit meinen Beschwerden nicht ernst genommen gefühlt.",
+      "time": 1796640866,
+      "translated": false
+    },
+    {
+      "author_name": "Марʼяна",
+      "author_url": "https://www.google.com/maps/contrib/110471936127575616325/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXBV20n7ZJLD2maWHGoZgUQ910HFkwwK5-N6Qfj0Jl2IN9dXRE=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Im Hautcentrum war sehr sauber und die Atmosphäre war sehr freundlich.\nDr. Angelika Jetter hat mir geholfen und hat nur die notwendigen Medikamente verschrieben. Vielen Dank.",
+      "time": 1796403074,
+      "translated": false
+    },
+    {
       "author_name": "xeno1215",
       "author_url": "https://www.google.com/maps/contrib/105606220057143900646/reviews",
       "language": "de",
@@ -2145,12 +2169,12 @@
       "translated": false
     }
   ],
-  "rating": 4.3,
-  "reviewCount": 176,
+  "rating": 4.2,
+  "reviewCount": 178,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-04T13:59:10.318Z"
+  "lastUpdated": "2026-12-07T16:39:38.221Z"
 }

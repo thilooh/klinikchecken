@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Oliver I.",
+      "author_url": "https://www.google.com/maps/contrib/108608402013438061915/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocK12I9RuSeS-1SSSKRT6Dr7WYeYgtTtl1-iwAKRcFWBlfAumQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 2,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Leider bin ich vom weiteren Umgang der Praxis mit mir als Patienten sehr enttäuscht.\n\nZunächst möchte ich betonen, dass Frau Dr. Bohne bei meinem damaligen Untersuchungstermin Ende September 2026 freundlich war und sich meine Hautprobleme angesehen hat.\n\nAls sich meine Hautveränderungen Ende Oktober 2026 jedoch deutlich verschlechterten, suchte ich einen anderen Hautarzt auf, da der mir angebotene Kontrolltermin bei Frau Dr. Bohne erst am 10.11.2026 möglich gewesen wäre. Dort wurde eine Gewebeprobe entnommen. Den Termin bei Frau Dr. Bohne sagte ich anschließend rechtzeitig und höflich ab.\n\nAm 30.11.2026 wandte ich mich aufgrund weiterhin bestehender Hautprobleme erneut an die Praxis und bat um eine dermatologische Untersuchung und Behandlung.\n\nZu meiner Enttäuschung wurde mir mitgeteilt, dass ich durch den Besuch eines anderen Hautarztes offenbar kein Vertrauen mehr in die Expertise der Praxis hätte. Ich solle mich deshalb auch künftig an den anderen Dermatologen wenden.\n\nIch kann nachvollziehen, dass ein zwischenzeitlicher Arztwechsel Fragen hinsichtlich der weiteren Betreuung aufwirft. Allerdings erfolgte dieser ausschließlich aufgrund der zunehmenden Verschlechterung meiner Beschwerden und der Wartezeit bis zum angebotenen Kontrolltermin. Daraus grundsätzlich mangelndes Vertrauen abzuleiten, halte ich für nicht gerechtfertigt.\n\nAuch auf meine erneute schriftliche Nachfrage vom 02.12.2026 wurde ich lediglich an den zuletzt behandelnden Dermatologen verwiesen.\n\nIch finde diesen Umgang mit mir als Patienten sehr bedauerlich. Gerade bei länger bestehenden gesundheitlichen Beschwerden hätte ich mir mehr Verständnis und eine differenziertere Betrachtung meiner Situation gewünscht.\n\nDie ursprüngliche Untersuchung empfand ich als freundlich, der anschließende Umgang mit meinem Wunsch nach weiterer Behandlung hat mich jedoch sehr enttäuscht.\n\nAufgrund dieser persönlichen Erfahrung kann ich die Praxis leider nicht empfehlen.",
+      "time": 1796399405,
+      "translated": false
+    },
+    {
       "author_name": "Jochen Popp",
       "author_url": "https://www.google.com/maps/contrib/106663733348084855360/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjV40ZVi2WkTcKBmK52QxxDAiJz-oZuepLcdFrvTus1OyTcqq93J=s128-c0x00000000-cc-rp-mo-ba4",
@@ -958,11 +970,11 @@
     }
   ],
   "rating": 4.9,
-  "reviewCount": 74,
+  "reviewCount": 75,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Moderne Behandlungsmethoden werden professionell und sorgfältig eingesetzt",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-04T13:59:06.536Z"
+  "lastUpdated": "2026-12-07T16:39:34.216Z"
 }

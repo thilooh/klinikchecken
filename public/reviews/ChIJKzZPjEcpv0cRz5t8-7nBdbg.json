@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "R Ratlos",
+      "author_url": "https://www.google.com/maps/contrib/101934979114414030070/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKx-3uuuPjgg33Drd3CoaEY34uHSd7tF2a0NGe1LAXoOhrqP_4=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 1,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Die Praxis und das Personal machen einen guten Eindruck, dafür vergebe ich gerne einen Stern.  Dr. Linz kann ich aber  überhaupt nicht empfehlen.",
+      "time": 1796488722,
+      "translated": false
+    },
+    {
       "author_name": "Nihilowski",
       "author_url": "https://www.google.com/maps/contrib/100271503375281568714/reviews",
       "language": "de",
@@ -28,6 +40,16 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJCKYEMX_yosaN4KdUW-th4nKIPb0e9oWH8eZqPXQICX0Y5xw=s128-c0x00000000-cc-rp-mo-ba4",
       "rating": 4,
       "relative_time_description": "vor einer Woche",
+      "text": "",
+      "time": 1795186883,
+      "translated": false
+    },
+    {
+      "author_name": "Hildegard Dudziak",
+      "author_url": "https://www.google.com/maps/contrib/115003576273681149469/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJCKYEMX_yosaN4KdUW-th4nKIPb0e9oWH8eZqPXQICX0Y5xw=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 4,
+      "relative_time_description": "vor 2 Wochen",
       "text": "",
       "time": 1795186883,
       "translated": false
@@ -64,6 +86,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJ4cDMxdnYSeRJqDVeYPpqbAuyDHC4qSTBT5urKJJpbEhT_fA=s128-c0x00000000-cc-rp-mo-ba4",
       "rating": 5,
       "relative_time_description": "vor 2 Wochen",
+      "text": "Sehr kompetent und freundliches Personal.",
+      "time": 1794666524,
+      "translated": false
+    },
+    {
+      "author_name": "Frank Molitor",
+      "author_url": "https://www.google.com/maps/contrib/114730319136032249701/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJ4cDMxdnYSeRJqDVeYPpqbAuyDHC4qSTBT5urKJJpbEhT_fA=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 5,
+      "relative_time_description": "vor 3 Wochen",
       "text": "Sehr kompetent und freundliches Personal.",
       "time": 1794666524,
       "translated": false
@@ -1878,11 +1912,11 @@
     }
   ],
   "rating": 4.4,
-  "reviewCount": 250,
+  "reviewCount": 251,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt"
   ],
-  "lastUpdated": "2026-12-04T13:59:19.591Z"
+  "lastUpdated": "2026-12-07T16:39:48.066Z"
 }

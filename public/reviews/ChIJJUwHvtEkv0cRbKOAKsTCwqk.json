@@ -31,6 +31,16 @@
       "translated": false
     },
     {
+      "author_name": "Elke Budde",
+      "author_url": "https://www.google.com/maps/contrib/106998122518500851162/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUyWkwq20y8GHfhaVk_w3h5oBBBKpCETpEb1mRyIPtWXOYbBf6m=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 4,
+      "relative_time_description": "vor 2 Wochen",
+      "text": "",
+      "time": 1795339707,
+      "translated": false
+    },
+    {
       "author_name": "Heinz-Gerd Fischer",
       "author_url": "https://www.google.com/maps/contrib/116099626657692678983/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocL6uhD8YAIxVqn6D6Ev_BDrVWLLd8yXawu96RpeO3OuRaYHEw=s128-c0x00000000-cc-rp-mo",
@@ -56,6 +66,16 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocL6uhD8YAIxVqn6D6Ev_BDrVWLLd8yXawu96RpeO3OuRaYHEw=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor 2 Wochen",
+      "text": "",
+      "time": 1794597427,
+      "translated": false
+    },
+    {
+      "author_name": "Heinz-Gerd Fischer",
+      "author_url": "https://www.google.com/maps/contrib/116099626657692678983/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocL6uhD8YAIxVqn6D6Ev_BDrVWLLd8yXawu96RpeO3OuRaYHEw=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 3 Wochen",
       "text": "",
       "time": 1794597427,
       "translated": false
@@ -1033,5 +1053,5 @@
   "rating": 4.8,
   "reviewCount": 85,
   "summary": [],
-  "lastUpdated": "2026-12-04T13:58:42.273Z"
+  "lastUpdated": "2026-12-07T16:39:09.336Z"
 }

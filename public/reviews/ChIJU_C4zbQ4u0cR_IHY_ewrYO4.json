@@ -31,6 +31,16 @@
       "translated": false
     },
     {
+      "author_name": "Ира Завизен",
+      "author_url": "https://www.google.com/maps/contrib/116293006204992467438/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUBMYEAKDrhdQ21FojvXBVVidFsOu--FEiPzVxCm8I0WQhxq2bf=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "vor 3 Wochen",
+      "text": "",
+      "time": 1794727987,
+      "translated": false
+    },
+    {
       "author_name": "Tina 83",
       "author_url": "https://www.google.com/maps/contrib/110220609267095923738/reviews",
       "language": "de",
@@ -338,6 +348,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocI_fwEB-FzGNXVy2uEgU7jbBn2kKDAtjYIiG9GLRRWQwQDsCw=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor 2 Monaten",
+      "text": "Herr Dr. Krokowski ist ein sehr kompetenter und freundlicher Arzt. Er beantwortet jederzeit alle Fragen höflich und verständlich. Ich fühle mich bei ihm sehr gut aufgehoben. Auch das praxis-team ist sehr hilfsbereit.",
+      "time": 1788813839,
+      "translated": false
+    },
+    {
+      "author_name": "T. B.",
+      "author_url": "https://www.google.com/maps/contrib/102687794618000278631/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocI_fwEB-FzGNXVy2uEgU7jbBn2kKDAtjYIiG9GLRRWQwQDsCw=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 3 Monaten",
       "text": "Herr Dr. Krokowski ist ein sehr kompetenter und freundlicher Arzt. Er beantwortet jederzeit alle Fragen höflich und verständlich. Ich fühle mich bei ihm sehr gut aufgehoben. Auch das praxis-team ist sehr hilfsbereit.",
       "time": 1788813839,
       "translated": false
@@ -1036,5 +1058,5 @@
     "Vereinzelt werden längere Wartezeiten erwähnt, Termine sind gut planbar",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt"
   ],
-  "lastUpdated": "2026-12-04T13:59:11.499Z"
+  "lastUpdated": "2026-12-07T16:39:39.548Z"
 }

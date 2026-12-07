@@ -1,6 +1,16 @@
 {
   "reviews": [
     {
+      "author_name": "Martina Redemann",
+      "author_url": "https://www.google.com/maps/contrib/101924431760512526893/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocK54iP96kDRJdLSeD0ajf0l5liKAhNEc5DCtlFrZBGJTc8XfQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 4,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796582282,
+      "translated": false
+    },
+    {
       "author_name": "Lieselotte Bayer",
       "author_url": "https://www.google.com/maps/contrib/107250404769874719785/reviews",
       "language": "de",
@@ -85,6 +95,18 @@
       "translated": false
     },
     {
+      "author_name": "Marc Hanneforth",
+      "author_url": "https://www.google.com/maps/contrib/108603594307896232868/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJaztmxI4Lk9g6HSkuhTpwuUry6FsHHXE0TVIfhv3mdpf-rSQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 3 Wochen",
+      "text": "Eine tolle und sehr kompetente Ärztin. Wir fühlen uns mit der ganzen Familie super aufgehoben.",
+      "time": 1794591644,
+      "translated": false
+    },
+    {
       "author_name": "mario Bütow",
       "author_url": "https://www.google.com/maps/contrib/117696100146591586284/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJYn1gOVnN3tP9Gg-dW7rjRuEM9ngSz_tVaDWz2yvs1y4PcUg=s128-c0x00000000-cc-rp-mo",
@@ -130,6 +152,16 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJYn1gOVnN3tP9Gg-dW7rjRuEM9ngSz_tVaDWz2yvs1y4PcUg=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor 4 Wochen",
+      "text": "",
+      "time": 1793893180,
+      "translated": false
+    },
+    {
+      "author_name": "mario Bütow",
+      "author_url": "https://www.google.com/maps/contrib/117696100146591586284/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJYn1gOVnN3tP9Gg-dW7rjRuEM9ngSz_tVaDWz2yvs1y4PcUg=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor einem Monat",
       "text": "",
       "time": 1793893180,
       "translated": false
@@ -1900,5 +1932,5 @@
     "Moderne Behandlungsmethoden werden professionell eingesetzt",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt"
   ],
-  "lastUpdated": "2026-12-04T13:59:32.448Z"
+  "lastUpdated": "2026-12-07T16:40:01.656Z"
 }

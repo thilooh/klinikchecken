@@ -1,6 +1,30 @@
 {
   "reviews": [
     {
+      "author_name": "Tim Schroedter",
+      "author_url": "https://www.google.com/maps/contrib/112376383538546753157/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocL1_sJclzHioQ4GQKZS3iKFFAtr5I1YkoK2JlpMod2aQeJGgg=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Modernes Ambiente, super nette Angestellte mit Geduld, sympathische und auch lustig-lockere Ärztin, die mich bei meinem ersten Hautscreening untersu hat hat",
+      "time": 1796565973,
+      "translated": false
+    },
+    {
+      "author_name": "Petra J",
+      "author_url": "https://www.google.com/maps/contrib/116815263520818419301/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocL2znznRXqnoPLHAQphVVU3T5puQvUpejR7RqS-xwRq13hPHA=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Fr.Dr.Schilling ist sehr kompetent,freundlich und motivierend.\nSie unterstützt positiv das Durchhalten des Heilungsprozesses zielführend.",
+      "time": 1796401408,
+      "translated": false
+    },
+    {
       "author_name": "Klaus",
       "author_url": "https://www.google.com/maps/contrib/105667204422722305754/reviews",
       "language": "de",
@@ -2406,11 +2430,11 @@
     }
   ],
   "rating": 4.7,
-  "reviewCount": 396,
+  "reviewCount": 398,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-04T13:59:10.549Z"
+  "lastUpdated": "2026-12-07T16:39:38.470Z"
 }

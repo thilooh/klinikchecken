@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Erkan Selvi",
+      "author_url": "https://www.google.com/maps/contrib/105638863996688906610/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIljf9nGn_b4hnVjoTEWb_9PwC75jZjDuRhM53oabGsnhIalg=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Sehr freundliche Aufnahme nette strahlende Leute",
+      "time": 1796627668,
+      "translated": false
+    },
+    {
       "author_name": "Steff",
       "author_url": "https://www.google.com/maps/contrib/117277463639649884363/reviews",
       "language": "de",
@@ -8,6 +20,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUsJ6gZS5VtkziFM5u3xkOYUZCzCo_vx_PmcV1OKa1WqpnFqH-iNw=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "in der letzten Woche",
+      "text": "Frau Dr.Pötter ist sehr zu empfehlen! Sehr kompetente und nette Ärztin. Habe mich sehr gut aufgehoben gefühlt!",
+      "time": 1795816484,
+      "translated": false
+    },
+    {
+      "author_name": "Steff",
+      "author_url": "https://www.google.com/maps/contrib/117277463639649884363/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUsJ6gZS5VtkziFM5u3xkOYUZCzCo_vx_PmcV1OKa1WqpnFqH-iNw=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
       "text": "Frau Dr.Pötter ist sehr zu empfehlen! Sehr kompetente und nette Ärztin. Habe mich sehr gut aufgehoben gefühlt!",
       "time": 1795816484,
       "translated": false
@@ -2016,11 +2040,11 @@
     }
   ],
   "rating": 4.9,
-  "reviewCount": 158,
+  "reviewCount": 159,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-04T13:58:52.598Z"
+  "lastUpdated": "2026-12-07T16:39:20.024Z"
 }

@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Lotte Simba",
+      "author_url": "https://www.google.com/maps/contrib/101912706225374084971/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJThlE8B5xeXNiQZ8jstY6yKm4RD45ooJjYLMErEZmsyqCruA=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Tolle Praxis, eine Seltenheit heutzutage, Mega gut organisiert, sympathisch, emphatisch und wie ich finde nur zu empfehlen.",
+      "time": 1796659443,
+      "translated": false
+    },
+    {
       "author_name": "Reinhard Fries",
       "author_url": "https://www.google.com/maps/contrib/102458686371347243374/reviews",
       "language": "de",
@@ -28,6 +40,16 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKa-cCO3bN3o3_6rv0tRfBIkPpe43tdIhw4X08kggVZiYX056C9=s128-c0x00000000-cc-rp-mo-ba2",
       "rating": 5,
       "relative_time_description": "vor einer Woche",
+      "text": "",
+      "time": 1795353684,
+      "translated": false
+    },
+    {
+      "author_name": "K. K.",
+      "author_url": "https://www.google.com/maps/contrib/114809417650715462249/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKa-cCO3bN3o3_6rv0tRfBIkPpe43tdIhw4X08kggVZiYX056C9=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "vor 2 Wochen",
       "text": "",
       "time": 1795353684,
       "translated": false
@@ -1850,11 +1872,11 @@
     }
   ],
   "rating": 4.6,
-  "reviewCount": 93,
+  "reviewCount": 94,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-04T13:59:12.006Z"
+  "lastUpdated": "2026-12-07T16:39:40.136Z"
 }

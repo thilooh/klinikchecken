@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Sebastian S",
+      "author_url": "https://www.google.com/maps/contrib/114466258522050110469/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLOn3L2q6pegNgfa0zcOEWDK6NGz45IAcFp9p-oFLoAWoCm5Q=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Ich war mit der phlebologischen Behandlung hier sehr zufrieden. Ein Lob an das Team!",
+      "time": 1796562537,
+      "translated": false
+    },
+    {
       "author_name": "Zana Khalvandi",
       "author_url": "https://www.google.com/maps/contrib/107076724967434783617/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJzUCfYoS8KnIaJFt6vf5_u6SE3al4Xqbdz1407Zz0nC-PuPQ=s128-c0x00000000-cc-rp-mo",
@@ -36,6 +48,16 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLunBriCNLfw1Eom9EQCRku6jLhuxt1M6ejrtmH7zDVkodtsg=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1795890263,
+      "translated": false
+    },
+    {
+      "author_name": "Wiking Jurasky",
+      "author_url": "https://www.google.com/maps/contrib/115914251975041678896/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLunBriCNLfw1Eom9EQCRku6jLhuxt1M6ejrtmH7zDVkodtsg=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
       "text": "",
       "time": 1795890263,
       "translated": false
@@ -2172,11 +2194,11 @@
     }
   ],
   "rating": 4.7,
-  "reviewCount": 474,
+  "reviewCount": 475,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt",
     "Praxis mit sehr guten Bewertungen für Besenreiser-Behandlung"
   ],
-  "lastUpdated": "2026-12-04T13:59:01.482Z"
+  "lastUpdated": "2026-12-07T16:39:28.687Z"
 }

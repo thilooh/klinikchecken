@@ -1,6 +1,28 @@
 {
   "reviews": [
     {
+      "author_name": "Medya Taher",
+      "author_url": "https://www.google.com/maps/contrib/113561004914869767877/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUhOj5dqnfXLa8wWbcDmCuadDACvxniArcKVShIkSRx8W64b0zsaA=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796650094,
+      "translated": false
+    },
+    {
+      "author_name": "Max Zimmermann",
+      "author_url": "https://www.google.com/maps/contrib/108077692433507241678/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLKM5gVakOyAcTEziP-e31mdAArGZLYi7iekbSryn7VNUbrSg=s128-c0x00000000-cc-rp-mo",
+      "rating": 1,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Absolut enttäuschend und nicht empfehlenswert!\n\nMein Termin war um 13:30 Uhr, ich war bereits um 13:00 Uhr vor Ort. Trotzdem wurde ich erst um 14:30 Uhr aufgerufen. Das Wartezimmer war völlig überfüllt. Offensichtlich werden zu viele Termine gleichzeitig vergeben.\n\nNach insgesamt 90 Minuten Wartezeit nahm sich die Ärztin gerade einmal drei Minuten Zeit für mich. Das gesamte Gespräch wirkte extrem hektisch, und ich hatte den Eindruck, dass sie mich möglichst schnell loswerden wollte, um den nächsten Patienten aufzurufen.\n\nFür mich steht hier offenbar die Quantität der Patienten über der Qualität der Betreuung. Als Patient erwarte ich Respekt, eine vernünftige Terminplanung und ausreichend Zeit für meine Anliegen.\n\nSo stelle ich mir eine professionelle ärztliche Betreuung definitiv nicht vor. Nie wieder!",
+      "time": 1796476261,
+      "translated": false
+    },
+    {
       "author_name": "Kai Gabler",
       "author_url": "https://www.google.com/maps/contrib/101910894233453541518/reviews",
       "language": "de",
@@ -20,6 +42,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJ8FUnhgRupfqHems5JZ930sS480Q8K5bLyqSvds-mrapizVA=s128-c0x00000000-cc-rp-mo",
       "rating": 1,
       "relative_time_description": "vor einer Woche",
+      "text": "Enttäuschend, Termin zur Behandlung wurde vor drei Wochen vereinbart. Heute pünktlich vor Ort wurde uns eröffnet Fr. Dr. wäre nicht da. Man hätte gestern versucht mich telefonisch zu erreichen, hätte jedoch keine Rufnummer.  Ich erwiderte, dass man zur Terminvereinbarung durchaus noch in der Lage war mich telefonisch zu erreichen und das auch getan hat. Daraufhin wurde eine neue Aussage getätigt, ja, man hätte gestern doch mehrfach versucht mich telefonisch zu erreichen,  jedoch wäre die Rufnummer falsch. Eine wirklich peinliche Nummer!!! Und zur Krönung des ganzen wurde mir gesagt,  sie hoffe ich hätte keinen so langen Fahrtweg und ob ich nicht einen neuen Termin vereinbaren möchte.  Ähhh, kurz überlegen,  NEIN möchte ich nicht. Und für sowas habe ich extra frei genommen.  Für mich nie wieder.",
+      "time": 1795188778,
+      "translated": false
+    },
+    {
+      "author_name": "Kai Gabler",
+      "author_url": "https://www.google.com/maps/contrib/101910894233453541518/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJ8FUnhgRupfqHems5JZ930sS480Q8K5bLyqSvds-mrapizVA=s128-c0x00000000-cc-rp-mo",
+      "rating": 1,
+      "relative_time_description": "vor 2 Wochen",
       "text": "Enttäuschend, Termin zur Behandlung wurde vor drei Wochen vereinbart. Heute pünktlich vor Ort wurde uns eröffnet Fr. Dr. wäre nicht da. Man hätte gestern versucht mich telefonisch zu erreichen, hätte jedoch keine Rufnummer.  Ich erwiderte, dass man zur Terminvereinbarung durchaus noch in der Lage war mich telefonisch zu erreichen und das auch getan hat. Daraufhin wurde eine neue Aussage getätigt, ja, man hätte gestern doch mehrfach versucht mich telefonisch zu erreichen,  jedoch wäre die Rufnummer falsch. Eine wirklich peinliche Nummer!!! Und zur Krönung des ganzen wurde mir gesagt,  sie hoffe ich hätte keinen so langen Fahrtweg und ob ich nicht einen neuen Termin vereinbaren möchte.  Ähhh, kurz überlegen,  NEIN möchte ich nicht. Und für sowas habe ich extra frei genommen.  Für mich nie wieder.",
       "time": 1795188778,
       "translated": false
@@ -1814,11 +1848,11 @@
     }
   ],
   "rating": 4.7,
-  "reviewCount": 441,
+  "reviewCount": 443,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Moderne Behandlungsmethoden werden professionell und sorgfältig eingesetzt",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-04T13:58:58.994Z"
+  "lastUpdated": "2026-12-07T16:39:26.468Z"
 }

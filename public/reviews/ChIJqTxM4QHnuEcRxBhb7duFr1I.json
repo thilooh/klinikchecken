@@ -11,6 +11,16 @@
       "translated": false
     },
     {
+      "author_name": "Ancuța Chelariu",
+      "author_url": "https://www.google.com/maps/contrib/116553476131743782671/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocK4YeTN6Ee0KUUd4Cta2HGlkfzVhlRakmYyA0kkj85E6Vi8MQ=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
+      "text": "",
+      "time": 1795890548,
+      "translated": false
+    },
+    {
       "author_name": "Kerstin “Kickfighter” Verse",
       "author_url": "https://www.google.com/maps/contrib/102208381314123101147/reviews",
       "language": "de",
@@ -54,6 +64,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVaFXWReWTSkeaVyeqAL_JI1Vtq9e7n5sJVTAlw_cXMrcrs3vHPOQ=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor 3 Wochen",
+      "text": "Dr Topp ist ein sehr toller Arzt !",
+      "time": 1794205511,
+      "translated": false
+    },
+    {
+      "author_name": "Kerstin “Kickfighter” Verse",
+      "author_url": "https://www.google.com/maps/contrib/102208381314123101147/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVaFXWReWTSkeaVyeqAL_JI1Vtq9e7n5sJVTAlw_cXMrcrs3vHPOQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 4 Wochen",
       "text": "Dr Topp ist ein sehr toller Arzt !",
       "time": 1794205511,
       "translated": false
@@ -212,6 +234,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKyo4GiF3RfStLWY2z6u0Wmy-FfFWU7lT6SAXHCRI-5mONVGQ=s128-c0x00000000-cc-rp-mo-ba2",
       "rating": 5,
       "relative_time_description": "vor 4 Monaten",
+      "text": "Ein netter lieber Arzt ,würde immer wieder hingehen.",
+      "time": 1783581335,
+      "translated": false
+    },
+    {
+      "author_name": "Lydia",
+      "author_url": "https://www.google.com/maps/contrib/103315775810513606542/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKyo4GiF3RfStLWY2z6u0Wmy-FfFWU7lT6SAXHCRI-5mONVGQ=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "vor 5 Monaten",
       "text": "Ein netter lieber Arzt ,würde immer wieder hingehen.",
       "time": 1783581335,
       "translated": false
@@ -870,5 +904,5 @@
     "Moderne Behandlungsmethoden werden professionell eingesetzt",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-04T13:59:13.942Z"
+  "lastUpdated": "2026-12-07T16:39:42.219Z"
 }

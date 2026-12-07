@@ -77,6 +77,18 @@
       "translated": true
     },
     {
+      "author_name": "Andrea Schmidt",
+      "author_url": "https://www.google.com/maps/contrib/103955467135114023706/reviews",
+      "language": "de",
+      "original_language": "en",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjU5wqwLOT56SL91NmIR5ySztrjWi94iRfcqlyWSbHWc1iwdmCg=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "vor 3 Wochen",
+      "text": "Super",
+      "time": 1794814164,
+      "translated": true
+    },
+    {
       "author_name": "Alexander vS",
       "author_url": "https://www.google.com/maps/contrib/102173910093014681501/reviews",
       "language": "de",
@@ -204,6 +216,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKsmnnWnxuTpPMuu9yoTUjSpEM3eu8C1Ri_uuVmCGmQU8W8Qw=s128-c0x00000000-cc-rp-mo-ba2",
       "rating": 5,
       "relative_time_description": "vor einem Monat",
+      "text": "Sehr schöne Praxis super freundlich, einfach Top ! Danke",
+      "time": 1791305474,
+      "translated": false
+    },
+    {
+      "author_name": "Karin Oelke",
+      "author_url": "https://www.google.com/maps/contrib/107584370143117955333/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKsmnnWnxuTpPMuu9yoTUjSpEM3eu8C1Ri_uuVmCGmQU8W8Qw=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "vor 2 Monaten",
       "text": "Sehr schöne Praxis super freundlich, einfach Top ! Danke",
       "time": 1791305474,
       "translated": false
@@ -1220,5 +1244,5 @@
     "Moderne Behandlungsmethoden werden professionell und sorgfältig eingesetzt",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-04T13:59:09.242Z"
+  "lastUpdated": "2026-12-07T16:39:37.123Z"
 }

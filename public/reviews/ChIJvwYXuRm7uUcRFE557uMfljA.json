@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Birgit Herdickerhoff",
+      "author_url": "https://www.google.com/maps/contrib/106852801041777911003/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocL6US7mflWvjIxucsMljYr33dBL9hAgjNimOhSDxuNePyRnTg=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Ich hoffe ihr Alle hattet einen schönen Nikolaus Tag.\nIch/wir sind schon sehr lange Zeit Patienten in dieser Praxis. Ich muss sagen bin noch nicht einmal enttäuscht worden. Es sind alle sehr nett . Hier fehlt es an nicht s. Kommen immer gerne weil wir wissen,das uns hier geholfen wird.\nLG Jürgen und Birgit Herdickerhoff",
+      "time": 1796543568,
+      "translated": false
+    },
+    {
       "author_name": "GIsela Schabacker-Pauly",
       "author_url": "https://www.google.com/maps/contrib/114088974846069461836/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLA0WXdEMUAuk897tRFbHGJMzyJC-woEFqSq7v6F-4yN-L8Nw=s128-c0x00000000-cc-rp-mo-ba4",
@@ -36,6 +48,16 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocI_YFve0maex-OxC94NwLqqaOJxjEXC1I0vuXoc1hfrxcjpPg=s128-c0x00000000-cc-rp-mo-ba4",
       "rating": 5,
       "relative_time_description": "vor einer Woche",
+      "text": "",
+      "time": 1795203817,
+      "translated": false
+    },
+    {
+      "author_name": "Maria Münster",
+      "author_url": "https://www.google.com/maps/contrib/101045441444294130434/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocI_YFve0maex-OxC94NwLqqaOJxjEXC1I0vuXoc1hfrxcjpPg=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 5,
+      "relative_time_description": "vor 2 Wochen",
       "text": "",
       "time": 1795203817,
       "translated": false
@@ -842,11 +864,11 @@
     }
   ],
   "rating": 4.9,
-  "reviewCount": 124,
+  "reviewCount": 125,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt"
   ],
-  "lastUpdated": "2026-12-04T13:58:57.774Z"
+  "lastUpdated": "2026-12-07T16:39:25.224Z"
 }

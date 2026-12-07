@@ -1,6 +1,16 @@
 {
   "reviews": [
     {
+      "author_name": "Ahmet Akbas",
+      "author_url": "https://www.google.com/maps/contrib/100362950743575507184/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVE4B-Rtil11d46KswYocX3kW7sHIuz0okVIlZh8DUKnrIZUm_I=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796638962,
+      "translated": false
+    },
+    {
       "author_name": "Petra Hiel",
       "author_url": "https://www.google.com/maps/contrib/116243610881909227272/reviews",
       "language": "de",
@@ -928,7 +938,7 @@
     }
   ],
   "rating": 3.5,
-  "reviewCount": 108,
+  "reviewCount": 109,
   "summary": [],
-  "lastUpdated": "2026-12-04T13:58:50.973Z"
+  "lastUpdated": "2026-12-07T16:39:18.240Z"
 }

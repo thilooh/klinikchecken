@@ -11,6 +11,16 @@
       "translated": false
     },
     {
+      "author_name": "Claudia",
+      "author_url": "https://www.google.com/maps/contrib/116512950437689700077/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXTmJfsa8b7x27B4fy-vcUCeAse2YYQHmnQ0w6RyOUElcygbyvv=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
+      "text": "",
+      "time": 1796045399,
+      "translated": false
+    },
+    {
       "author_name": "Renate Gradtke",
       "author_url": "https://www.google.com/maps/contrib/109376083662735444323/reviews",
       "language": "de",
@@ -234,6 +244,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKT4MAFaR_9SnDzvk2Q6vidQmwDw2x4wbcDAWlVAK8Pn_M6ow=s128-c0x00000000-cc-rp-mo-ba4",
       "rating": 5,
       "relative_time_description": "vor 2 Monaten",
+      "text": "Nach Herrn Stagge, der mir sehr geholfen hat, wurde diese Arbeit genau so erfolgreich von Frau Dr. Mölders übernommen. Als Zeichen meiner Wertschätzung 5 Sterne.\nBin total begeistert von einer Praxis die Menschen orientiert arbeitet und fachlich und sachlich ganz auf den Patienten ein geht. Frau Dr Moelders und Team Chapeau.",
+      "time": 1788769042,
+      "translated": false
+    },
+    {
+      "author_name": "Ludwig Dengel",
+      "author_url": "https://www.google.com/maps/contrib/103494283132135870669/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKT4MAFaR_9SnDzvk2Q6vidQmwDw2x4wbcDAWlVAK8Pn_M6ow=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 5,
+      "relative_time_description": "vor 3 Monaten",
       "text": "Nach Herrn Stagge, der mir sehr geholfen hat, wurde diese Arbeit genau so erfolgreich von Frau Dr. Mölders übernommen. Als Zeichen meiner Wertschätzung 5 Sterne.\nBin total begeistert von einer Praxis die Menschen orientiert arbeitet und fachlich und sachlich ganz auf den Patienten ein geht. Frau Dr Moelders und Team Chapeau.",
       "time": 1788769042,
       "translated": false
@@ -710,5 +732,5 @@
   "rating": 3.8,
   "reviewCount": 33,
   "summary": [],
-  "lastUpdated": "2026-12-04T13:58:51.893Z"
+  "lastUpdated": "2026-12-07T16:39:19.272Z"
 }

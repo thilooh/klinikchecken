@@ -13,6 +13,18 @@
       "translated": false
     },
     {
+      "author_name": "D",
+      "author_url": "https://www.google.com/maps/contrib/105607253263032326582/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLd_roExO3GCdZn7Zuw3Q1DXT3Yu8KVM_aqjAHpPYvyjl12XA=s128-c0x00000000-cc-rp-mo",
+      "rating": 1,
+      "relative_time_description": "vor einer Woche",
+      "text": "Der Arzt ist in Ordnung, aber das Verhalten der Dame an der Rezeption ist extrem respektlos und unprofessionell. So ein herablassender Umgang mit Patienten geht gar nicht. Hier muss sich dringend etwas am Service und der Freundlichkeit ändern.",
+      "time": 1795805610,
+      "translated": false
+    },
+    {
       "author_name": "Jasmin",
       "author_url": "https://www.google.com/maps/contrib/102513587634869335796/reviews",
       "language": "de",
@@ -56,6 +68,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVb-rXqAPgt4E4gp4O4ezKno7abvSlk3dN-SJzJ_EYHwrKL4VA=s128-c0x00000000-cc-rp-mo-ba2",
       "rating": 5,
       "relative_time_description": "vor einer Woche",
+      "text": "Dr. Salzer ist der einzige Arzt, der mir sagen konnte, dass meine Pickel Akne waren und hat mir dementsprechend sehr gut mit Aknenormin geholfen diese zu beseitigen.\nVielen Dank an dieser Stelle noch einmal! Seitdem habe ich viel mehr Selbstbewusstsein und mehr Lebensqualität.",
+      "time": 1795441850,
+      "translated": false
+    },
+    {
+      "author_name": "Stephanie",
+      "author_url": "https://www.google.com/maps/contrib/106193001982669969071/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVb-rXqAPgt4E4gp4O4ezKno7abvSlk3dN-SJzJ_EYHwrKL4VA=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "vor 2 Wochen",
       "text": "Dr. Salzer ist der einzige Arzt, der mir sagen konnte, dass meine Pickel Akne waren und hat mir dementsprechend sehr gut mit Aknenormin geholfen diese zu beseitigen.\nVielen Dank an dieser Stelle noch einmal! Seitdem habe ich viel mehr Selbstbewusstsein und mehr Lebensqualität.",
       "time": 1795441850,
       "translated": false
@@ -2097,12 +2121,12 @@
       "translated": false
     }
   ],
-  "rating": 4.4,
-  "reviewCount": 224,
+  "rating": 4.5,
+  "reviewCount": 217,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-04T13:59:23.979Z"
+  "lastUpdated": "2026-12-07T16:39:52.766Z"
 }

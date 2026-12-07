@@ -1,6 +1,16 @@
 {
   "reviews": [
     {
+      "author_name": "Chrysovalantis Matouzis",
+      "author_url": "https://www.google.com/maps/contrib/113710535799970168674/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJFsqsei0T0lQDr291n_AQP7xNLQ0XenruZ9qrh6GFt4qYckQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796467896,
+      "translated": false
+    },
+    {
       "author_name": "Franz Ost",
       "author_url": "https://www.google.com/maps/contrib/116779455065745201241/reviews",
       "language": "de",
@@ -20,6 +30,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKy3bMhdoRqYSsr5ffELaDze8UWuF_hIRhzdEA0224_ZKed6A=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "in der letzten Woche",
+      "text": "Sehr zufrieden!",
+      "time": 1796049430,
+      "translated": false
+    },
+    {
+      "author_name": "panagiotis theofanidis",
+      "author_url": "https://www.google.com/maps/contrib/116236083917077387870/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKy3bMhdoRqYSsr5ffELaDze8UWuF_hIRhzdEA0224_ZKed6A=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
       "text": "Sehr zufrieden!",
       "time": 1796049430,
       "translated": false
@@ -1636,11 +1658,11 @@
     }
   ],
   "rating": 4.7,
-  "reviewCount": 167,
+  "reviewCount": 168,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Vereinzelt werden längere Wartezeiten erwähnt, Termine sind gut planbar",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt"
   ],
-  "lastUpdated": "2026-12-04T13:59:01.930Z"
+  "lastUpdated": "2026-12-07T16:39:29.189Z"
 }

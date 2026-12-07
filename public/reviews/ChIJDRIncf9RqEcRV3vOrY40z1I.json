@@ -139,6 +139,16 @@
       "translated": false
     },
     {
+      "author_name": "Frank Klein",
+      "author_url": "https://www.google.com/maps/contrib/107351393623126886896/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKKzGO8BU0_nj3XGcSgr7Zyjk7VaCFGheKKlvkaPsKfma8Lxg=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor einem Monat",
+      "text": "",
+      "time": 1794031670,
+      "translated": false
+    },
+    {
       "author_name": "Lazo Vu",
       "author_url": "https://www.google.com/maps/contrib/111095038974278090537/reviews",
       "language": "de",
@@ -206,6 +216,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVRHADgzvVbMywFan6S3FpdvDRC2sOQdkbFZub2JtwmT4qkE3WsRw=s128-c0x00000000-cc-rp-mo-ba4",
       "rating": 5,
       "relative_time_description": "vor 2 Wochen",
+      "text": "Fünf Sterne dafür, dass man am Telefon gefragt wird, ob man neu patient sei, und dann bei Bejahung das Gespräch direkt kommentarlos abgebrochen wird. Ich finde das sehr humorvoll.",
+      "time": 1793360480,
+      "translated": false
+    },
+    {
+      "author_name": "Frank Giroux",
+      "author_url": "https://www.google.com/maps/contrib/106760579421267952188/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVRHADgzvVbMywFan6S3FpdvDRC2sOQdkbFZub2JtwmT4qkE3WsRw=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 5,
+      "relative_time_description": "vor einem Monat",
       "text": "Fünf Sterne dafür, dass man am Telefon gefragt wird, ob man neu patient sei, und dann bei Bejahung das Gespräch direkt kommentarlos abgebrochen wird. Ich finde das sehr humorvoll.",
       "time": 1793360480,
       "translated": false
@@ -2000,5 +2022,5 @@
   "rating": 4.8,
   "reviewCount": 164,
   "summary": [],
-  "lastUpdated": "2026-12-04T13:58:46.746Z"
+  "lastUpdated": "2026-12-07T16:39:13.795Z"
 }

@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "K M",
+      "author_url": "https://www.google.com/maps/contrib/100841008171003818869/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocL50EacaF1LNGNZUXZVicC8061xV4trORtyeZ8_-wCxYncFGwM=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Ich habe mich in dieser Praxis vom ersten Moment an sehr wohl und bestens aufgehoben gefühlt. Frau Jasmina Van Briel ist eine unglaublich freundliche und einfühlsame Ärztin, die sich viel Zeit für ihre Patientinnen und Patienten nimmt. Sie ist auf all meine Fragen ausführlich eingegangen, hat alles verständlich erklärt und mir das Gefühl gegeben, mit meinen Anliegen wirklich ernst genommen zu werden.\n\nAuch das gesamte MFA-Team war ausgesprochen herzlich, freundlich und aufmerksam. Als selbst gelernte MFA weiß ich, dass ein solch wertschätzender Umgang leider nicht selbstverständlich ist und wie viel er für Patienten ausmacht.\n\nEin großes Lob an Frau Van Briel und das gesamte Praxisteam! Vielen Dank für die tolle Betreuung und die angenehme Atmosphäre. Ich habe mich rundum wohlgefühlt und kann die Praxis von Herzen weiterempfehlen. Schön, dass es solche Praxen noch gibt! ❤️",
+      "time": 1796394560,
+      "translated": false
+    },
+    {
       "author_name": "Alona Müller-Groth",
       "author_url": "https://www.google.com/maps/contrib/108806269661452818383/reviews",
       "language": "de",
@@ -18,6 +30,16 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUTjAqGXb0Z9jVlXcXqV4UQrLWzsXWpYK-muBOA_jOpcjcz9CANVw=s128-c0x00000000-cc-rp-mo-ba3",
       "rating": 5,
       "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796019435,
+      "translated": false
+    },
+    {
+      "author_name": "Stefanie Janßen",
+      "author_url": "https://www.google.com/maps/contrib/106601950583027190968/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUTjAqGXb0Z9jVlXcXqV4UQrLWzsXWpYK-muBOA_jOpcjcz9CANVw=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
       "text": "",
       "time": 1796019435,
       "translated": false
@@ -2250,11 +2272,11 @@
     }
   ],
   "rating": 4.5,
-  "reviewCount": 417,
+  "reviewCount": 418,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-04T13:59:14.455Z"
+  "lastUpdated": "2026-12-07T16:39:42.700Z"
 }
