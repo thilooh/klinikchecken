@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Die Inge",
+      "author_url": "https://www.google.com/maps/contrib/105673667661077115799/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJXIcngF4trFdaE8GRWhUuhuvwYMHuhMCH8Lv5tFSf8WbHfIw=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Was für eine tolle Praxis und kompetenter Arzt, der sich Zeit nimmt für alle Fragen. Ich bin total begeistert. Man wird auch nicht zur Muttermalkontrolle 20 Minuten nackt in einem Raum sitzen gelassen, wie es bei anderen Ärzten die Regel ist. Bin so froh, diesen Tip bekommen zu haben.",
+      "time": 1796732490,
+      "translated": false
+    },
+    {
       "author_name": "Claudia Spies",
       "author_url": "https://www.google.com/maps/contrib/115674990081360471738/reviews",
       "language": "de",
@@ -20,6 +32,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIR61bzhaAB4AoxtzrKrxTrFi4uggENn0SDBZ1N5v9eATe9vw=s128-c0x00000000-cc-rp-mo-ba4",
       "rating": 5,
       "relative_time_description": "vor einer Woche",
+      "text": "Ich war zum Hautkrebsscreening da. Die Praxis ist gut organisiert und Frau Dr. Luther war sehr nett und gründlich.",
+      "time": 1795673094,
+      "translated": false
+    },
+    {
+      "author_name": "Claudia Spies",
+      "author_url": "https://www.google.com/maps/contrib/115674990081360471738/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIR61bzhaAB4AoxtzrKrxTrFi4uggENn0SDBZ1N5v9eATe9vw=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 5,
+      "relative_time_description": "vor 2 Wochen",
       "text": "Ich war zum Hautkrebsscreening da. Die Praxis ist gut organisiert und Frau Dr. Luther war sehr nett und gründlich.",
       "time": 1795673094,
       "translated": false
@@ -1500,7 +1524,7 @@
     }
   ],
   "rating": 4.1,
-  "reviewCount": 143,
+  "reviewCount": 144,
   "summary": [],
-  "lastUpdated": "2026-12-07T16:39:18.744Z"
+  "lastUpdated": "2026-12-10T20:33:38.821Z"
 }

@@ -1,6 +1,30 @@
 {
   "reviews": [
     {
+      "author_name": "I K",
+      "author_url": "https://www.google.com/maps/contrib/110211513835551703897/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJv_2INp829Xonohl0T9Lqf9u2nFOB6GuTK63nFlcpetGk9tMON=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 1,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Hm, wieso vergibt man Termine, wenn man die Leute nicht annehmen und behandeln kann? Falls man sich doch in diese Praxis traut, mit mindestens 2 Stunden Wartezeit rechnen.",
+      "time": 1796908069,
+      "translated": false
+    },
+    {
+      "author_name": "J",
+      "author_url": "https://www.google.com/maps/contrib/115082701544269665741/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXo6_m0LDhFjRPVrP4sRSVNdNAjiVcr3NNSKeF5Z4bRxf_JOTJL=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 1,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Ich bin hier eigentlich immer Patientin gewesen aber wie jetzt mit mir umgegangen wurde bei einer festgestellten Thrombose ist einfach unmöglich. Nachdem ich erst gestern telefonisch mit Verdacht einer Thrombose angerufen hatte und gesagt bekommen habe wir haben keine Zeit gehen sie bitte ins Krankenhaus und ich gestern dann 7 Stunden im Krankenhaus in der Notaufnahme war und eine Thrombose festgestellt wurde, wurde mir heute gesagt, dass ich nicht versorgt werden kann. Das ist einfach unmöglich. Eine Thrombose ist doch ein Notfall und dann einfach abgelehnt zu werden und zu sagen ich soll einfach nur zum Hausarzt find ich einfach unmöglich. Ich verstehe wenn viel los ist in einer Praxis aber dass man als Notfall mit einer Thrombose einfach abgelehnt wird, kann ich nicht verstehen. Zumal eine andere Praxis sich dem Problem trotz ausgebuchter Kapazitäten annehmen kann, da es eben ein Notfall ist.",
+      "time": 1796722830,
+      "translated": false
+    },
+    {
       "author_name": "Rainer Schiller",
       "author_url": "https://www.google.com/maps/contrib/111551303676122117429/reviews",
       "language": "de",
@@ -1699,11 +1723,11 @@
     }
   ],
   "rating": 4.8,
-  "reviewCount": 200,
+  "reviewCount": 201,
   "summary": [
     "Ärztinnen werden durchgehend als kompetent, ehrlich und sehr patientenfreundlich gelobt",
     "Auch englischsprachige Patienten gut betreut — internationales, professionelles Team",
     "Gelegentlich lange Wartezeiten, Behandlungsergebnisse überzeugen jedoch vollständig"
   ],
-  "lastUpdated": "2026-12-07T16:39:05.816Z"
+  "lastUpdated": "2026-12-10T20:33:25.719Z"
 }

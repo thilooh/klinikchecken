@@ -1,6 +1,42 @@
 {
   "reviews": [
     {
+      "author_name": "Alfred Feller",
+      "author_url": "https://www.google.com/maps/contrib/117940719278388088569/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLEuEjD8SRPi7XKROAev80f0iyQNK_K9psTn6SLiXIuvvFXNg=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Perfekt organisierte Praxis, Hervorragende ärztliche Betreuung",
+      "time": 1796892986,
+      "translated": false
+    },
+    {
+      "author_name": "Uwe Pommerenke",
+      "author_url": "https://www.google.com/maps/contrib/109365157451827692448/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocI8QbzFCzzvq3iXQ2n4v-dRrEqHHWHNz6Y_PHGEiTWxTPja1g=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Sehr zufrieden mit Frau Martens",
+      "time": 1796844946,
+      "translated": false
+    },
+    {
+      "author_name": "Michael Rieck",
+      "author_url": "https://www.google.com/maps/contrib/111645063355623212232/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWmc_HIa7r_vy5gYGUtsCuc72sqyeec0OB01Cedmb54G7FXoxjl=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Eine sehr schöne Praxis mit überaus freundlichem Personal. Ich kenne nur einen Arzt persönlich und bin mit diesem mehr als sehr zufrieden. Er hat mir in wenigen Minuten einen kosmetischen Makel entfernt, von dem mir vor Jahrzehnten gesagt wurde, dass dieses nur mit einer aufwendigen größeren OP im Gesicht entfernt werden kann. Also ich kann nur Positives berichten.",
+      "time": 1796754613,
+      "translated": false
+    },
+    {
       "author_name": "Egal-Egal Egal",
       "author_url": "https://www.google.com/maps/contrib/100767408150023371324/reviews",
       "language": "de",
@@ -3054,11 +3090,11 @@
     }
   ],
   "rating": 4.8,
-  "reviewCount": 2505,
+  "reviewCount": 2510,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Vereinzelt werden längere Wartezeiten erwähnt, Termine sind gut planbar",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt"
   ],
-  "lastUpdated": "2026-12-07T16:39:23.475Z"
+  "lastUpdated": "2026-12-10T20:33:43.464Z"
 }

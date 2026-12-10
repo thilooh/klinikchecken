@@ -1,11 +1,31 @@
 {
   "reviews": [
     {
+      "author_name": "Ulrike Müller",
+      "author_url": "https://www.google.com/maps/contrib/104130934265457913931/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXYBeW7pmAeFwNzpb8_0IRgYJReuwtu_yDTSArY_dCSg1sc4mnH1w=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796802301,
+      "translated": false
+    },
+    {
       "author_name": "Torsten Wiedemann",
       "author_url": "https://www.google.com/maps/contrib/112507933779558060199/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXzXRgX4ya6oTfst7Hdpe9sFnFY9wvmd9Hq9yDMPoKxP84ieA_CIg=s128-c0x00000000-cc-rp-mo-ba5",
       "rating": 5,
       "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796116614,
+      "translated": false
+    },
+    {
+      "author_name": "Torsten Wiedemann",
+      "author_url": "https://www.google.com/maps/contrib/112507933779558060199/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXzXRgX4ya6oTfst7Hdpe9sFnFY9wvmd9Hq9yDMPoKxP84ieA_CIg=s128-c0x00000000-cc-rp-mo-ba5",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
       "text": "",
       "time": 1796116614,
       "translated": false
@@ -36,6 +56,16 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLEYbj1FLOFCe7231Mw72pV0egdGdo-Lj67u2Xv72lStYDDMg=s128-c0x00000000-cc-rp-mo-ba3",
       "rating": 4,
       "relative_time_description": "vor 2 Wochen",
+      "text": "",
+      "time": 1795112975,
+      "translated": false
+    },
+    {
+      "author_name": "Wolfgang Brohmann",
+      "author_url": "https://www.google.com/maps/contrib/115201030516614327299/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLEYbj1FLOFCe7231Mw72pV0egdGdo-Lj67u2Xv72lStYDDMg=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 4,
+      "relative_time_description": "vor 3 Wochen",
       "text": "",
       "time": 1795112975,
       "translated": false
@@ -1238,11 +1268,11 @@
     }
   ],
   "rating": 4.8,
-  "reviewCount": 156,
+  "reviewCount": 157,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Moderne Behandlungsmethoden werden professionell und sorgfältig eingesetzt",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-07T16:39:37.123Z"
+  "lastUpdated": "2026-12-10T20:33:56.818Z"
 }

@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "alexandra b",
+      "author_url": "https://www.google.com/maps/contrib/110889201757891553937/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLtRty2_Vt3jOqCW0lXtOVxoLEARKZ-prR0rH3uWFVdXyNJog=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Bin schon seit Jahren bei Dr Jawadi in Behandlung und fühle mich dort sehr gut aufgehoben. Die medizinischen Fachangestellten sind ebenfalls sehr zuvorkommend sowie das ganze Team arbeitet sehr professionell und wissenhaft. Wirklich sehr empfehlenswert .",
+      "time": 1796857487,
+      "translated": false
+    },
+    {
       "author_name": "Alter Nativ",
       "author_url": "https://www.google.com/maps/contrib/107656355487093684056/reviews",
       "language": "de",
@@ -1243,7 +1255,7 @@
     }
   ],
   "rating": 4.8,
-  "reviewCount": 53,
+  "reviewCount": 54,
   "summary": [],
-  "lastUpdated": "2026-12-07T16:39:11.026Z"
+  "lastUpdated": "2026-12-10T20:33:30.949Z"
 }

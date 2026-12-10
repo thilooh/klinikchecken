@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Monika Langer",
+      "author_url": "https://www.google.com/maps/contrib/104109096316160967427/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocK379my4QYJFC2BD-0V9rew8SbDEf0HJ_Cjf-dWZbSC604n=s128-c0x00000000-cc-rp-mo-ba5",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Eine sehr gute Klinik Personal, Ärzte sehr gut",
+      "time": 1796933277,
+      "translated": false
+    },
+    {
       "author_name": "Annika Giacobino",
       "author_url": "https://www.google.com/maps/contrib/106599450449426758489/reviews",
       "language": "de",
@@ -892,11 +904,11 @@
     }
   ],
   "rating": 4.6,
-  "reviewCount": 91,
+  "reviewCount": 92,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-07T16:39:22.513Z"
+  "lastUpdated": "2026-12-10T20:33:42.472Z"
 }

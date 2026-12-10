@@ -1,6 +1,16 @@
 {
   "reviews": [
     {
+      "author_name": "Waltraud LB",
+      "author_url": "https://www.google.com/maps/contrib/111691184038729599341/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIbIxY3tK_mCHp36v4SF5Qe6LMfWhUJZxDcGR9VEtBOjgs27g=s128-c0x00000000-cc-rp-mo",
+      "rating": 4,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796716396,
+      "translated": false
+    },
+    {
       "author_name": "friedrich Zimmer",
       "author_url": "https://www.google.com/maps/contrib/113413631920754799358/reviews",
       "language": "de",
@@ -25,6 +35,18 @@
       "translated": false
     },
     {
+      "author_name": "friedrich Zimmer",
+      "author_url": "https://www.google.com/maps/contrib/113413631920754799358/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIlfphoIw-xb5KXjW9fQedqtOF3ZnDg97_Htz_yAwk59iJRZQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 2 Wochen",
+      "text": "Der Arzt (Dr. Jochem) war sehr freundlich und hat mich intensiv untersucht und informiert. Eine klare Empfehlung.\nDas Personal machte Dienst nach Vorschrift. Ein freundliches Lächeln würde nichts kosten!",
+      "time": 1795701721,
+      "translated": false
+    },
+    {
       "author_name": "Gaby",
       "author_url": "https://www.google.com/maps/contrib/107595053606798544546/reviews",
       "language": "de",
@@ -44,6 +66,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUnuJBXuvwI3UleIx2EBRcpzQoNeTHPhsc422ypTlDT8a4_xAs=s128-c0x00000000-cc-rp-mo-ba4",
       "rating": 1,
       "relative_time_description": "vor 2 Wochen",
+      "text": "Sehr unfreundliche Dame am Empfang. Schade für den kompetenten Arzt. Sollte diese Angestellte entlassen.",
+      "time": 1794937091,
+      "translated": false
+    },
+    {
+      "author_name": "Detlef Benedikt",
+      "author_url": "https://www.google.com/maps/contrib/107595053606798544546/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUnuJBXuvwI3UleIx2EBRcpzQoNeTHPhsc422ypTlDT8a4_xAs=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 1,
+      "relative_time_description": "vor 3 Wochen",
       "text": "Sehr unfreundliche Dame am Empfang. Schade für den kompetenten Arzt. Sollte diese Angestellte entlassen.",
       "time": 1794937091,
       "translated": false
@@ -1046,11 +1080,11 @@
     }
   ],
   "rating": 3.8,
-  "reviewCount": 35,
+  "reviewCount": 36,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-07T16:39:57.766Z"
+  "lastUpdated": "2026-12-10T20:34:17.169Z"
 }

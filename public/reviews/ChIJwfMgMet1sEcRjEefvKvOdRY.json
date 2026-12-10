@@ -1,6 +1,26 @@
 {
   "reviews": [
     {
+      "author_name": "Denise",
+      "author_url": "https://www.google.com/maps/contrib/118433667447888404434/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKot55Ouz-UJcrzr5H_-ybEELSDLHeUGPvy-d7NmAjGEU6Fdg=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796831944,
+      "translated": false
+    },
+    {
+      "author_name": "Jazmyn Krause",
+      "author_url": "https://www.google.com/maps/contrib/113909303613091200370/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWxro5h-PeVNPQlOxfppEW_wPcwAxA4Ofy1UmJnFY3dqyXOsI7W9g=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796821322,
+      "translated": false
+    },
+    {
       "author_name": "Erkan Selvi",
       "author_url": "https://www.google.com/maps/contrib/105638863996688906610/reviews",
       "language": "de",
@@ -2040,11 +2060,11 @@
     }
   ],
   "rating": 4.9,
-  "reviewCount": 159,
+  "reviewCount": 161,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-07T16:39:20.024Z"
+  "lastUpdated": "2026-12-10T20:33:40.042Z"
 }

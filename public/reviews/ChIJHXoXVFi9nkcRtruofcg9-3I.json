@@ -1,6 +1,28 @@
 {
   "reviews": [
     {
+      "author_name": "Helmut Winter",
+      "author_url": "https://www.google.com/maps/contrib/115414868646663079710/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocL6bPPFFSLi3-oDOU8rmktJjdnIX2QGtQ4EtS5iERinX5f7lA=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Gute ärztliche Diagnose und Durchführung der Krampfadern-OP.\nGute anschließende Pflege.",
+      "time": 1796898042,
+      "translated": false
+    },
+    {
+      "author_name": "Gerhard Pest",
+      "author_url": "https://www.google.com/maps/contrib/109206450949071970480/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLjPLzUl3Xa1q8Ob3CeUM_og0QHdYV8IyCWcjxiQUg7nKyEVg=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 3,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796821582,
+      "translated": false
+    },
+    {
       "author_name": "Sebastian S",
       "author_url": "https://www.google.com/maps/contrib/114466258522050110469/reviews",
       "language": "de",
@@ -28,6 +50,16 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIKRIzbghxQL3YrdPuKKnpDPwpRjpCsW9Tuj8-2QWfQMVUseg=s128-c0x00000000-cc-rp-mo-ba3",
       "rating": 2,
       "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796283275,
+      "translated": false
+    },
+    {
+      "author_name": "Robert Jakob",
+      "author_url": "https://www.google.com/maps/contrib/100525377057572837292/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIKRIzbghxQL3YrdPuKKnpDPwpRjpCsW9Tuj8-2QWfQMVUseg=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 2,
+      "relative_time_description": "vor einer Woche",
       "text": "",
       "time": 1796283275,
       "translated": false
@@ -2194,11 +2226,11 @@
     }
   ],
   "rating": 4.7,
-  "reviewCount": 475,
+  "reviewCount": 477,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt",
     "Praxis mit sehr guten Bewertungen für Besenreiser-Behandlung"
   ],
-  "lastUpdated": "2026-12-07T16:39:28.687Z"
+  "lastUpdated": "2026-12-10T20:33:48.631Z"
 }

@@ -1,6 +1,52 @@
 {
   "reviews": [
     {
+      "author_name": "Doreen Telligmann",
+      "author_url": "https://www.google.com/maps/contrib/115349154767605272391/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIwTJFh53KqvY7X28peUqY0C1keOL8OR3fZeA9P8-I-Vx75IQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Das Personal ist unglaublich nett, hilfsbereit und zuvorkommend.",
+      "time": 1796893071,
+      "translated": false
+    },
+    {
+      "author_name": "Bernd Westphal",
+      "author_url": "https://www.google.com/maps/contrib/108546545091603716166/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJny_XTVg3UF4E4D3L7BL5y8uAz7yPJPZwFJJHT34__Qsh4vA=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796811551,
+      "translated": false
+    },
+    {
+      "author_name": "Franziska Taubenheim",
+      "author_url": "https://www.google.com/maps/contrib/110007224914416319407/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJiwaTkuydSrLIiR44OZt9GO0BGixKX645CkTO8eoXNQzOU3Q=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Die Zimmer haben Hotel Qualität und auch das Personal ist super nett und geduldig, von den Ärzten bis zur Stationsschwester.\nKann man nur empfehlen.",
+      "time": 1796712643,
+      "translated": false
+    },
+    {
+      "author_name": "Mario Borchardt",
+      "author_url": "https://www.google.com/maps/contrib/112690891493537992145/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJF7wxtn8vcf7aLXPD7rExujPchZ-6zbbbMi-WNEasznr-6Ag=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Alles super. Kann ich nur empfehlen. Von Erstgespräch über Untersuchungen, Aufnahme, OP, Entlassung und Weiterbehandlung das beste was ich bis jetzt erfahren habe. Überaus freundliches und professionelles Personal von A bis Z.\nWenn ich muss... dann würde ich immer wieder kommen.",
+      "time": 1796669369,
+      "translated": false
+    },
+    {
       "author_name": "Claudia K.",
       "author_url": "https://www.google.com/maps/contrib/116843629470169248789/reviews",
       "language": "de",
@@ -2322,11 +2368,11 @@
     }
   ],
   "rating": 4.8,
-  "reviewCount": 556,
+  "reviewCount": 560,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Moderne Behandlungsmethoden werden professionell und sorgfältig eingesetzt",
     "Vereinzelt werden längere Wartezeiten erwähnt, Termine sind gut planbar"
   ],
-  "lastUpdated": "2026-12-07T16:39:22.753Z"
+  "lastUpdated": "2026-12-10T20:33:42.720Z"
 }

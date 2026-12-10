@@ -1,6 +1,30 @@
 {
   "reviews": [
     {
+      "author_name": "Christiane Alberternst",
+      "author_url": "https://www.google.com/maps/contrib/116712830333402891895/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIO0BXrImTLF2LjsH25ImXC9v37Ka2accIkm5gTOx8uyS6FNA=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Frau Dr. Haut ist eine sehr kompetente Ärztin, bei der ich mich in besten Händen fühle. Stets freundlich und empathisch, nimmt sie sich Zeit für eine gute Beratung.\nAuch das gesamte Praxisteam ist immer sehr zuvorkommend!\nMeine uneingeschränkte Empfehlung!",
+      "time": 1796917135,
+      "translated": false
+    },
+    {
+      "author_name": "Markus Wenkemann",
+      "author_url": "https://www.google.com/maps/contrib/102353270155690278980/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJeSUEMNIMmihXfJwMM5PQYqSHb8VTdTbLYrd9dFgQPMj3ufg=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Super Team und Super Hautärztin bei der ich mich rundum wohlfühle.(+)Terminvergabe und Einhaltung des Termines (+),\nkleinere Operationen werden sofort an Ort und Stelle durchgeführt (+)\nEine Ärztin die sich echt Zeit für Ihre Patienten nimmt!!\nDanke",
+      "time": 1796815510,
+      "translated": false
+    },
+    {
       "author_name": "Martina Redemann",
       "author_url": "https://www.google.com/maps/contrib/101924431760512526893/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocK54iP96kDRJdLSeD0ajf0l5liKAhNEc5DCtlFrZBGJTc8XfQ=s128-c0x00000000-cc-rp-mo",
@@ -18,6 +42,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLcg67yJP-P6ZfO1pUzt---tl5Vai1gbVFPQXNRgB4UXx94iQ=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "in der letzten Woche",
+      "text": "Tolle Praxis ! Man fühlt sich sofort gut aufgehoben.\nFrau Dr. Haut und ihr Team absolut freundlich und kompetent.",
+      "time": 1796296474,
+      "translated": false
+    },
+    {
+      "author_name": "Lieselotte Bayer",
+      "author_url": "https://www.google.com/maps/contrib/107250404769874719785/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLcg67yJP-P6ZfO1pUzt---tl5Vai1gbVFPQXNRgB4UXx94iQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
       "text": "Tolle Praxis ! Man fühlt sich sofort gut aufgehoben.\nFrau Dr. Haut und ihr Team absolut freundlich und kompetent.",
       "time": 1796296474,
       "translated": false
@@ -54,6 +90,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWm7V2rKVlVQ2xzddCrBHzQ622DcR2H9fOnbsq4FUmOAVI0iwJK=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor 2 Wochen",
+      "text": "Das komplette Team sehr freundlich , fachlich kompetent, sehr organisiert mit nahezu reibungslosen Abläufen und ohne Schnörkel an die Arbeit . Das Ganze mit sehr positivem Ergebnis - Danke !\n5/5 Sterne ⭐️⭐️⭐️⭐️⭐️",
+      "time": 1794854566,
+      "translated": false
+    },
+    {
+      "author_name": "Ralf Soehner",
+      "author_url": "https://www.google.com/maps/contrib/109061185462553300329/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWm7V2rKVlVQ2xzddCrBHzQ622DcR2H9fOnbsq4FUmOAVI0iwJK=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 3 Wochen",
       "text": "Das komplette Team sehr freundlich , fachlich kompetent, sehr organisiert mit nahezu reibungslosen Abläufen und ohne Schnörkel an die Arbeit . Das Ganze mit sehr positivem Ergebnis - Danke !\n5/5 Sterne ⭐️⭐️⭐️⭐️⭐️",
       "time": 1794854566,
       "translated": false
@@ -1926,11 +1974,11 @@
     }
   ],
   "rating": 5,
-  "reviewCount": 102,
+  "reviewCount": 104,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Moderne Behandlungsmethoden werden professionell eingesetzt",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt"
   ],
-  "lastUpdated": "2026-12-07T16:40:01.656Z"
+  "lastUpdated": "2026-12-10T20:34:21.007Z"
 }

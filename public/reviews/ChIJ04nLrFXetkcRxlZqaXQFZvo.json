@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Sarah Iken",
+      "author_url": "https://www.google.com/maps/contrib/109425035702867857952/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLCg0KfbVxby4xIi_la0rvHYkvNXtGqvGt8aGEVjb1vIW8wTQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Der durchdachte zeitliche Vorlauf hat mir sehr dabei geholfen mich entsprechend auf die beiden Eingriffe (August/November 2026) vorzubereiten; um letztendlich das fachkompetente “rundum Sorglospaket” genießen zu dürfen 😌\nVon  A-Z in guten Händen!\nIch starte nun mit leichten Beinen ins neue Jahr 2027! Mein Dank gilt dem gesamten super netten und fachlich kompetente Team!\nDas Ergebnis kann sich sehen lassen! 🔝absolut empfehlenswert ⭐️⭐️⭐️⭐️⭐️",
+      "time": 1796912990,
+      "translated": false
+    },
+    {
       "author_name": "Stine Kriete",
       "author_url": "https://www.google.com/maps/contrib/104437594009229114031/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKFLH8rJzAZNS4A_l3_N2wxyc64hAoiPL42OLN5ZHLxRtLrdQ=s128-c0x00000000-cc-rp-mo",
@@ -26,6 +38,16 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKFLH8rJzAZNS4A_l3_N2wxyc64hAoiPL42OLN5ZHLxRtLrdQ=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor 2 Wochen",
+      "text": "",
+      "time": 1795060549,
+      "translated": false
+    },
+    {
+      "author_name": "Stine Kriete",
+      "author_url": "https://www.google.com/maps/contrib/104437594009229114031/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKFLH8rJzAZNS4A_l3_N2wxyc64hAoiPL42OLN5ZHLxRtLrdQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 3 Wochen",
       "text": "",
       "time": 1795060549,
       "translated": false
@@ -74,6 +96,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJGRxaJ4feqRqnSif2qdX6aseinylw-bggN1EsuRSHYv37EeA=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor 3 Wochen",
+      "text": "Ich bin rundum sehr zufrieden vom Venenzentrum Oldenburg! Die Operation verlief schnell, schmerzfrei und absolut reibungslos. Auch die Nachbehandlung war unkompliziert und zügig. Besonders positiv fand ich, dass es weder am OP-Tag noch bei der Nachbehandlung Wartezeiten gab.\nDas gesamte Team ist unglaublich herzlich,  freundlich, gut organisiert und sehr kompetent. Man fühlt sich vom ersten Moment an bestens aufgehoben und professionell betreut.\nEin großes Dankeschön an das gesamte Team! Ich kann das Venenzentrum Oldenburg weiterempfehlen!",
+      "time": 1794301277,
+      "translated": false
+    },
+    {
+      "author_name": "Bozena Possekel",
+      "author_url": "https://www.google.com/maps/contrib/116096117004588157542/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJGRxaJ4feqRqnSif2qdX6aseinylw-bggN1EsuRSHYv37EeA=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor einem Monat",
       "text": "Ich bin rundum sehr zufrieden vom Venenzentrum Oldenburg! Die Operation verlief schnell, schmerzfrei und absolut reibungslos. Auch die Nachbehandlung war unkompliziert und zügig. Besonders positiv fand ich, dass es weder am OP-Tag noch bei der Nachbehandlung Wartezeiten gab.\nDas gesamte Team ist unglaublich herzlich,  freundlich, gut organisiert und sehr kompetent. Man fühlt sich vom ersten Moment an bestens aufgehoben und professionell betreut.\nEin großes Dankeschön an das gesamte Team! Ich kann das Venenzentrum Oldenburg weiterempfehlen!",
       "time": 1794301277,
       "translated": false
@@ -1076,11 +1110,11 @@
     }
   ],
   "rating": 4.9,
-  "reviewCount": 61,
+  "reviewCount": 62,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Vereinzelt werden längere Wartezeiten erwähnt",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt"
   ],
-  "lastUpdated": "2026-12-07T16:39:46.633Z"
+  "lastUpdated": "2026-12-10T20:34:06.119Z"
 }

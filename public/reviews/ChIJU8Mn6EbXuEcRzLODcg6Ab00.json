@@ -1,6 +1,16 @@
 {
   "reviews": [
     {
+      "author_name": "Noura Samoud",
+      "author_url": "https://www.google.com/maps/contrib/111383070636919389231/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUZKuTwe-9F2XyxOI5bMtOwsw29ErU1v6F_VQVMDpr5_641q47z=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796926572,
+      "translated": false
+    },
+    {
       "author_name": "Medya Taher",
       "author_url": "https://www.google.com/maps/contrib/113561004914869767877/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUhOj5dqnfXLa8wWbcDmCuadDACvxniArcKVShIkSRx8W64b0zsaA=s128-c0x00000000-cc-rp-mo",
@@ -12,6 +22,18 @@
     },
     {
       "author_name": "Max Zimmermann",
+      "author_url": "https://www.google.com/maps/contrib/108077692433507241678/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLKM5gVakOyAcTEziP-e31mdAArGZLYi7iekbSryn7VNUbrSg=s128-c0x00000000-cc-rp-mo",
+      "rating": 1,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Absolut enttäuschend und nicht empfehlenswert!\n\nMein Termin war um 13:30 Uhr, ich war bereits um 13:00 Uhr vor Ort. Trotzdem wurde ich erst um 14:30 Uhr aufgerufen. Das Wartezimmer war völlig überfüllt. Offensichtlich werden zu viele Termine gleichzeitig vergeben.\n\nNach insgesamt 90 Minuten Wartezeit nahm sich die Ärztin gerade einmal drei Minuten Zeit für mich. Das gesamte Gespräch wirkte extrem hektisch, und ich hatte den Eindruck, dass sie mich möglichst schnell loswerden wollte, um den nächsten Patienten aufzurufen.\n\nFür mich steht hier offenbar die Quantität der Patienten über der Qualität der Betreuung. Als Patient erwarte ich Respekt, eine vernünftige Terminplanung und ausreichend Zeit für meine Anliegen.\n\nSo stelle ich mir eine professionelle ärztliche Betreuung definitiv nicht vor. Nie wieder!",
+      "time": 1796476261,
+      "translated": false
+    },
+    {
+      "author_name": "Mehdi Najm",
       "author_url": "https://www.google.com/maps/contrib/108077692433507241678/reviews",
       "language": "de",
       "original_language": "de",
@@ -90,6 +112,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIJLXOVZUJb7c6CH3bvFQ_J83xnash6ZyAQztDeTtsRtMKL-Q=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor 2 Wochen",
+      "text": "Die Zusammenarbeit mit Dr. Christina und dem gesamten Team war hervorragend, die Behandlung erstklassig.",
+      "time": 1795106477,
+      "translated": true
+    },
+    {
+      "author_name": "Ferouz Degermenjian",
+      "author_url": "https://www.google.com/maps/contrib/105711157619974806482/reviews",
+      "language": "de",
+      "original_language": "ar",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIJLXOVZUJb7c6CH3bvFQ_J83xnash6ZyAQztDeTtsRtMKL-Q=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 3 Wochen",
       "text": "Die Zusammenarbeit mit Dr. Christina und dem gesamten Team war hervorragend, die Behandlung erstklassig.",
       "time": 1795106477,
       "translated": true
@@ -1848,11 +1882,11 @@
     }
   ],
   "rating": 4.7,
-  "reviewCount": 443,
+  "reviewCount": 444,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Moderne Behandlungsmethoden werden professionell und sorgfältig eingesetzt",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-07T16:39:26.468Z"
+  "lastUpdated": "2026-12-10T20:33:46.404Z"
 }

@@ -1,6 +1,30 @@
 {
   "reviews": [
     {
+      "author_name": "Lilian",
+      "author_url": "https://www.google.com/maps/contrib/109491162941408362127/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKpO3DCUqD6WNORN0DABzoEMdAV8QmFkabyF1TCcf90fVVDNg=s128-c0x00000000-cc-rp-mo",
+      "rating": 1,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Trotz langer Wartezeit wurde die veränderte Hauptstelle bei meinem Termin nur sehr kurz angeschaut. Die Ärztin vermutete eine Einblutung. Weil die Stelle schon länger besteht, wurde mir eine KI-gestützte Fotodokumentation für 45 Euro mit einer erneuten Aufnahme in drei Monaten vorgeschlagen. Andere Möglichkeiten wurden mir nicht erläutert. Ich hätte mir mehr Zeit für die Untersuchung und eine Erklärung der Alternativen gewünscht.",
+      "time": 1796891173,
+      "translated": false
+    },
+    {
+      "author_name": "Stephanie baum",
+      "author_url": "https://www.google.com/maps/contrib/115054827522873961763/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIvKnBoSC_ZVHGUQElf7ruGZBRAQUaAhiFHG_FogGR_9Lf1dQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 1,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Ich musste leider einige schlechte Erfahrungen in der Praxis sammeln, die mich veranlasst haben kurz vor einer OP die Praxis zu verlassen.\nIch war neu in der Praxis.\n1. Termin\nTrotz Termin musste ich über eine Stunde warten. Im Behandlungszimmer sollte ich mich komplett entkleiden (bis auf Unterhose). Entkleidet habe ich wenigstens 15 Minuten auf die Ärztin gewartet. Entwürdigend\n2. Termin ( OP)\nBei der Anmeldung wurde mir mitgeteilt, dass kein Termin eingetragen ist, hatte als Nachweis den Terminzettel mit. Keine Entschuldigung\nOP wurde nachgeholt.\n3. Termin ( Fäden ziehen, Scannen, Besprechung)\nFür alle 3 Vorgänge jeweils neue Gesichter. War aber ok.\nZwischenzeitlich habe ich eine Mail bekommen, in der der Zufriedenheit gefragt wird. Die habe ich entsprechend beantwortet und hinzugefügt, dass ich den Eindruck einer Massenabfertigung habe.\n4. Termin musste ich absagen. Da es über Doctolib nicht ging, habe ich 3 Tage hintereinander angerufen = besetzt. Beim 4. mal ging ein AB an. Termin somit abgesagt und um Rückruf gebeten. Nix! Über Doctolib dann eine Mitteilung erhalten, das der Termin nicht wahrgenommen wurde.\n5. Termin (OP)\nBei der Anmeldung den Sachverhalt mitgeteilt. Keine Entschuldigung. Nur den Hinweis, dass ich es bei der OP ansprechen soll.\nIm hinteren Wartebereich bekomme ich drei verschiedene \"Unterhaltung, Anweisungen, Erklärungen\" zwischen dem Chef einer weiteren Ärztin, zwei Mitarbeiterinnen mit,  die ich sehr herabwürdigend fand. Den Eindruck das, dass zwischenmenschlich hier nicht zählt hatte ich eigentlich schon beim 1. Termin. Hatte dem ganzen aber eine Chance gegeben wollen.\nAuf dem OP-Tisch bekomme die Unruhe mit. Mit der in Augenscheinnahme vom Chef, habe ich ihm einige o.g. Punkte mitgeteilt und gesagt, dass ich kein gutes Gefühl habe. Leider haben seine Antworten mich dazu veranlasst die OP nicht zuzulassen. Keine Einsicht, banale Rechtfertigungen wie bedanken Sie sich bei Herrn Merz und von 6000 Patienten bin ich die einzige die unzufrieden ist, er würde es jetzt auch nicht weiter diskutieren, es gibt ja noch mehr Ärzte zu denen ich hin kann.\nSchade, das der Mensch so wenig Wert ist. Ich wünsche mir hier mehr Perspektivenwechsel. Keiner möchte so behandelt werden.\nAllerdings möchte ich die Ärztin hervorheben, die den Scenn sehr gut erklärt hat und sich Zeit genommen hat. Es gibt noch Hoffnung:-)",
+      "time": 1796840546,
+      "translated": false
+    },
+    {
       "author_name": "Julia S",
       "author_url": "https://www.google.com/maps/contrib/100937223862405505121/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocL7MiqXGYe_fFAjhsesEWc99qNH_2CSby0YPhYihI8B692Eww=s128-c0x00000000-cc-rp-mo",
@@ -52,6 +76,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUrtIYsOJNvjFnKEQCMgNBQUvF9mYHtO4SXUr0pj6H30Psb-mf23w=s128-c0x00000000-cc-rp-mo-ba4",
       "rating": 5,
       "relative_time_description": "vor einer Woche",
+      "text": "Sehr termintreu und aus meiner Laienperspektive professionell.",
+      "time": 1795632467,
+      "translated": false
+    },
+    {
+      "author_name": "klaus thole",
+      "author_url": "https://www.google.com/maps/contrib/115827465584209427862/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUrtIYsOJNvjFnKEQCMgNBQUvF9mYHtO4SXUr0pj6H30Psb-mf23w=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 5,
+      "relative_time_description": "vor 2 Wochen",
       "text": "Sehr termintreu und aus meiner Laienperspektive professionell.",
       "time": 1795632467,
       "translated": false
@@ -1974,11 +2010,11 @@
     }
   ],
   "rating": 4.5,
-  "reviewCount": 210,
+  "reviewCount": 212,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-07T16:39:51.544Z"
+  "lastUpdated": "2026-12-10T20:34:10.931Z"
 }

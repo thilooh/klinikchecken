@@ -1,6 +1,28 @@
 {
   "reviews": [
     {
+      "author_name": "Georg Gamauf",
+      "author_url": "https://www.google.com/maps/contrib/107227260982785308316/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjU2VSD_JXnkhAIC9FW5PHPGphNe6qHq5YeSKu5jyo-9Vcrv30Kl=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Das Team ist sehr nett und freundlich. Die Ärzte sind ebenfalls sehr nett und nehmen sich wirklich Zeit, die medizinische Seite zu erklären  und Fragen zu beantworten.\nAuch die OP war sehr entspannt.\nSo stellt man sich eine optimale medizinische Betreung vor!!",
+      "time": 1796839261,
+      "translated": false
+    },
+    {
+      "author_name": "Gabriele Deller",
+      "author_url": "https://www.google.com/maps/contrib/110252578011401238728/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIlPWMF0Aw_ryOxGCH3vIRkv1rbGMosAne6fDCM6B8Cqi8Edw=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796834306,
+      "translated": false
+    },
+    {
       "author_name": "Michael Harl",
       "author_url": "https://www.google.com/maps/contrib/101180078919729625169/reviews",
       "language": "de",
@@ -20,6 +42,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWcRDNBE7605iByO1CFMZhiiimKhqdZwahbxxfCM6cXgBGF5vAKZA=s128-c0x00000000-cc-rp-mo-ba4",
       "rating": 5,
       "relative_time_description": "vor einer Woche",
+      "text": "Äußerst kompetente und freundliche Sprechstundenhilfe",
+      "time": 1795505526,
+      "translated": false
+    },
+    {
+      "author_name": "Michael Harl",
+      "author_url": "https://www.google.com/maps/contrib/101180078919729625169/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWcRDNBE7605iByO1CFMZhiiimKhqdZwahbxxfCM6cXgBGF5vAKZA=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 5,
+      "relative_time_description": "vor 2 Wochen",
       "text": "Äußerst kompetente und freundliche Sprechstundenhilfe",
       "time": 1795505526,
       "translated": false
@@ -80,6 +114,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJk_mcgAAqAstnciZTd1xC06EmUAc1NKCWqNAPXYDddlzLgmQ=s128-c0x00000000-cc-rp-mo-ba3",
       "rating": 5,
       "relative_time_description": "vor 4 Wochen",
+      "text": "Super Team, alles war top!!!",
+      "time": 1794175856,
+      "translated": false
+    },
+    {
+      "author_name": "Anja Hauzel",
+      "author_url": "https://www.google.com/maps/contrib/102351391746959916837/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJk_mcgAAqAstnciZTd1xC06EmUAc1NKCWqNAPXYDddlzLgmQ=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "vor einem Monat",
       "text": "Super Team, alles war top!!!",
       "time": 1794175856,
       "translated": false
@@ -880,11 +926,11 @@
     }
   ],
   "rating": 4.9,
-  "reviewCount": 48,
+  "reviewCount": 50,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Moderne Behandlungsmethoden werden professionell und sorgfältig eingesetzt",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-07T16:39:31.149Z"
+  "lastUpdated": "2026-12-10T20:33:51.116Z"
 }

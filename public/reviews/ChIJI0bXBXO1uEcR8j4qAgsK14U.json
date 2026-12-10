@@ -1,6 +1,28 @@
 {
   "reviews": [
     {
+      "author_name": "Ulrike Käsmacher",
+      "author_url": "https://www.google.com/maps/contrib/117699435369769603381/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUpqduMlxOw3lFmSh4hRgw6kSmZPeYD_jdnqjSwCFOSbXUmYxd38A=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796889100,
+      "translated": false
+    },
+    {
+      "author_name": "Elisabeth Fischer-Rungelrath",
+      "author_url": "https://www.google.com/maps/contrib/116266342082553028921/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocL_q9SRcRX74LDQ6RvRMMxEqOO6AXaDJb762tTUfa1m13kYSg=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Uns (beide ü 70) war die Praxis empfohlen worden, so dass wir eine Stunde Anfahrt in Kauf nahmen. Es hat sich wirklich gelohnt. Der sympathische, lockere junge Arzt nahm uns beim ersten Hautkrebsscreening unseres Lebens schnell jede Befangenheit. Er erklärte uns die Untersuchungsbefunde geduldig, führte im Anschluss direkt die notwendigen Probeexcisionen (schmerzlos! )durch, sodass keine weiteren Termine notwendig wurden.        Die Praxis ist gut organisiert, unser Termin wurde superpünktlich eingehalten. Die Mitarbeiterinnen sind sehr freundlich und bemüht. Diese Praxis verdient mindestens 5 Sterne  !!!",
+      "time": 1796736758,
+      "translated": false
+    },
+    {
       "author_name": "Madalena Azevedo",
       "author_url": "https://www.google.com/maps/contrib/116984427937871501752/reviews",
       "language": "de",
@@ -25,6 +47,18 @@
       "translated": false
     },
     {
+      "author_name": "Andrea Seekircher",
+      "author_url": "https://www.google.com/maps/contrib/113504605162742664660/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJqJGO_8J4BazYPXEQKN_iBtLjHAyoz19wKKcU6x0NAaaZsPw=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
+      "text": "Ich hatte heute dort einen Termin, wegen meinem weißen Hautkrebs. Es wurden Proben genommen. Es war ganz toll, wie man dort behandelt und versorgt wird, diese Praxis ist nur zu empfehlen. Einfach toll sind die alle.",
+      "time": 1796315529,
+      "translated": false
+    },
+    {
       "author_name": "Roman Burghartz",
       "author_url": "https://www.google.com/maps/contrib/117824258527345079391/reviews",
       "language": "de",
@@ -44,6 +78,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocInZtTNTN1jInE5Jg7XjG1LdPRVMLLhcrenMIAL6xzTJ2HTrg=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor einer Woche",
+      "text": "Alles tipptopp. Ich war zum ersten Mal da. Professionelle und schnelle Untersuchung. Arzt sehr kompetent und freundlich. Hat auch eine spontane Anfrage nett und unbürokratisch direkt vor Ort gelöst !",
+      "time": 1795544910,
+      "translated": false
+    },
+    {
+      "author_name": "Roman Burghartz",
+      "author_url": "https://www.google.com/maps/contrib/117824258527345079391/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocInZtTNTN1jInE5Jg7XjG1LdPRVMLLhcrenMIAL6xzTJ2HTrg=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 2 Wochen",
       "text": "Alles tipptopp. Ich war zum ersten Mal da. Professionelle und schnelle Untersuchung. Arzt sehr kompetent und freundlich. Hat auch eine spontane Anfrage nett und unbürokratisch direkt vor Ort gelöst !",
       "time": 1795544910,
       "translated": false
@@ -2192,11 +2238,11 @@
     }
   ],
   "rating": 4.9,
-  "reviewCount": 364,
+  "reviewCount": 366,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Vereinzelt werden längere Wartezeiten erwähnt",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt"
   ],
-  "lastUpdated": "2026-12-07T16:39:51.302Z"
+  "lastUpdated": "2026-12-10T20:34:10.690Z"
 }

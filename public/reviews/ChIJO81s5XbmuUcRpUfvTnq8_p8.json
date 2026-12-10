@@ -21,6 +21,16 @@
       "translated": false
     },
     {
+      "author_name": "Robert Hatke",
+      "author_url": "https://www.google.com/maps/contrib/113186546052292055678/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKEf8TM7518E2Mjd8_mBgUl8yf0yUmQN_WWt6nyxvpz3XHUWg=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
+      "text": "",
+      "time": 1796303259,
+      "translated": false
+    },
+    {
       "author_name": "Ulrike Kindermann",
       "author_url": "https://www.google.com/maps/contrib/100624079789250365762/reviews",
       "language": "de",
@@ -57,6 +67,18 @@
       "translated": false
     },
     {
+      "author_name": "Uli K.",
+      "author_url": "https://www.google.com/maps/contrib/104764808208125308625/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXwHcP-4MndwotVvPBIar11PA_MwnTJyn8CKd37WuoASUzuVNA=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 2 Wochen",
+      "text": "Supernettes Praxisteam, schnelle und tolle Behandlung. Absolut empfehlenswert!!!!",
+      "time": 1795609912,
+      "translated": false
+    },
+    {
       "author_name": "Ra Bi",
       "author_url": "https://www.google.com/maps/contrib/108635410646011411361/reviews",
       "language": "de",
@@ -124,6 +146,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocK7tVvF2JLzgU1ebNMabGKzbteWZUj7GLD7Gf0RLEJM0urv9A=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor 2 Wochen",
+      "text": "Ich habe sie schon öfter beauftragt. Sie sind professionell, höflich und effizient. Sie sind ein sehr eng verbundenes Team.",
+      "time": 1795088349,
+      "translated": true
+    },
+    {
+      "author_name": "Vasili Krutschinkin",
+      "author_url": "https://www.google.com/maps/contrib/109565905956030598815/reviews",
+      "language": "de",
+      "original_language": "ru",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocK7tVvF2JLzgU1ebNMabGKzbteWZUj7GLD7Gf0RLEJM0urv9A=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 3 Wochen",
       "text": "Ich habe sie schon öfter beauftragt. Sie sind professionell, höflich und effizient. Sie sind ein sehr eng verbundenes Team.",
       "time": 1795088349,
       "translated": true
@@ -1098,5 +1132,5 @@
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt"
   ],
-  "lastUpdated": "2026-12-07T16:39:47.592Z"
+  "lastUpdated": "2026-12-10T20:34:07.079Z"
 }

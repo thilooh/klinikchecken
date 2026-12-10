@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Joanna schd",
+      "author_url": "https://www.google.com/maps/contrib/108360483137361676986/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJSj2I-_GvGIqpVRux1zGgNW8SMjOWj7D6sEvX5rIysl_T99w=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Dr. Nasif ist sehr guter Arzt,professionell,kompetent,freundlich. Ich bin sehr zufrieden und ich kann diese Praxis weiterempfehlen. Das ganze Team ist top.",
+      "time": 1796838489,
+      "translated": false
+    },
+    {
       "author_name": "Dania Aldershawi",
       "author_url": "https://www.google.com/maps/contrib/110093216833182551097/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLD8o5YlgOGSMNm7TJ5UlLvLKmmA2PPhufyhex9JzZv4CqIAw=s128-c0x00000000-cc-rp-mo",
@@ -30,6 +42,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIyG5FT01tzNGWXw-F6CIb31KM2yfaQ0D5g7Cf5c9_aIQda_w=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor einer Woche",
+      "text": "Dr. Nasif und sein Team sind absolut empfehlenswert.",
+      "time": 1795716253,
+      "translated": false
+    },
+    {
+      "author_name": "Majed Juma",
+      "author_url": "https://www.google.com/maps/contrib/114714853783937092260/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIyG5FT01tzNGWXw-F6CIb31KM2yfaQ0D5g7Cf5c9_aIQda_w=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 2 Wochen",
       "text": "Dr. Nasif und sein Team sind absolut empfehlenswert.",
       "time": 1795716253,
       "translated": false
@@ -1810,11 +1834,11 @@
     }
   ],
   "rating": 4.9,
-  "reviewCount": 190,
+  "reviewCount": 191,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-07T16:39:26.962Z"
+  "lastUpdated": "2026-12-10T20:33:46.885Z"
 }

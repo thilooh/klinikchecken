@@ -1,6 +1,16 @@
 {
   "reviews": [
     {
+      "author_name": "Petra Baake",
+      "author_url": "https://www.google.com/maps/contrib/102544311477720726542/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKmCjTtjsTpdq6yRXEW86TfNEDG3UBShrW_doY2NYZXA1-zfA=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796914755,
+      "translated": false
+    },
+    {
       "author_name": "R.M.",
       "author_url": "https://www.google.com/maps/contrib/107127212075939976849/reviews",
       "language": "de",
@@ -13,6 +23,18 @@
       "translated": false
     },
     {
+      "author_name": "R.M.",
+      "author_url": "https://www.google.com/maps/contrib/107127212075939976849/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocILkZWrcIr6oOincAMp6SsqmPeBmxaBNc_-a_Q_D2Jyes-lpZg=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
+      "text": "OP vor gut 3 Wochen von Hr. Dr. Scheffer. Vom ersten Termin an alles bestens. Sowohl das Team in der Praxis als auch im AOZ hervorragend, alle freundlich und hilfsbereit. Hr. Dr. Scheffer ist sehr kompetent, freundlich, hat eine ruhige Art, erklärt alles top. Ich würde jederzeit wieder hin.",
+      "time": 1796301364,
+      "translated": false
+    },
+    {
       "author_name": "Jürgen Gerards",
       "author_url": "https://www.google.com/maps/contrib/115115209463565891593/reviews",
       "language": "de",
@@ -20,6 +42,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLK2xSnF0H1jTTOVt8fGhGU6e-Fmj4dtzQ7l_uebn0s-L6_7g=s128-c0x00000000-cc-rp-mo-ba3",
       "rating": 5,
       "relative_time_description": "in der letzten Woche",
+      "text": "Super Behandlung durch Dr. Puschmann. Vielen Dank auch an das ganze Team für die tolle Betreuung!",
+      "time": 1796286269,
+      "translated": false
+    },
+    {
+      "author_name": "Jürgen Gerards",
+      "author_url": "https://www.google.com/maps/contrib/115115209463565891593/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLK2xSnF0H1jTTOVt8fGhGU6e-Fmj4dtzQ7l_uebn0s-L6_7g=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
       "text": "Super Behandlung durch Dr. Puschmann. Vielen Dank auch an das ganze Team für die tolle Betreuung!",
       "time": 1796286269,
       "translated": false
@@ -116,6 +150,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJzusPblQzofRX0jLx4CWvPokJI-qws-DEtrRh8HqrhntdF7dg=s128-c0x00000000-cc-rp-mo-ba5",
       "rating": 5,
       "relative_time_description": "vor 4 Wochen",
+      "text": "Hervorragende medizinische Betreuung und Kompetenz!\n​Ich bin absolut begeistert vom Gefäßzentrum Aachen. Von der ersten Untersuchung über die Beratung bis hin zur Behandlung wurde sich hier unglaublich viel Zeit genommen. Das gesamte Team sowie die behandelnden Ärzte sind äußerst kompetent, empathisch und professionell. Man fühlt sich hier rundum sicher und bestens aufgehoben. Vielen Dank für die hervorragende Hilfe!",
+      "time": 1794174521,
+      "translated": false
+    },
+    {
+      "author_name": "Rocky",
+      "author_url": "https://www.google.com/maps/contrib/102713209329686486821/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJzusPblQzofRX0jLx4CWvPokJI-qws-DEtrRh8HqrhntdF7dg=s128-c0x00000000-cc-rp-mo-ba5",
+      "rating": 5,
+      "relative_time_description": "vor einem Monat",
       "text": "Hervorragende medizinische Betreuung und Kompetenz!\n​Ich bin absolut begeistert vom Gefäßzentrum Aachen. Von der ersten Untersuchung über die Beratung bis hin zur Behandlung wurde sich hier unglaublich viel Zeit genommen. Das gesamte Team sowie die behandelnden Ärzte sind äußerst kompetent, empathisch und professionell. Man fühlt sich hier rundum sicher und bestens aufgehoben. Vielen Dank für die hervorragende Hilfe!",
       "time": 1794174521,
       "translated": false
@@ -1306,11 +1352,11 @@
     }
   ],
   "rating": 4.2,
-  "reviewCount": 98,
+  "reviewCount": 99,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-07T16:39:24.989Z"
+  "lastUpdated": "2026-12-10T20:33:44.936Z"
 }

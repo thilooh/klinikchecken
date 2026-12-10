@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Regina Wenzel",
+      "author_url": "https://www.google.com/maps/contrib/102160851309584107204/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJ9dW1NI7eLyLMgNFwH6FZbdWZzOkTyXNDdEhf4hmMIAkNYiQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Sehr kompetenter Arzt, freundlich und unkompliziert Termine zu bekommen!!!\nVielen Dank",
+      "time": 1796836089,
+      "translated": false
+    },
+    {
       "author_name": "Tim Nagel",
       "author_url": "https://www.google.com/maps/contrib/102256378095687723647/reviews",
       "language": "de",
@@ -1244,7 +1256,7 @@
     }
   ],
   "rating": 4.4,
-  "reviewCount": 81,
+  "reviewCount": 82,
   "summary": [],
-  "lastUpdated": "2026-12-07T16:39:15.806Z"
+  "lastUpdated": "2026-12-10T20:33:35.944Z"
 }

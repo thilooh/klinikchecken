@@ -1,11 +1,41 @@
 {
   "reviews": [
     {
+      "author_name": "Frank H.",
+      "author_url": "https://www.google.com/maps/contrib/104542413527579286202/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKWJpq6XKj4XkZRRvqILBBdrWz6qJPOxhlEII5Gm_8vQI6IOQ=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796720267,
+      "translated": false
+    },
+    {
+      "author_name": "Dietmar Werner",
+      "author_url": "https://www.google.com/maps/contrib/112909168478624098259/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocItY_ktyOb79qeLm5K19rLnQ6LEIWrtoSHspNe3Qlxuhg4Saw=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 3,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796716271,
+      "translated": false
+    },
+    {
       "author_name": "Tatjana Rudolf",
       "author_url": "https://www.google.com/maps/contrib/116779058748497648861/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXepa3MDQt9bXzRTnZ6Ixbq7V6QNoXTetkXbpYk0_aqvFUPYQ1r=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796292888,
+      "translated": false
+    },
+    {
+      "author_name": "Tatjana Rudolf",
+      "author_url": "https://www.google.com/maps/contrib/116779058748497648861/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXepa3MDQt9bXzRTnZ6Ixbq7V6QNoXTetkXbpYk0_aqvFUPYQ1r=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
       "text": "",
       "time": 1796292888,
       "translated": false
@@ -1748,11 +1778,11 @@
     }
   ],
   "rating": 4.5,
-  "reviewCount": 172,
+  "reviewCount": 174,
   "summary": [
     "Ärztliche Kompetenz und sorgfältige Beratung werden positiv hervorgehoben",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt",
     "Praxis mit sehr guten Bewertungen für Besenreiser-Behandlung"
   ],
-  "lastUpdated": "2026-12-07T16:39:30.164Z"
+  "lastUpdated": "2026-12-10T20:33:50.106Z"
 }

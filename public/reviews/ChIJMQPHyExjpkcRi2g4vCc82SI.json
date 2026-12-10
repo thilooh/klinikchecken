@@ -1,6 +1,16 @@
 {
   "reviews": [
     {
+      "author_name": "Annett Iftiger",
+      "author_url": "https://www.google.com/maps/contrib/113390789225878906446/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJH2FU95B_eK57rsxzp3EJ5r98D3p5LwkVhSozTelqFYsIxdg=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796913838,
+      "translated": false
+    },
+    {
       "author_name": "S. B.",
       "author_url": "https://www.google.com/maps/contrib/111125860765707682197/reviews",
       "language": "de",
@@ -116,6 +126,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLAib93rH5qi9J3XzYu0hU91oB3Ey3Yw6Bvy-6vsoPV0Lzc7zs=s128-c0x00000000-cc-rp-mo-ba4",
       "rating": 5,
       "relative_time_description": "vor 3 Wochen",
+      "text": "Ich bin wirklich gerne in der Praxis und fühle mich jedes Mal sehr gut aufgehoben. Besonders schätze ich die ausführliche und ehrliche Beratung. Es wird sich immer viel Zeit genommen, auf alle Fragen und Wünsche eingegangen und gemeinsam nach passenden Lösungen gesucht. Man merkt, dass hier mit viel Fachkompetenz, Engagement und Leidenschaft gearbeitet wird. Auch das gesamte Praxisteam ist ausgesprochen freundlich und herzlich. Insgesamt eine tolle Praxis, in der einfach das Gesamtpaket stimmt!",
+      "time": 1794468344,
+      "translated": false
+    },
+    {
+      "author_name": "Anna-Sophie Kaiser",
+      "author_url": "https://www.google.com/maps/contrib/115568021954953865275/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLAib93rH5qi9J3XzYu0hU91oB3Ey3Yw6Bvy-6vsoPV0Lzc7zs=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 5,
+      "relative_time_description": "vor 4 Wochen",
       "text": "Ich bin wirklich gerne in der Praxis und fühle mich jedes Mal sehr gut aufgehoben. Besonders schätze ich die ausführliche und ehrliche Beratung. Es wird sich immer viel Zeit genommen, auf alle Fragen und Wünsche eingegangen und gemeinsam nach passenden Lösungen gesucht. Man merkt, dass hier mit viel Fachkompetenz, Engagement und Leidenschaft gearbeitet wird. Auch das gesamte Praxisteam ist ausgesprochen freundlich und herzlich. Insgesamt eine tolle Praxis, in der einfach das Gesamtpaket stimmt!",
       "time": 1794468344,
       "translated": false
@@ -1724,11 +1746,11 @@
     }
   ],
   "rating": 5,
-  "reviewCount": 114,
+  "reviewCount": 115,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt"
   ],
-  "lastUpdated": "2026-12-07T16:39:41.136Z"
+  "lastUpdated": "2026-12-10T20:34:00.618Z"
 }

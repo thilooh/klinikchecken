@@ -1,6 +1,16 @@
 {
   "reviews": [
     {
+      "author_name": "Helmut Lehmann",
+      "author_url": "https://www.google.com/maps/contrib/110203730989028970111/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocI7GGd0uYVjRlCk9x2NVh7do6vtTjY-7CeKzgTrtowFDe7L6g=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 4,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796655621,
+      "translated": false
+    },
+    {
       "author_name": "Achim Wurst",
       "author_url": "https://www.google.com/maps/contrib/101457972377833694569/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKwCVmcup6oznbNSRe5S42lp6SGV5MKqEfqH5KOkwf1SBZH=s128-c0x00000000-cc-rp-mo-ba3",
@@ -741,12 +751,12 @@
       "translated": false
     }
   ],
-  "rating": 4.4,
-  "reviewCount": 19,
+  "rating": 4.6,
+  "reviewCount": 18,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt"
   ],
-  "lastUpdated": "2026-12-07T16:40:01.915Z"
+  "lastUpdated": "2026-12-10T20:34:21.246Z"
 }

@@ -1,6 +1,16 @@
 {
   "reviews": [
     {
+      "author_name": "Caroline Claudin",
+      "author_url": "https://www.google.com/maps/contrib/105592546352561092460/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLq_OUSPPvtA5EuWVrknpGoSMocljFyykwm65LhFGXidwxUuA=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796848285,
+      "translated": false
+    },
+    {
       "author_name": "Aaliyah Chamdine",
       "author_url": "https://www.google.com/maps/contrib/116700081682419456035/reviews",
       "language": "de",
@@ -978,7 +988,7 @@
     }
   ],
   "rating": 4.4,
-  "reviewCount": 80,
+  "reviewCount": 81,
   "summary": [],
-  "lastUpdated": "2026-12-07T16:39:16.054Z"
+  "lastUpdated": "2026-12-10T20:33:36.193Z"
 }

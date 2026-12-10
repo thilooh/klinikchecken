@@ -1,6 +1,16 @@
 {
   "reviews": [
     {
+      "author_name": "Simon Schmidbauer",
+      "author_url": "https://www.google.com/maps/contrib/106724915784051846660/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJma-fbDipqCUnkTo60ePZGKaBlrhqz20KxPKx5_VML9md6YQ=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796727113,
+      "translated": false
+    },
+    {
       "author_name": "Inge Engel",
       "author_url": "https://www.google.com/maps/contrib/115683177473059404275/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJc3ZU9R9QN7rr4Yu3ETL4wRv3HKksCbkoN26m40e0q2-0StA=s128-c0x00000000-cc-rp-mo",
@@ -723,12 +733,12 @@
       "translated": false
     }
   ],
-  "rating": 3.9,
-  "reviewCount": 32,
+  "rating": 4,
+  "reviewCount": 33,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-07T16:39:45.901Z"
+  "lastUpdated": "2026-12-10T20:34:05.390Z"
 }

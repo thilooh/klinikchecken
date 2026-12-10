@@ -1,6 +1,30 @@
 {
   "reviews": [
     {
+      "author_name": "Karin Remark",
+      "author_url": "https://www.google.com/maps/contrib/113819592864036403033/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVuXqxT0A4Sss1s9pGI8_g500CH3PY7Mkf5_hJ0Xgk6waNCotU=s128-c0x00000000-cc-rp-mo",
+      "rating": 4,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Dr.Ugur ist ein sehr guter Arzt und erklärt alles genau . Ich wurde am 3.12.2026 an den Venen operiert, hatte danach keine Schmerzen. Hat alles wunderbar geklappt 👍",
+      "time": 1796873375,
+      "translated": false
+    },
+    {
+      "author_name": "Holger Thesen",
+      "author_url": "https://www.google.com/maps/contrib/106892187626603985639/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVsEMmWGb6ook53B904162u0ATmmpijJ3IuPPbKt1N-_cYvTqzEFQ=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Kompetente Ärztinnen und Ärzte, freundliche MTA's. Selbst auf dem OP-Tisch hat man noch seinen Spaß. Wenn's wieder sein muss, dann nur hier.",
+      "time": 1796737417,
+      "translated": false
+    },
+    {
       "author_name": "Heidi Philippi",
       "author_url": "https://www.google.com/maps/contrib/102678432186828937415/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWJSU9_YnOx-p6IOgiOf7HQ5SfFyyXeJREDop_n0A_8KlJezQ=s128-c0x00000000-cc-rp-mo",
@@ -1488,11 +1512,11 @@
     }
   ],
   "rating": 4.5,
-  "reviewCount": 139,
+  "reviewCount": 141,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Vereinzelt werden längere Wartezeiten erwähnt, Termine sind gut planbar"
   ],
-  "lastUpdated": "2026-12-07T16:39:39.810Z"
+  "lastUpdated": "2026-12-10T20:33:59.372Z"
 }

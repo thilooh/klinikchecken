@@ -13,6 +13,18 @@
       "translated": false
     },
     {
+      "author_name": "Evgeny Ignatik (Jack)",
+      "author_url": "https://www.google.com/maps/contrib/114725872581510858580/reviews",
+      "language": "de",
+      "original_language": "en",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjV92uz8PFiTSY58Rbt6ro39ysG5CJ4XuDO7trZb-_vzLlunjCLEXA=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
+      "text": "Ich habe mich innerhalb von zwei Jahren mehreren Operationen und Eingriffen unterzogen. Die Ärzte und alle Beteiligten waren sehr hilfsbereit, transparent, gesprächig und unterstützend. Ich habe viele Antworten und Erklärungen erhalten, und die Eingriffe verliefen reibungslos.\nIch kann die Klinik jedem wärmstens empfehlen, der Gefäßprobleme untersuchen lassen möchte.",
+      "time": 1796305052,
+      "translated": true
+    },
+    {
       "author_name": "F.",
       "author_url": "https://www.google.com/maps/contrib/117531715798660614182/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLZsXdh98I353zYRx08tYXdIoGk4_UGNB-AFs9bXZWdYuwaIw=s128-c0x00000000-cc-rp-mo-ba3",
@@ -59,6 +71,18 @@
       "translated": false
     },
     {
+      "author_name": "Kathrin Wenke",
+      "author_url": "https://www.google.com/maps/contrib/105995081020946316782/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLc60IZJYRMcZ3pgq2ZEnb-GPGF1TIqqV23qE8eAvYmJdZDmQ=s128-c0x00000000-cc-rp-mo-ba5",
+      "rating": 5,
+      "relative_time_description": "vor 4 Wochen",
+      "text": "Unglaublich  lieb und  freundlich  tolle  Menschen, Dankeschön",
+      "time": 1794405862,
+      "translated": false
+    },
+    {
       "author_name": "Omar Oumayrat",
       "author_url": "https://www.google.com/maps/contrib/114605715194498559423/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLwQYodLFrKI2eYiDvO5zlaFScZfJa0a-sopug_lQQGIEJWnQ=s128-c0x00000000-cc-rp-mo-ba2",
@@ -94,6 +118,16 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLwQYodLFrKI2eYiDvO5zlaFScZfJa0a-sopug_lQQGIEJWnQ=s128-c0x00000000-cc-rp-mo-ba2",
       "rating": 5,
       "relative_time_description": "vor 3 Wochen",
+      "text": "",
+      "time": 1794399227,
+      "translated": false
+    },
+    {
+      "author_name": "Omar Oumayrat",
+      "author_url": "https://www.google.com/maps/contrib/114605715194498559423/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLwQYodLFrKI2eYiDvO5zlaFScZfJa0a-sopug_lQQGIEJWnQ=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "vor 4 Wochen",
       "text": "",
       "time": 1794399227,
       "translated": false
@@ -2022,5 +2056,5 @@
   "rating": 4.8,
   "reviewCount": 164,
   "summary": [],
-  "lastUpdated": "2026-12-07T16:39:13.795Z"
+  "lastUpdated": "2026-12-10T20:33:33.951Z"
 }

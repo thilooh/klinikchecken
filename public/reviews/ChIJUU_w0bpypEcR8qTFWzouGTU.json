@@ -1,6 +1,28 @@
 {
   "reviews": [
     {
+      "author_name": "Silke Reidemeister",
+      "author_url": "https://www.google.com/maps/contrib/118231627430953816760/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKvbzGME2aIzRR_oeQf86XwSo8JefRiVX0Ut3ehb_cs6k6pVQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Sehr freundliches Personal , gute Patienteninformation\nangenehme Atmosphäre",
+      "time": 1796915046,
+      "translated": false
+    },
+    {
+      "author_name": "Uwe Staude",
+      "author_url": "https://www.google.com/maps/contrib/109931919798320325213/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJzchME_xPUhZL06BTI_AhQ1h8jFhQkR57mV0AzInde525byA=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796744099,
+      "translated": false
+    },
+    {
       "author_name": "Simone Hermes",
       "author_url": "https://www.google.com/maps/contrib/104455002068145181758/reviews",
       "language": "de",
@@ -13,6 +35,18 @@
       "translated": false
     },
     {
+      "author_name": "Simone Hermes",
+      "author_url": "https://www.google.com/maps/contrib/104455002068145181758/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKgbn59CepdwhKhWU7y0vL71Eo_VRwXNTLO1JESb_nUJfNRZA=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
+      "text": "Sehr zuvorkommendes Fachpersonal vom ersten Tag an, sehr gute Erläuterung der Fachärzte vor der OP. Liebevolle Betreuung vor, während und nach dem Eingriff. Entlassungsgespräch durch Dr. Hartmut Henkel mit Fragen die ausführlich beantwortet wurden. Ich kann das Venen - und OP Zentrum nur empfehlen.\nVielen herzlichen Dank⭐️⭐️⭐️⭐️⭐️",
+      "time": 1796223436,
+      "translated": false
+    },
+    {
       "author_name": "Mar Kleinert",
       "author_url": "https://www.google.com/maps/contrib/100336283772367593346/reviews",
       "language": "de",
@@ -20,6 +54,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLh41XGI0fgK4aNKRRiZUVjDTtiP-Z1SrRs5tWb1L0R3cIOEQ=s128-c0x00000000-cc-rp-mo-ba2",
       "rating": 5,
       "relative_time_description": "in der letzten Woche",
+      "text": "Nochmals vielen Dank für die herzliche, sehr gute Betreuung vom gesamten Team und die einfühlsame und emphatische ärztliche Behandlung. Ich habe mich bei Ihnen sehr gut aufgehoben gefühlt.\nLiebe Grüße Marlies",
+      "time": 1796057823,
+      "translated": false
+    },
+    {
+      "author_name": "Mar Kleinert",
+      "author_url": "https://www.google.com/maps/contrib/100336283772367593346/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLh41XGI0fgK4aNKRRiZUVjDTtiP-Z1SrRs5tWb1L0R3cIOEQ=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
       "text": "Nochmals vielen Dank für die herzliche, sehr gute Betreuung vom gesamten Team und die einfühlsame und emphatische ärztliche Behandlung. Ich habe mich bei Ihnen sehr gut aufgehoben gefühlt.\nLiebe Grüße Marlies",
       "time": 1796057823,
       "translated": false
@@ -1106,11 +1152,11 @@
     }
   ],
   "rating": 4.7,
-  "reviewCount": 73,
+  "reviewCount": 75,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-07T16:39:36.392Z"
+  "lastUpdated": "2026-12-10T20:33:56.099Z"
 }

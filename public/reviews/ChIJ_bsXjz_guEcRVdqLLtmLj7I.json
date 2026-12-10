@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Steffi Bo",
+      "author_url": "https://www.google.com/maps/contrib/112379940896073372742/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWcKOKyp0DGT3BOLPWECed-snYnGqaCF_CeZ8O_gkrTbniOchY=s128-c0x00000000-cc-rp-mo",
+      "rating": 2,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Neben den üblichen Unannehmlichkeiten (lange Wartezeit, überhaupt einen Termin zu bekommen, und weiterer Wartezeit vor dem tatsächlichen Termin) ist leider nicht jede Mitarbeiterin am Empfang freundlich und kompetent. Nachdem meine 16jährige Tochter ihre Versichertenkarte vergessen hatte, sollte die Krankenkasse die Versicherungsbescheinigung per Fax schicken. Nachdem diese das Fax geschickt hatte, ist der Mitarbeiterin eingefallen, dass der Toner des Faxgerätes leer ist. Anstatt nach einer Lösung zu suchen, schob die Mitarbeiterin die Schuld auf meine Tochter mit dem Hinweis, sie dürfe dann halt nicht die Karte vergessen und bräuchte einen neuenTermin. Ich wies sie darauf hin, dass das sehr einseitig gedacht sei, schließlich könnte sie auch an neuen Toner denken und lieber nach einer Lösung suchen solle anstatt hier Schuldzuweisungen auszusprechen. Zum Glück gab es eine andere Kollegin, die bemüht war zu helfen, so dass meine Tochter nach diversen Telefonaten mit der Versicherung ihren Termin wahrnehmen konnte, auf den sie 6 Monate warten musste.",
+      "time": 1796737884,
+      "translated": false
+    },
+    {
       "author_name": "Frank Nickel",
       "author_url": "https://www.google.com/maps/contrib/114391859449076922439/reviews",
       "language": "de",
@@ -20,6 +32,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLQD8GqlDI4mkU-ON8K5RwhcQGygRzTFEDSL1msOw60pZWuiQ=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor einer Woche",
+      "text": "Sehr gute und kompetente Arztpraxis, die sehr gründlich recherchieren und dann dementsprechend therapieren!",
+      "time": 1795690757,
+      "translated": false
+    },
+    {
+      "author_name": "Frank Nickel",
+      "author_url": "https://www.google.com/maps/contrib/114391859449076922439/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLQD8GqlDI4mkU-ON8K5RwhcQGygRzTFEDSL1msOw60pZWuiQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 2 Wochen",
       "text": "Sehr gute und kompetente Arztpraxis, die sehr gründlich recherchieren und dann dementsprechend therapieren!",
       "time": 1795690757,
       "translated": false
@@ -98,6 +122,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLt5JH4WZe6CMyfJBR8I8qig7i0M9zzzNUOVar9odCnpXg7wWsP=s128-c0x00000000-cc-rp-mo-ba4",
       "rating": 5,
       "relative_time_description": "vor 2 Wochen",
+      "text": "Eine einfach sehr gut geführte Praxis.\nTolles Personal am Empfang und auch die mich behandelde Ärztin.\nAlles echt gut 👍",
+      "time": 1794914086,
+      "translated": false
+    },
+    {
+      "author_name": "norbert",
+      "author_url": "https://www.google.com/maps/contrib/117655878187313435507/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLt5JH4WZe6CMyfJBR8I8qig7i0M9zzzNUOVar9odCnpXg7wWsP=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 5,
+      "relative_time_description": "vor 3 Wochen",
       "text": "Eine einfach sehr gut geführte Praxis.\nTolles Personal am Empfang und auch die mich behandelde Ärztin.\nAlles echt gut 👍",
       "time": 1794914086,
       "translated": false
@@ -1912,11 +1948,11 @@
     }
   ],
   "rating": 4.7,
-  "reviewCount": 257,
+  "reviewCount": 258,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-07T16:39:27.214Z"
+  "lastUpdated": "2026-12-10T20:33:47.131Z"
 }

@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Musa Elezaj",
+      "author_url": "https://www.google.com/maps/contrib/107309205004174980378/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIw4nYxRj9SHBGntPIpyvJ3BDqYQwHwis91FdPsf473j6vfqw=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Ich wurde in dieser Praxisklinik von Dr. Cammerer behandelt und hatte insgesamt eine gute Erfahrung. Die Behandlung war professionell, das Team freundlich und hilfsbereit. Ich habe mich als Patient gut aufgehoben gefühlt, und die Abläufe waren gut organisiert. Ich würde die Praxisklinik und Dr. Cammerer ohne Bedenken weiterempfehlen.",
+      "time": 1796827992,
+      "translated": false
+    },
+    {
       "author_name": "Марина Фастовец",
       "author_url": "https://www.google.com/maps/contrib/105985461468904502775/reviews",
       "language": "de",
@@ -1474,11 +1486,11 @@
     }
   ],
   "rating": 4.8,
-  "reviewCount": 99,
+  "reviewCount": 100,
   "summary": [
     "Ärztliche Kompetenz und sorgfältige Beratung werden positiv hervorgehoben",
     "Moderne Behandlungsmethoden werden professionell und sorgfältig eingesetzt",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-07T16:39:30.649Z"
+  "lastUpdated": "2026-12-10T20:33:50.605Z"
 }

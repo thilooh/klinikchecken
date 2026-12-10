@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Niklas",
+      "author_url": "https://www.google.com/maps/contrib/109107117018472664108/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJ_90PtPFmgu4S-gyKoL31Yssf0DqNRgUoGwqDRx7qVDNqc0A=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Ich war heute zum ersten Mal vorstellig und habe mich rundum gut aufgehoben und beraten gefühlt. Vielen Dank an das gesamte Team; ein besonderes Lob gilt Dr. Wehry!",
+      "time": 1796717263,
+      "translated": false
+    },
+    {
       "author_name": "De pressed",
       "author_url": "https://www.google.com/maps/contrib/101296190212026795798/reviews",
       "language": "de",
@@ -25,6 +37,18 @@
       "translated": false
     },
     {
+      "author_name": "Myriam D ́hondt",
+      "author_url": "https://www.google.com/maps/contrib/103860866791506953404/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJw_UtZchKXMNRlRl7pAMTcAqvKafCQxLFPwj3o012IafjrcA=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
+      "text": "Ich bin eher über Umwege auf diese Praxis aufmerksam geworden und seit einigen Wochen bei Dr. Wehry in Behandlung. Rückblickend kann ich nur sagen, dass ich sehr froh bin, diesen Weg gefunden zu haben.\n\nBei Dr. Wehry fühle ich mich fachlich wie menschlich bestens aufgehoben. Er nimmt sich Zeit, hört aufmerksam zu, erklärt verständlich und begegnet einem mit einer ausgesprochen angenehmen, menschlichen Art. Man fühlt sich ernst genommen und merkt, dass hier nicht nur die medizinische Kompetenz, sondern auch der Mensch im Mittelpunkt steht.\n\nEin großes Lob gilt selbstverständlich auch dem gesamten Praxisteam und besonders Hr. Rademacher, das ebenfalls zu einer angenehmen Atmosphäre beiträgt.\n\nEine Praxis, die ich uneingeschränkt weiterempfehlen kann. Schön, dass es noch Ärzte gibt, bei denen man sich so gut aufgehoben fühlt!",
+      "time": 1796315852,
+      "translated": false
+    },
+    {
       "author_name": "Anna Klemmer",
       "author_url": "https://www.google.com/maps/contrib/108172698401049522273/reviews",
       "language": "de",
@@ -37,6 +61,18 @@
       "translated": false
     },
     {
+      "author_name": "Anna Klemmer",
+      "author_url": "https://www.google.com/maps/contrib/108172698401049522273/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJVOzQM_VFb0n9ptY_DR0dHTXnw7BlfVV2QyQ5o9TBmu6u_-A=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
+      "text": "Seit Jahren rundum gut aufgehoben!\n\nIch bin seit vielen Jahren Patientin in dieser Praxis und wurde von mehreren Ärztinnen und Ärzten behandelt. Alle waren kompetent, freundlich, aufmerksam und sehr gewissenhaft.\n\nBesonders hervorheben möchte ich Frau Dr. Hanna Steinkusch, die mich seit Kurzem behandelt. Sie ist sehr sympathisch und fachlich hervorragend. Vor allem hört sie wirklich zu, nicht nur pro forma, und schlägt dann die passenden nächsten Schritte vor.\n\nAuch die geschmackvoll gestaltete Praxis trägt dazu bei, dass man sich wohlfühlt. Klare Empfehlung!",
+      "time": 1796300993,
+      "translated": false
+    },
+    {
       "author_name": "Face Boss",
       "author_url": "https://www.google.com/maps/contrib/116685553550338161017/reviews",
       "language": "de",
@@ -44,6 +80,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJWDnEMcVq3sQgbC7d-fSO7ipe07yOWiKiDP3yuwzTmDaI56g=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "in der letzten Woche",
+      "text": "Ich bin sehr froh, diese Hautarztpraxis gefunden zu haben. Hier wird man ernst genommen, freundlich behandelt und bestens versorgt. Man fühlt sich gut aufgehoben und merkt, dass sich wirklich Zeit für die Patienten genommen wird. Ich komme immer wieder gerne und kann die Praxis von Herzen weiterempfehlen!",
+      "time": 1796291863,
+      "translated": false
+    },
+    {
+      "author_name": "Face Boss",
+      "author_url": "https://www.google.com/maps/contrib/116685553550338161017/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJWDnEMcVq3sQgbC7d-fSO7ipe07yOWiKiDP3yuwzTmDaI56g=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
       "text": "Ich bin sehr froh, diese Hautarztpraxis gefunden zu haben. Hier wird man ernst genommen, freundlich behandelt und bestens versorgt. Man fühlt sich gut aufgehoben und merkt, dass sich wirklich Zeit für die Patienten genommen wird. Ich komme immer wieder gerne und kann die Praxis von Herzen weiterempfehlen!",
       "time": 1796291863,
       "translated": false
@@ -1847,7 +1895,7 @@
     }
   ],
   "rating": 4.5,
-  "reviewCount": 254,
+  "reviewCount": 255,
   "summary": [],
-  "lastUpdated": "2026-12-07T16:39:10.781Z"
+  "lastUpdated": "2026-12-10T20:33:30.705Z"
 }

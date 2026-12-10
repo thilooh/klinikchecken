@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "M S",
+      "author_url": "https://www.google.com/maps/contrib/104989630606579223462/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocI6C89vzpuAq1cyMvHhr0WgZamvQtyO3Cucxa-Ml1UQw7_h7Q=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Sehr gut organisierte Praxis",
+      "time": 1796893159,
+      "translated": false
+    },
+    {
       "author_name": "Swetlana P",
       "author_url": "https://www.google.com/maps/contrib/102960860269903236549/reviews",
       "language": "de",
@@ -124,6 +136,16 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLuyxKyLM-NXfhBuHF9JMs9UgmOjZ7JGUhgGdh3P8dXSb5Vsw=s128-c0x00000000-cc-rp-mo-ba3",
       "rating": 5,
       "relative_time_description": "vor 3 Wochen",
+      "text": "",
+      "time": 1794306061,
+      "translated": false
+    },
+    {
+      "author_name": "Willibald Pernesch",
+      "author_url": "https://www.google.com/maps/contrib/101693011084066726453/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLuyxKyLM-NXfhBuHF9JMs9UgmOjZ7JGUhgGdh3P8dXSb5Vsw=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "vor einem Monat",
       "text": "",
       "time": 1794306061,
       "translated": false
@@ -1464,11 +1486,11 @@
     }
   ],
   "rating": 4.8,
-  "reviewCount": 117,
+  "reviewCount": 118,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-07T16:39:55.348Z"
+  "lastUpdated": "2026-12-10T20:34:14.691Z"
 }

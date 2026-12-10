@@ -1,6 +1,28 @@
 {
   "reviews": [
     {
+      "author_name": "maria S",
+      "author_url": "https://www.google.com/maps/contrib/101021370097349173017/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKKWpqxfsjRabUipG0Kkq6RRazocqTx4caXYblITf2NJhuq9A=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796747335,
+      "translated": false
+    },
+    {
+      "author_name": "Peter Monka",
+      "author_url": "https://www.google.com/maps/contrib/101392950660676521970/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjXqXCIZtz6JdJAximbcU_UL5S6HsEVqWgKbRpqM8uUWsPOcQwwc=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Termin machen sonst wird da nichts aber super Arzt",
+      "time": 1796665303,
+      "translated": false
+    },
+    {
       "author_name": "K M",
       "author_url": "https://www.google.com/maps/contrib/100841008171003818869/reviews",
       "language": "de",
@@ -22,6 +44,18 @@
       "relative_time_description": "in der letzten Woche",
       "text": "Sehr schnell einen Termin bekommen Arzt und Ärztin super nett und die MFA's sehr nett. 👍👍",
       "time": 1796371454,
+      "translated": false
+    },
+    {
+      "author_name": "Santoryu Sanzen Sekai",
+      "author_url": "https://www.google.com/maps/contrib/100590028731909289242/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLJmztkD8Rq2xdo85ysay8k19XyU0xt5KZzydHIEAh9Cs71Jg=s128-c0x00000000-cc-rp-mo",
+      "rating": 1,
+      "relative_time_description": "vor einer Woche",
+      "text": "Nette Ärztin, leider geht sie gar nicht auf wünsche ein oder hört sich die Beschwerden an. Ich bin mit einem eindeutigen Hautproblem zu ihr und sie sagte dass alles in Ordnung sei. Der nächste Arzt der mich behandelt hat hat gesagt dass es nicht in Ordnung sei dass ich einfach weggeschickt wurde mit so offensichtlichen Symptomen",
+      "time": 1796229602,
       "translated": false
     },
     {
@@ -2272,11 +2306,11 @@
     }
   ],
   "rating": 4.5,
-  "reviewCount": 418,
+  "reviewCount": 414,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-07T16:39:42.700Z"
+  "lastUpdated": "2026-12-10T20:34:02.175Z"
 }

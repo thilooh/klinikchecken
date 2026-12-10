@@ -1,6 +1,64 @@
 {
   "reviews": [
     {
+      "author_name": "Lukas A.",
+      "author_url": "https://www.google.com/maps/contrib/116737458597271886178/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKVm60vb2lbAFaCyE9Z_d-gOy_HGRwEtE87Wd5Fkjd7TKjs16w=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796908093,
+      "translated": false
+    },
+    {
+      "author_name": "De Da",
+      "author_url": "https://www.google.com/maps/contrib/117278958915227090548/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJIzs6C9grvDIk6NWPCMmJJD4z3TAUMcQ7CqdUI-XwADRcm=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "⭐⭐⭐⭐⭐\n\nLange nicht mehr solch eine positive Erfahrung in einer Arztpraxis gemacht. Obwohl die Praxis keine Kapazitäten mehr für neue Patienten hat, haben mein Mann und ich kurzfristig noch einen Termin bekommen. Auch meine Schwägerin wurde spontan ohne Termin behandelt, was ich wirklich sehr zu schätzen weiß. Wir hatten kaum Wartezeit und wurden von Anfang an sehr freundlich empfangen. Sowohl die Mitarbeiter als auch die Ärztin waren unglaublich sympathisch und haben sich wirklich toll um uns gekümmert. Man hatte zu keinem Zeitpunkt das Gefühl, schnell abgefertigt zu werden, sondern dass sich wirklich Zeit für einen genommen wird. Gerade bei dem heutigen Praxisalltag ist das alles andere als selbstverständlich. Wir haben uns sehr wohl und gut aufgehoben gefühlt. Vielen lieben Dank dafür! Ich kann die Praxis wirklich von Herzen weiterempfehlen.",
+      "time": 1796831435,
+      "translated": false
+    },
+    {
+      "author_name": "Ralf Schloesser",
+      "author_url": "https://www.google.com/maps/contrib/110022501396298446501/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLy3R2lxVGj-umrNVsxkiEdYOaiDvY9M2AhWIMquLIWnPQDCA=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Tolle Praxis,sehr kompetent , absolut freundlich, unklompiezierte und sofortige Behandlung.Bin sehr beeindruckt und kann ich nur empfehlen.",
+      "time": 1796807719,
+      "translated": false
+    },
+    {
+      "author_name": "Jannick 99",
+      "author_url": "https://www.google.com/maps/contrib/101237404511682069004/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKs5f3UkurVEjK_N4ohDaxYFih2JvBl2rlrvQOA8seyZHG6BQ=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "War heute das erste Mal zum HKS in der Praxis. Ich war extrem positiv überrascht wie gründlich ich untersucht wurde und wie bemüht und freundlich die Ärztin und das Praxisteam waren. Ich habe mich gut aufgenommen und behandelt gefühlt und werde auch in Zukunft weiterhin gerne die Praxis aufsuchen.",
+      "time": 1796749745,
+      "translated": false
+    },
+    {
+      "author_name": "Clint Bronson",
+      "author_url": "https://www.google.com/maps/contrib/102620798855273222269/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUNtDXIgMqG1Jap4HXDMQNB1Ichl7_RGUAj7lC4tIX--v4O1yY=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Immer Top Behandlung in einer sehr ordentlichen Praxis ohne lange Wartezeit / Top Team.\nFrau DR Dith ist sehr freundlich und beantwortet auch alle Fragen meinerseits zum Hautärztlichen-Thema hervorragend.",
+      "time": 1796738482,
+      "translated": false
+    },
+    {
       "author_name": "Lina Sinning",
       "author_url": "https://www.google.com/maps/contrib/112891135833304829923/reviews",
       "language": "de",
@@ -1903,12 +1961,12 @@
       "translated": false
     }
   ],
-  "rating": 4.6,
-  "reviewCount": 253,
+  "rating": 4.7,
+  "reviewCount": 258,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-07T16:39:26.719Z"
+  "lastUpdated": "2026-12-10T20:33:46.646Z"
 }

@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Matthias K.",
+      "author_url": "https://www.google.com/maps/contrib/107449842015765435206/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJAPwYXi5KTE_EMcfoNa1WidRcsAzWp61DcDyikD34d6G-Jxg=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Ich war heute zum Hautkrebsscreening bei Herrn Thomes und bin wirklich begeistert.\nEr hat sich viel Zeit genommen und die Untersuchung so gründlich durchgeführt, wie ich es bisher noch nie erlebt habe.\nDazu sehr sympathisch und angenehm im Umgang. Eine klare Empfehlung!",
+      "time": 1796837281,
+      "translated": false
+    },
+    {
       "author_name": "Luca van Enk",
       "author_url": "https://www.google.com/maps/contrib/117919234024128100001/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUfyl81VxoRl89M8AK1Cy5jscTKhMstVvfi4uNVd7HqWR5rQYe_=s128-c0x00000000-cc-rp-mo",
@@ -696,11 +708,11 @@
     }
   ],
   "rating": 5,
-  "reviewCount": 83,
+  "reviewCount": 84,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt"
   ],
-  "lastUpdated": "2026-12-07T16:39:46.877Z"
+  "lastUpdated": "2026-12-10T20:34:06.353Z"
 }

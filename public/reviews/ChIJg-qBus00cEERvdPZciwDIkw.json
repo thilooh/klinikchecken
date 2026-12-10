@@ -93,6 +93,18 @@
       "translated": false
     },
     {
+      "author_name": "Renate Gradtke",
+      "author_url": "https://www.google.com/maps/contrib/109376083662735444323/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJSvMAFR29nN2OUHMYOWckFu7EDTczEOxRZSBZjoNkCHUFd9w=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 5,
+      "relative_time_description": "vor 2 Monaten",
+      "text": "Sehr gute Praxis, aber besser man braucht sie nicht.",
+      "time": 1791539256,
+      "translated": false
+    },
+    {
       "author_name": "Zrian A",
       "author_url": "https://www.google.com/maps/contrib/109126160172752343899/reviews",
       "language": "de",
@@ -732,5 +744,5 @@
   "rating": 3.8,
   "reviewCount": 33,
   "summary": [],
-  "lastUpdated": "2026-12-07T16:39:19.272Z"
+  "lastUpdated": "2026-12-10T20:33:39.308Z"
 }

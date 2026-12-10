@@ -11,6 +11,16 @@
       "translated": false
     },
     {
+      "author_name": "Jürgen Baade",
+      "author_url": "https://www.google.com/maps/contrib/112003455776797402519/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocK2pWqcnJCskDGmec9mVHyORmtxwVnwXjvYAswak3JTXPRimQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
+      "text": "",
+      "time": 1796322551,
+      "translated": false
+    },
+    {
       "author_name": "Martin Müller",
       "author_url": "https://www.google.com/maps/contrib/116053155559124168968/reviews",
       "language": "de",
@@ -23,6 +33,18 @@
       "translated": false
     },
     {
+      "author_name": "Martin Müller",
+      "author_url": "https://www.google.com/maps/contrib/116053155559124168968/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVhqIWNReu7usu95AuY2GuehGSsbmTdMyKG7e90RpzYfnvuEw=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
+      "text": "Kompetente Praxis, tolles Team. Bin überaus zufrieden",
+      "time": 1796300289,
+      "translated": false
+    },
+    {
       "author_name": "Werner Drichelt",
       "author_url": "https://www.google.com/maps/contrib/104600121696325066827/reviews",
       "language": "de",
@@ -30,6 +52,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVhPvT-otXvqBpeOgswb1iPmD1TnsQkq2JqcY-SyGwvDdKllCmXQA=s128-c0x00000000-cc-rp-mo",
       "rating": 4,
       "relative_time_description": "in der letzten Woche",
+      "text": "Sehr freundliche,qualifizierte Behandlung, ein junges Ärztetag!",
+      "time": 1796063196,
+      "translated": false
+    },
+    {
+      "author_name": "Werner Drichelt",
+      "author_url": "https://www.google.com/maps/contrib/104600121696325066827/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVhPvT-otXvqBpeOgswb1iPmD1TnsQkq2JqcY-SyGwvDdKllCmXQA=s128-c0x00000000-cc-rp-mo",
+      "rating": 4,
+      "relative_time_description": "vor einer Woche",
       "text": "Sehr freundliche,qualifizierte Behandlung, ein junges Ärztetag!",
       "time": 1796063196,
       "translated": false
@@ -66,6 +100,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJq5yxyfQm7C-hGXcOVuY9yZPmZl0Hs6lAJm5GY1dVU0LHXwmB2=s128-c0x00000000-cc-rp-mo",
       "rating": 4,
       "relative_time_description": "vor 2 Wochen",
+      "text": "Ich fühle mich dort gut aufgehoben.",
+      "time": 1795026752,
+      "translated": false
+    },
+    {
+      "author_name": "Angela Krüger",
+      "author_url": "https://www.google.com/maps/contrib/105218438365410494121/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJq5yxyfQm7C-hGXcOVuY9yZPmZl0Hs6lAJm5GY1dVU0LHXwmB2=s128-c0x00000000-cc-rp-mo",
+      "rating": 4,
+      "relative_time_description": "vor 3 Wochen",
       "text": "Ich fühle mich dort gut aufgehoben.",
       "time": 1795026752,
       "translated": false
@@ -1816,5 +1862,5 @@
     "Moderne Behandlungsmethoden werden professionell und sorgfältig eingesetzt",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-07T16:39:21.006Z"
+  "lastUpdated": "2026-12-10T20:33:40.998Z"
 }

@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Oleg Fesler",
+      "author_url": "https://www.google.com/maps/contrib/118164357127952525341/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUGjD9U0re--K6qxBkuEcRgg6KfkwYh76RSRZ5v8ewNgLaicX3a=s128-c0x00000000-cc-rp-mo",
+      "rating": 1,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Leider keine Erfahrung!",
+      "time": 1796866525,
+      "translated": false
+    },
+    {
       "author_name": "Wiktoria Szczygielska",
       "author_url": "https://www.google.com/maps/contrib/110311449474735055231/reviews",
       "language": "de",
@@ -8,6 +20,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocK1UthFB1d9XO2tdyEoGlGrALFVIP-3WhpsXoiYUKLmTpWzDQ=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "in der letzten Woche",
+      "text": "Ich gehe seit einem halben Jahr zu Angelina um mir meine Lippen zu machen und ich bin sehr zufrieden. Die Mitarbeiter alle sehr freundlich , die Beratung immer sehr herzlich und professionell. Ich hab mich von Anfang an sehr wohlgefühlt und würde jederzeit wieder kommen . Ich kann die Praxis wirklich nur weiterempfehlen! 🫶🏻",
+      "time": 1796200676,
+      "translated": false
+    },
+    {
+      "author_name": "Wiktoria Szczygielska",
+      "author_url": "https://www.google.com/maps/contrib/110311449474735055231/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocK1UthFB1d9XO2tdyEoGlGrALFVIP-3WhpsXoiYUKLmTpWzDQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
       "text": "Ich gehe seit einem halben Jahr zu Angelina um mir meine Lippen zu machen und ich bin sehr zufrieden. Die Mitarbeiter alle sehr freundlich , die Beratung immer sehr herzlich und professionell. Ich hab mich von Anfang an sehr wohlgefühlt und würde jederzeit wieder kommen . Ich kann die Praxis wirklich nur weiterempfehlen! 🫶🏻",
       "time": 1796200676,
       "translated": false
@@ -995,12 +1019,12 @@
       "translated": false
     }
   ],
-  "rating": 5,
-  "reviewCount": 121,
+  "rating": 4.9,
+  "reviewCount": 122,
   "summary": [
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt",
     "Praxis mit exzellenten Bewertungen für Besenreiser-Behandlung",
     "Patienten empfehlen die Praxis weiter"
   ],
-  "lastUpdated": "2026-12-07T16:39:40.634Z"
+  "lastUpdated": "2026-12-10T20:34:00.139Z"
 }

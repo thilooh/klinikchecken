@@ -1,11 +1,45 @@
 {
   "reviews": [
     {
+      "author_name": "Evinamin _",
+      "author_url": "https://www.google.com/maps/contrib/104738992381293507433/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocL9iJ0jgdPxheszU8bKVEi4tUSB0r4LH9xqOdfJF8mmiVqMMrQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 1,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Ein halbes Jahr auf meinen Kontrolltermin gewartet nur um dann als erkrankte junge Patientin weder untersucht noch ernst genommen zu werden. Wirklich unmöglich, man könnte wenigstens seine Patienten ordentlich untersuchen bevor man irgendwelche Schlüsse zieht oder Berichte schreibt. Ich komme nie wieder.",
+      "time": 1796900246,
+      "translated": false
+    },
+    {
+      "author_name": "Suvelya Demirbas",
+      "author_url": "https://www.google.com/maps/contrib/115349155002504867020/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJACmL_nbzn6hZDPNSDEizbGcyJ1KQLdXHB8L-bJe288kg2FA=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "War das 2 mal in der Praxis, eine wunderschöne Praxis.tolle Mitarbeiter/inen alle ein Lächelnd Freundlichen zuvorkommend.. Arzt erklärt alles .. und die Ausstattung wunderschön ❤️❤️❤️❤️❤️🫀 bleibt so wie ihr seit ein Vorbild. 🕋🇵🇸🫀 gelassen...",
+      "time": 1796726525,
+      "translated": false
+    },
+    {
       "author_name": "Petro Krivich",
       "author_url": "https://www.google.com/maps/contrib/117555945686246592643/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjU__OCGHZoo-sxB1DDWo58Bi7u5I26eOCi51eLoFt4Tl7FtSSo=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796302175,
+      "translated": false
+    },
+    {
+      "author_name": "Petro Krivich",
+      "author_url": "https://www.google.com/maps/contrib/117555945686246592643/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjU__OCGHZoo-sxB1DDWo58Bi7u5I26eOCi51eLoFt4Tl7FtSSo=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
       "text": "",
       "time": 1796302175,
       "translated": false
@@ -30,6 +64,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKWIIOXSBaPSXvxHFGDQuDZ0tLc_NUOe_KOMeqUjtDK18ZjFg=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor einer Woche",
+      "text": "⭐⭐⭐⭐⭐\n\nIch bin rundum zufrieden und kann Dr. Abu Nasir uneingeschränkt weiterempfehlen! Meine Behandlung ist hervorragend verlaufen und ich bin mit dem Ergebnis mehr als zufrieden. Vom ersten Gespräch über die Behandlung bis zur Nachsorge habe ich mich jederzeit bestens aufgehoben und professionell betreut gefühlt. Sehr freundlicher Umgang, kompetente Beratung und eine Behandlung, bei der man merkt, dass man in guten Händen ist.\n\nVielen Dank an Dr. Abu Nasir und das gesamte Team! Absolute 5 Sterne und eine klare Empfehlung!",
+      "time": 1795602103,
+      "translated": false
+    },
+    {
+      "author_name": "Patrick Brouba",
+      "author_url": "https://www.google.com/maps/contrib/117157722282951168521/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKWIIOXSBaPSXvxHFGDQuDZ0tLc_NUOe_KOMeqUjtDK18ZjFg=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 2 Wochen",
       "text": "⭐⭐⭐⭐⭐\n\nIch bin rundum zufrieden und kann Dr. Abu Nasir uneingeschränkt weiterempfehlen! Meine Behandlung ist hervorragend verlaufen und ich bin mit dem Ergebnis mehr als zufrieden. Vom ersten Gespräch über die Behandlung bis zur Nachsorge habe ich mich jederzeit bestens aufgehoben und professionell betreut gefühlt. Sehr freundlicher Umgang, kompetente Beratung und eine Behandlung, bei der man merkt, dass man in guten Händen ist.\n\nVielen Dank an Dr. Abu Nasir und das gesamte Team! Absolute 5 Sterne und eine klare Empfehlung!",
       "time": 1795602103,
       "translated": false
@@ -1840,11 +1886,11 @@
     }
   ],
   "rating": 4.5,
-  "reviewCount": 86,
+  "reviewCount": 88,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt"
   ],
-  "lastUpdated": "2026-12-07T16:39:48.816Z"
+  "lastUpdated": "2026-12-10T20:34:08.286Z"
 }

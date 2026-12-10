@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Jutta Thode",
+      "author_url": "https://www.google.com/maps/contrib/107698076718988395664/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIMbu7JZ8VkGaSt62ZKSYIaH6z9dG3JMeTF1-sDt4jz2AAIvg=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Sehr freundliche und kompetente Beratung, Termin wurde zeitnah eingehalten",
+      "time": 1796756324,
+      "translated": false
+    },
+    {
       "author_name": "Bernd Pietsch",
       "author_url": "https://www.google.com/maps/contrib/117011583416857248977/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKaI-Fwl_RaB40qcutgliLgJ_n3R0_T3gp2-IFHjbeYt_psUQ=s128-c0x00000000-cc-rp-mo-ba3",
@@ -2256,7 +2268,7 @@
     }
   ],
   "rating": 4.4,
-  "reviewCount": 481,
+  "reviewCount": 482,
   "summary": [],
-  "lastUpdated": "2026-12-07T16:39:16.217Z"
+  "lastUpdated": "2026-12-10T20:33:36.352Z"
 }

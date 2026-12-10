@@ -1,6 +1,30 @@
 {
   "reviews": [
     {
+      "author_name": "حسين عساف حسين عساف",
+      "author_url": "https://www.google.com/maps/contrib/105031532083154206905/reviews",
+      "language": "de",
+      "original_language": "sd",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocK9NRMD_q3HEgTl885kAFGtetO_bCuc77XCvUnpM3_z_8zTEfs=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Sehr freundlich.",
+      "time": 1796898022,
+      "translated": true
+    },
+    {
+      "author_name": "Merdin Rasho",
+      "author_url": "https://www.google.com/maps/contrib/106973320536465285080/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKQ7Y5h56piEZ9E_O_POFr6x2Lf4EzdivSnYydhXNYQjuo6wQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Es war mein erster Besuch und ich bin sehr zufrieden. Ich kann es wärmstens empfehlen.",
+      "time": 1796729967,
+      "translated": false
+    },
+    {
       "author_name": "anela k",
       "author_url": "https://www.google.com/maps/contrib/117876733414672732409/reviews",
       "language": "de",
@@ -20,6 +44,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLo8JjtD3-QNQWmB7dUp8F3OF3pvyRCSJId493CUyF8VKN-aJQ=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor einer Woche",
+      "text": "Ein großes Dankeschön an den Arzt und sein Team!\n\nDer Arzt war sehr freundlich und professionell, die Mitarbeiterin am Empfang sehr sympathisch und nett. Im Gegensatz zu unseren bisherigen Erfahrungen mit Hautärzten in Dortmund dauerte der Termin zum ersten Mal länger als nur fünf Minuten. Der Arzt hat uns aufmerksam zugehört und großes Verständnis gezeigt. Das wissen wir sehr zu schätzen.\n\nMöge Allah ihn stets beschützen und ihm ein langes, gesundes und glückliches Leben schenken. :)\n\nVon Herzen alles Gute!\nAnela&Zelda\n⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐",
+      "time": 1795603602,
+      "translated": false
+    },
+    {
+      "author_name": "anela k",
+      "author_url": "https://www.google.com/maps/contrib/117876733414672732409/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocLo8JjtD3-QNQWmB7dUp8F3OF3pvyRCSJId493CUyF8VKN-aJQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 2 Wochen",
       "text": "Ein großes Dankeschön an den Arzt und sein Team!\n\nDer Arzt war sehr freundlich und professionell, die Mitarbeiterin am Empfang sehr sympathisch und nett. Im Gegensatz zu unseren bisherigen Erfahrungen mit Hautärzten in Dortmund dauerte der Termin zum ersten Mal länger als nur fünf Minuten. Der Arzt hat uns aufmerksam zugehört und großes Verständnis gezeigt. Das wissen wir sehr zu schätzen.\n\nMöge Allah ihn stets beschützen und ihm ein langes, gesundes und glückliches Leben schenken. :)\n\nVon Herzen alles Gute!\nAnela&Zelda\n⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐",
       "time": 1795603602,
       "translated": false
@@ -1910,11 +1946,11 @@
     }
   ],
   "rating": 4.1,
-  "reviewCount": 406,
+  "reviewCount": 408,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt"
   ],
-  "lastUpdated": "2026-12-07T16:39:44.922Z"
+  "lastUpdated": "2026-12-10T20:34:04.390Z"
 }

@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Sevcan Caglas",
+      "author_url": "https://www.google.com/maps/contrib/110660592444537951046/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUs5ueIKP_LFmTDF-dheEroKuf85qKEZOoFhAZPLvQQhdBKCAfC=s128-c0x00000000-cc-rp-mo",
+      "rating": 1,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Leider habe ich mit dieser Hautarztpraxis sehr enttäuschende Erfahrungen gemacht.\nNachdem ich bereits drei Monate auf einen Termin gewartet hatte, wurde dieser gleich zweimal verschoben. Der darauffolgende Termin wurde nach erneuter dreimonatiger Wartezeit ebenfalls abgesagt.\nDaraufhin bin ich persönlich in die Praxis gegangen und habe darum gebeten, mich telefonisch über einen neuen Termin bzw. das weitere Vorgehen zu informieren. Inzwischen sind neun Tage vergangen, ohne dass ich irgendeine Rückmeldung erhalten habe.",
+      "time": 1796724112,
+      "translated": false
+    },
+    {
       "author_name": "Edgar Allan Flow",
       "author_url": "https://www.google.com/maps/contrib/111110364503415607875/reviews",
       "language": "de",
@@ -1816,11 +1828,11 @@
     }
   ],
   "rating": 4.6,
-  "reviewCount": 108,
+  "reviewCount": 110,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Moderne Behandlungsmethoden werden professionell und sorgfältig eingesetzt",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-07T16:39:24.479Z"
+  "lastUpdated": "2026-12-10T20:33:44.436Z"
 }

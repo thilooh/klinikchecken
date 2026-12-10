@@ -1,6 +1,30 @@
 {
   "reviews": [
     {
+      "author_name": "Jan Wiedemann",
+      "author_url": "https://www.google.com/maps/contrib/110433214393033579790/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWBPfwXyc6G7a1ge2fZEgJ5nB-cXfqB8xMhoc7hrPnrApkyDIj6=s128-c0x00000000-cc-rp-mo-ba5",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Super Moderne Praxis mit netten Personal und Ärzten. Mit Termin musste ich nicht lange warten. Ich fühle mich hier sehr gut behandelt und umsorgt. Mit dem Fahrstuhl fährt man bis vor die Praxis also auch für Menschen mit Handicap gut zu erreichen.",
+      "time": 1796843316,
+      "translated": false
+    },
+    {
+      "author_name": "Mailin",
+      "author_url": "https://www.google.com/maps/contrib/114214373765696455419/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKjtZM_hjKcz-zfTuZofCIAYIeRxmK4CiMxwk698Ut173Ar0Q=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Habe Sonntag Abend eine e-mail geschrieben ob es möglich wäre zeitnah einen Termin zu bekommen und konnte am Montag Nachmittag gleich hin. Die Damen vorne waren super freundlich und Dr.Geertsen ist für mich ein super toller Chirurg.\nI",
+      "time": 1796661843,
+      "translated": false
+    },
+    {
       "author_name": "Tino Krause",
       "author_url": "https://www.google.com/maps/contrib/109763881390174041544/reviews",
       "language": "de",
@@ -8,6 +32,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJKLQ-txpLrV-dycQU8pOUbRTJkCnQxK9NDw0UcXTKRXBVDcA=s128-c0x00000000-cc-rp-mo-ba3",
       "rating": 5,
       "relative_time_description": "in der letzten Woche",
+      "text": "Eine der besten Praxen in denen ich bisher war. Telefonisch sehr gut erreichbar, immer hilfsbereit. Die Ärzte sind sehr kompetent und erklären ausführlich und gut. Ich habe nur die besten Erfahrungen hier gemacht.",
+      "time": 1796114283,
+      "translated": false
+    },
+    {
+      "author_name": "Tino Krause",
+      "author_url": "https://www.google.com/maps/contrib/109763881390174041544/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJKLQ-txpLrV-dycQU8pOUbRTJkCnQxK9NDw0UcXTKRXBVDcA=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
       "text": "Eine der besten Praxen in denen ich bisher war. Telefonisch sehr gut erreichbar, immer hilfsbereit. Die Ärzte sind sehr kompetent und erklären ausführlich und gut. Ich habe nur die besten Erfahrungen hier gemacht.",
       "time": 1796114283,
       "translated": false
@@ -892,11 +928,11 @@
     }
   ],
   "rating": 4.1,
-  "reviewCount": 113,
+  "reviewCount": 115,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt"
   ],
-  "lastUpdated": "2026-12-07T16:39:54.459Z"
+  "lastUpdated": "2026-12-10T20:34:13.799Z"
 }

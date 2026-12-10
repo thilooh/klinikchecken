@@ -67,6 +67,16 @@
       "translated": false
     },
     {
+      "author_name": "Simone Kehrer",
+      "author_url": "https://www.google.com/maps/contrib/107524213957665204190/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIOEnpZ1Ee7gHmxnJChoLu3di6kdTFqfXAsDKZLAgQpJqjlGg=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 3 Wochen",
+      "text": "",
+      "time": 1794992492,
+      "translated": false
+    },
+    {
       "author_name": "Monika Sch.",
       "author_url": "https://www.google.com/maps/contrib/101314146152275474059/reviews",
       "language": "de",
@@ -110,6 +120,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocK6z3MPzTYXz9un4Sg6PPdn_bHymKmIGI0IZNewxRvgGNsJYw=s128-c0x00000000-cc-rp-mo-ba3",
       "rating": 5,
       "relative_time_description": "vor 3 Wochen",
+      "text": "Sehr gute Terminierung, keine Wartezeit.Allexsehr freundlich",
+      "time": 1794340654,
+      "translated": false
+    },
+    {
+      "author_name": "Monika Sch.",
+      "author_url": "https://www.google.com/maps/contrib/101314146152275474059/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocK6z3MPzTYXz9un4Sg6PPdn_bHymKmIGI0IZNewxRvgGNsJYw=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "vor einem Monat",
       "text": "Sehr gute Terminierung, keine Wartezeit.Allexsehr freundlich",
       "time": 1794340654,
       "translated": false
@@ -230,6 +252,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKyC5vtPqiXJjUeTfGhpv4z9-cudsbKw5N7AZU738qKsGVGWg=s128-c0x00000000-cc-rp-mo-ba3",
       "rating": 5,
       "relative_time_description": "vor 4 Wochen",
+      "text": "Von Anfang an eine tolle Atmosphäre - es herrscht Willkommenheit, Teamgeist, Menschlichkeit, Loyalität u. Ehrlichkeit - Patient wird Ernst genommen - es wird eine sachlich u. klare Lösung gezeigt - Abläufe sind klasse - jederzeit gerne wieder - ein riesengroßes Dankeschön an die Teamleitung & das komplette Team",
+      "time": 1793905509,
+      "translated": false
+    },
+    {
+      "author_name": "Julia",
+      "author_url": "https://www.google.com/maps/contrib/103590332859259655273/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKyC5vtPqiXJjUeTfGhpv4z9-cudsbKw5N7AZU738qKsGVGWg=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "vor einem Monat",
       "text": "Von Anfang an eine tolle Atmosphäre - es herrscht Willkommenheit, Teamgeist, Menschlichkeit, Loyalität u. Ehrlichkeit - Patient wird Ernst genommen - es wird eine sachlich u. klare Lösung gezeigt - Abläufe sind klasse - jederzeit gerne wieder - ein riesengroßes Dankeschön an die Teamleitung & das komplette Team",
       "time": 1793905509,
       "translated": false
@@ -1613,12 +1647,12 @@
       "translated": false
     }
   ],
-  "rating": 4.5,
-  "reviewCount": 100,
+  "rating": 4.6,
+  "reviewCount": 99,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-07T16:39:55.585Z"
+  "lastUpdated": "2026-12-10T20:34:14.926Z"
 }

@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "L.R",
+      "author_url": "https://www.google.com/maps/contrib/114483660189402091093/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKIq3omOn_m9gE8uXWNh7MALAzlY3oZtuYaka2dyOjlvxCu5Q=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Eine unglaublich emphatische, freundliche Ärztin. Dazu kommen noch die Kosmetikerinnen, die total einfühlsam und auch sehr kompetent sind. An der Anmeldung steht die junge sehr schnelle Dame, die fast schon in Minuten Takt auf Mails antwortet. Man kriegt so schnell eine Rückmeldung und Blutentnahme ist selbst für ängstliche PatientInnen bei ihr ein Traum.",
+      "time": 1796727430,
+      "translated": false
+    },
+    {
       "author_name": "concetta attardo",
       "author_url": "https://www.google.com/maps/contrib/102543557396516804679/reviews",
       "language": "de",
@@ -622,11 +634,11 @@
     }
   ],
   "rating": 4.3,
-  "reviewCount": 50,
+  "reviewCount": 51,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Vereinzelt werden längere Wartezeiten erwähnt"
   ],
-  "lastUpdated": "2026-12-07T16:39:44.422Z"
+  "lastUpdated": "2026-12-10T20:34:03.909Z"
 }

@@ -1,6 +1,30 @@
 {
   "reviews": [
     {
+      "author_name": "S B",
+      "author_url": "https://www.google.com/maps/contrib/101488767690804829305/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjW1LmWlWEb6n9KsmVrcjBB--8Rz5XYbKiIe6DvXZFMY2oEH3ZA=s128-c0x00000000-cc-rp-mo",
+      "rating": 3,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Die Ärzte sind sehr gut, aber die Praxis ist quasi unmöglich telefonisch zu erreichen. Selbst während der angegebenen telefonischen Terminvereinbarungszeiten geht nur der Anrufbeantworter hin.",
+      "time": 1796899014,
+      "translated": false
+    },
+    {
+      "author_name": "Michael Hewuszt",
+      "author_url": "https://www.google.com/maps/contrib/103304008694967597953/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVddxf5CkciiKx8DwpZ0LQEsxEs06XlVsXnIEzywvKTsYIWRWJ6=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Frau Dr. Kelp ist superkompetent. Sie hat erkannt,  wo andere Hautärzte scheiterten. Vielen Dank dafür. Absolute Empfehlung!",
+      "time": 1796812565,
+      "translated": false
+    },
+    {
       "author_name": "Simon Schuster",
       "author_url": "https://www.google.com/maps/contrib/109906512784068977729/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIiO_0mIO4qnn09l2pdQExI71NTPsXdmoKnnYzGwxMrInIFNw=s128-c0x00000000-cc-rp-mo-ba2",
@@ -33,6 +57,16 @@
       "translated": false
     },
     {
+      "author_name": "Marlene Nadir odisch",
+      "author_url": "https://www.google.com/maps/contrib/105763273948603080149/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocI4QPUsGFjwIsx46iMxCy4ECKH00cl_ip3zdBvnU1s8WkRxZQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 3,
+      "relative_time_description": "vor einer Woche",
+      "text": "",
+      "time": 1796282565,
+      "translated": false
+    },
+    {
       "author_name": "Michael Fischer",
       "author_url": "https://www.google.com/maps/contrib/113729343586259396646/reviews",
       "language": "de",
@@ -52,6 +86,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocK4Z1k-h1JQnxefzf9KpCoPJtW0y7_8IDZU7ZQW426h6qTAhA=s128-c0x00000000-cc-rp-mo-ba4",
       "rating": 1,
       "relative_time_description": "vor einer Woche",
+      "text": "1,5 Stunden in der Warteschleife und es ging immer noch keiner hin . Frechheit",
+      "time": 1795602350,
+      "translated": false
+    },
+    {
+      "author_name": "Michael Fischer",
+      "author_url": "https://www.google.com/maps/contrib/113729343586259396646/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocK4Z1k-h1JQnxefzf9KpCoPJtW0y7_8IDZU7ZQW426h6qTAhA=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 1,
+      "relative_time_description": "vor 2 Wochen",
       "text": "1,5 Stunden in der Warteschleife und es ging immer noch keiner hin . Frechheit",
       "time": 1795602350,
       "translated": false
@@ -2067,12 +2113,12 @@
       "translated": false
     }
   ],
-  "rating": 4.5,
-  "reviewCount": 188,
+  "rating": 4.4,
+  "reviewCount": 190,
   "summary": [
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt",
     "Praxis mit sehr guten Bewertungen für Besenreiser-Behandlung"
   ],
-  "lastUpdated": "2026-12-07T16:39:28.932Z"
+  "lastUpdated": "2026-12-10T20:33:48.875Z"
 }

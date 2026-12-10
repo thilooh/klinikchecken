@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Anja Höppner",
+      "author_url": "https://www.google.com/maps/contrib/115593492678507490915/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocJv7oH9tY1dgGPskcCGQ9YmZHe8lq61HqMr2aaBmlVJTXrzlQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Eine sehr engagierte, gründliche, freundliche und vertrauensbildende Ärztin.\nVielen Dank!",
+      "time": 1796923511,
+      "translated": false
+    },
+    {
       "author_name": "Marcel B.",
       "author_url": "https://www.google.com/maps/contrib/108399082544108375020/reviews",
       "language": "de",
@@ -320,6 +332,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWUC0-7mQ4Bvz02fCOVzCPi92xzbEAekFlR5wc--tT6821o3gM=s128-c0x00000000-cc-rp-mo",
       "rating": 5,
       "relative_time_description": "vor 3 Monaten",
+      "text": "Ich bin begeistert. Ich hatte eine Email in ihrem Urlaub geschrieben, da ich ein Problem hatte und Frau Dr. Laske hat persönlich, gleich am ersten Tag angerufen und einen Termin ausgemacht.\nSie ist gründlich, höflich und ich fühle mich bei ihr in guten Händen.\nDas sie immer einen Mundschutz trägt um sich zu schützen, stört mich überhaupt nicht.\nEs ist eine tolle Praxis",
+      "time": 1786470188,
+      "translated": false
+    },
+    {
+      "author_name": "Paula Paulsen",
+      "author_url": "https://www.google.com/maps/contrib/102845632409586311144/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWUC0-7mQ4Bvz02fCOVzCPi92xzbEAekFlR5wc--tT6821o3gM=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "vor 4 Monaten",
       "text": "Ich bin begeistert. Ich hatte eine Email in ihrem Urlaub geschrieben, da ich ein Problem hatte und Frau Dr. Laske hat persönlich, gleich am ersten Tag angerufen und einen Termin ausgemacht.\nSie ist gründlich, höflich und ich fühle mich bei ihr in guten Händen.\nDas sie immer einen Mundschutz trägt um sich zu schützen, stört mich überhaupt nicht.\nEs ist eine tolle Praxis",
       "time": 1786470188,
       "translated": false
@@ -992,11 +1016,11 @@
     }
   ],
   "rating": 4.6,
-  "reviewCount": 140,
+  "reviewCount": 141,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-07T16:39:23.720Z"
+  "lastUpdated": "2026-12-10T20:33:43.707Z"
 }

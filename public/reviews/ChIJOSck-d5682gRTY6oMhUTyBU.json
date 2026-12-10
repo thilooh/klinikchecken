@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Sandra Maske",
+      "author_url": "https://www.google.com/maps/contrib/114142040292744994425/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjX0jIrWLf5O4unA6ZiZ50tLT2LLCu3Ms3K3CeEB-Fq9NgpD1N3P=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Ich bin absolut begeistert von dieser Praxis.\nHerr Dr. Burkert und Frau Dr. Mayböck sind beide sehr nett und kompetent.  Es wird sich Zeit für den Patienten genommen, alles genaustens erklärt und das gesamte Team ist sehr freundlich.\nDie Praxis ist modern und hell.",
+      "time": 1796896020,
+      "translated": false
+    },
+    {
       "author_name": "Nathalie Uy",
       "author_url": "https://www.google.com/maps/contrib/114220179765537809462/reviews",
       "language": "de",
@@ -13,6 +25,18 @@
       "translated": false
     },
     {
+      "author_name": "Nathalie Uy",
+      "author_url": "https://www.google.com/maps/contrib/114220179765537809462/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocITp15t9bW6LBWDVRYh373mCKx5oH3XlOJK0Mn-3lOa6S0s1A=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
+      "text": "Ich bin ja nun schon länger Patientin in der Praxis und heute hatte ich meine Varizen OP dort in der Praxis. Frau Dr. Mayböck hat mich operiert. Die ist eine unglaublich sympathische Frau, sehr herzlich und wirklich auch irgendwie locker, einfach nah am Patienten.\nIch hab mich wirklich unglaublich gut aufgehoben gefühlt. Der Anästhesie Arzt Doktor Pauling hat seine Arbeit hervorragend gemacht und auch die Dame im OP Saal, ich weiß leider ihren Namen nicht, war wirklich sehr herzlich und freundlich. Da gibt es aber noch einen jungen Mann, der arbeitet auch oben in der Praxis, leider weiß ich auch seinen Namen nicht, er  hat eine sehr spezielle Berufsbezeichnung, die ich allerdings auch wieder vergessen habe ☺️ Er ist mir schon ein paarmal sehr positiv aufgefallen, wirklich unglaublich freundlicher und gut gelaunter  Mensch. Es war eine sehr angenehme und lockere Stimmung.\nVielen Dank für die tolle Arbeit.\n\nZu erwähnen Sind auch die Damen am Empfang oben in der Praxis. Auch hier kann ich nur ein großes Dankeschön da lassen, für die stets herzliche und freundliche Art, wie man empfangen wird.\n\nDr. Burkert Habe ich glaube ich nur einmal kennenlernen dürfen, daher kann ich jetzt nicht so viel sagen,  aber auch bei ihm hab ich mich gut aufgehoben gefühlt.\n\nIch bin froh, dass ich diese Praxis Gefunden habe und bleibe sicherlich noch viele weitere Jahre treu.",
+      "time": 1796317641,
+      "translated": false
+    },
+    {
       "author_name": "Annegret Boeving",
       "author_url": "https://www.google.com/maps/contrib/103016129677469102365/reviews",
       "language": "de",
@@ -20,6 +44,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWmQxqaIieFuRohNCpVIgpBwrzpuIXf0xjbkIrDzk5J-KZuRuyw=s128-c0x00000000-cc-rp-mo-ba3",
       "rating": 5,
       "relative_time_description": "in der letzten Woche",
+      "text": "Sehr freundlicher , kompetenter und einfühlsamer Arzt! Habe mich bestens beraten und behandelt gefühlt .",
+      "time": 1796114186,
+      "translated": false
+    },
+    {
+      "author_name": "Annegret Boeving",
+      "author_url": "https://www.google.com/maps/contrib/103016129677469102365/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjWmQxqaIieFuRohNCpVIgpBwrzpuIXf0xjbkIrDzk5J-KZuRuyw=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
       "text": "Sehr freundlicher , kompetenter und einfühlsamer Arzt! Habe mich bestens beraten und behandelt gefühlt .",
       "time": 1796114186,
       "translated": false
@@ -1850,11 +1886,11 @@
     }
   ],
   "rating": 4.9,
-  "reviewCount": 135,
+  "reviewCount": 136,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Moderne Praxisausstattung und saubere Räumlichkeiten werden gelobt"
   ],
-  "lastUpdated": "2026-12-07T16:39:27.456Z"
+  "lastUpdated": "2026-12-10T20:33:47.366Z"
 }

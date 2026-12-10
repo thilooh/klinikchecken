@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Miriam Vollmer",
+      "author_url": "https://www.google.com/maps/contrib/109154378179463197849/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIHU34aGyveTvFWMZxK8dSJHWDXTt2cOOISIFAlKUE5zvLrkDU=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Hochwertiges Botox wird angewendet …\nLieben Dank!",
+      "time": 1796756237,
+      "translated": false
+    },
+    {
       "author_name": "Ulrike Berger",
       "author_url": "https://www.google.com/maps/contrib/117600168887536601527/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIELiEU3M-V97X-QWOXJRwavWX4uTv3iOBEuAkjWt4V8w-oRg=s128-c0x00000000-cc-rp-mo",
@@ -1272,11 +1284,11 @@
     }
   ],
   "rating": 4.5,
-  "reviewCount": 148,
+  "reviewCount": 149,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-07T16:39:30.406Z"
+  "lastUpdated": "2026-12-10T20:33:50.350Z"
 }

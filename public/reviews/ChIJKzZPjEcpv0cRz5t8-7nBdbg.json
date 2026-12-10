@@ -1,6 +1,28 @@
 {
   "reviews": [
     {
+      "author_name": "John",
+      "author_url": "https://www.google.com/maps/contrib/113588411892743901026/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKs0jOTB7_r_V74IH2dPWhen7Qr2i7wOy4WuUTqXesjBil03g=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796831611,
+      "translated": false
+    },
+    {
+      "author_name": "S F",
+      "author_url": "https://www.google.com/maps/contrib/103970506837865651691/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKK8768qoIGb9bTv9DFAr-x1PdVMik0tcoCg0a0QQeOkIVqmw=s128-c0x00000000-cc-rp-mo-ba4",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Hatte einen Termin für meine Mutter gemacht hat zwar etliche Monate gedauert aber meine Mutter war sehr zufrieden der Arzt ist professionell und sehr gründlich in seiner Untersuchung. Das Warten hat sich gelohnt. 🙂",
+      "time": 1796730418,
+      "translated": false
+    },
+    {
       "author_name": "R Ratlos",
       "author_url": "https://www.google.com/maps/contrib/101934979114414030070/reviews",
       "language": "de",
@@ -20,6 +42,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKL5D9VUGLObpcg14fHMgTnTzW-vfFscH_PFs0vueYpMcTj=s128-c0x00000000-cc-rp-mo-ba3",
       "rating": 5,
       "relative_time_description": "in der letzten Woche",
+      "text": "Ich hab schnell einen Termin bekommen und alle Test wurden sehr ausführlich durchgeführt und es wurde schnell eine Diagnose gegeben, die mir wahrscheinlich das Leben gerettet hat. Nach vielen Arztbesuchen wurde ich hier endlich ernstgenommen. Danke an Herr Dr. Linz.",
+      "time": 1796118023,
+      "translated": false
+    },
+    {
+      "author_name": "Nihilowski",
+      "author_url": "https://www.google.com/maps/contrib/100271503375281568714/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKL5D9VUGLObpcg14fHMgTnTzW-vfFscH_PFs0vueYpMcTj=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "vor einer Woche",
       "text": "Ich hab schnell einen Termin bekommen und alle Test wurden sehr ausführlich durchgeführt und es wurde schnell eine Diagnose gegeben, die mir wahrscheinlich das Leben gerettet hat. Nach vielen Arztbesuchen wurde ich hier endlich ernstgenommen. Danke an Herr Dr. Linz.",
       "time": 1796118023,
       "translated": false
@@ -1912,11 +1946,11 @@
     }
   ],
   "rating": 4.4,
-  "reviewCount": 251,
+  "reviewCount": 253,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Professionelle und gründliche Untersuchung wird regelmäßig erwähnt"
   ],
-  "lastUpdated": "2026-12-07T16:39:48.066Z"
+  "lastUpdated": "2026-12-10T20:34:07.566Z"
 }

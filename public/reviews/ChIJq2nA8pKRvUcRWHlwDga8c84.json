@@ -1,6 +1,16 @@
 {
   "reviews": [
     {
+      "author_name": "Maria",
+      "author_url": "https://www.google.com/maps/contrib/114897567167347371676/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVvyRaUOhP3CBOjEj9J0JzSScsggk34ROJPnvErjfeuSeIEAK9gXQ=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "",
+      "time": 1796755474,
+      "translated": false
+    },
+    {
       "author_name": "Tim Schroedter",
       "author_url": "https://www.google.com/maps/contrib/112376383538546753157/reviews",
       "language": "de",
@@ -44,6 +54,18 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIvliDEorhwIB6BSwuWf2QS6M7d_Wt_0-ZwTG3qQInlcqnYow=s128-c0x00000000-cc-rp-mo-ba2",
       "rating": 1,
       "relative_time_description": "in der letzten Woche",
+      "text": "Leider bin ich vom Service dieser Praxis sehr enttäuscht.\n\nSelbst für Bestandspatientinnen, die schwanger sind und einen dringenden medizinischen Behandlungsbedarf haben – in meinem Fall sogar mit einer Überweisung vom Hausarzt –, werden keine Termine angeboten.\nBesonders enttäuschend ist die mangelnde telefonische Erreichbarkeit. Man muss sich stattdessen mit einer KI am Telefon auseinandersetzen. Zwar meldet sich die Praxis anschließend relativ zeitnah per SMS bzw. Nachricht zurück, allerdings funktionierte auch dieser Kommunikationsweg zunächst nicht, sodass ich zusätzlich E-Mails schreiben musste.\nEs ist für mich absolut unverständlich, dass eine Praxis zwar offenbar in der Lage ist, zeitnah auf Nachrichten zu reagieren, telefonisch aber praktisch nicht erreichbar ist.\nGerade bei schwangeren Bestandspatientinnen mit einem akuten Anliegen hätte ich mir deutlich mehr Entgegenkommen, eine unkomplizierte Kommunikation und vor allem einen angemessenen Service gewünscht.\n\nInsgesamt ein enttäuschendes und unfassbares Serviceerlebnis.",
+      "time": 1796329240,
+      "translated": false
+    },
+    {
+      "author_name": "Aln K",
+      "author_url": "https://www.google.com/maps/contrib/107130708142536618315/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocIvliDEorhwIB6BSwuWf2QS6M7d_Wt_0-ZwTG3qQInlcqnYow=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 1,
+      "relative_time_description": "vor einer Woche",
       "text": "Leider bin ich vom Service dieser Praxis sehr enttäuscht.\n\nSelbst für Bestandspatientinnen, die schwanger sind und einen dringenden medizinischen Behandlungsbedarf haben – in meinem Fall sogar mit einer Überweisung vom Hausarzt –, werden keine Termine angeboten.\nBesonders enttäuschend ist die mangelnde telefonische Erreichbarkeit. Man muss sich stattdessen mit einer KI am Telefon auseinandersetzen. Zwar meldet sich die Praxis anschließend relativ zeitnah per SMS bzw. Nachricht zurück, allerdings funktionierte auch dieser Kommunikationsweg zunächst nicht, sodass ich zusätzlich E-Mails schreiben musste.\nEs ist für mich absolut unverständlich, dass eine Praxis zwar offenbar in der Lage ist, zeitnah auf Nachrichten zu reagieren, telefonisch aber praktisch nicht erreichbar ist.\nGerade bei schwangeren Bestandspatientinnen mit einem akuten Anliegen hätte ich mir deutlich mehr Entgegenkommen, eine unkomplizierte Kommunikation und vor allem einen angemessenen Service gewünscht.\n\nInsgesamt ein enttäuschendes und unfassbares Serviceerlebnis.",
       "time": 1796329240,
       "translated": false
@@ -2430,11 +2452,11 @@
     }
   ],
   "rating": 4.7,
-  "reviewCount": 398,
+  "reviewCount": 399,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Deutliche Ergebnisse werden bereits nach wenigen Behandlungen berichtet",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-07T16:39:38.470Z"
+  "lastUpdated": "2026-12-10T20:33:58.112Z"
 }

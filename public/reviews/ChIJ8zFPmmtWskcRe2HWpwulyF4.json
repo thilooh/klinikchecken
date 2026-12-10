@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Michael Happatz",
+      "author_url": "https://www.google.com/maps/contrib/104642778977578375248/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjVJ_Vpw7pYE5gXmOik75arXnD0Z76HlFvNZt7W1_Bwq1b7jU2o=s128-c0x00000000-cc-rp-mo",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Hervorragend der Empfang,\neine Freundlichkeit die Zeigt\nhier bist du willkommen, der\nArzt vollkommen empathisch\nVielen Dank dafür",
+      "time": 1796763630,
+      "translated": false
+    },
+    {
       "author_name": "MrsJazzy",
       "author_url": "https://www.google.com/maps/contrib/110493075771221351417/reviews",
       "language": "de",
@@ -712,11 +724,11 @@
     }
   ],
   "rating": 5,
-  "reviewCount": 73,
+  "reviewCount": 74,
   "summary": [
     "Patienten loben häufig das freundliche und einfühlsame Team",
     "Moderne Behandlungsmethoden werden professionell und sorgfältig eingesetzt",
     "Gute Terminverfügbarkeit und kurze Wartezeiten werden geschätzt"
   ],
-  "lastUpdated": "2026-12-07T16:39:21.259Z"
+  "lastUpdated": "2026-12-10T20:33:41.245Z"
 }

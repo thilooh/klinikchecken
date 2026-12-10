@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "author_name": "Maren Hannachi-Hofmann",
+      "author_url": "https://www.google.com/maps/contrib/116231579401167310300/reviews",
+      "language": "de",
+      "original_language": "de",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a/ACg8ocKEGQdqA9F5cUuOoRqm2yrFcs7ERgYf337-RKlvYqZGjCMYAeDa=s128-c0x00000000-cc-rp-mo-ba2",
+      "rating": 5,
+      "relative_time_description": "in der letzten Woche",
+      "text": "Ich bin so zufrieden, top Arzt und super nette Helferinnen. Ein tolles Team, danke.",
+      "time": 1796908488,
+      "translated": false
+    },
+    {
       "author_name": "Victoria Bondarev",
       "author_url": "https://www.google.com/maps/contrib/106439109729404406470/reviews",
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUbVnAedH2tKRp_kO4FiZycBKJQmMndn3nIXCUNy21OdWCrNuaL=s128-c0x00000000-cc-rp-mo-ba3",
@@ -46,6 +58,16 @@
       "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUbVnAedH2tKRp_kO4FiZycBKJQmMndn3nIXCUNy21OdWCrNuaL=s128-c0x00000000-cc-rp-mo-ba3",
       "rating": 5,
       "relative_time_description": "vor 4 Wochen",
+      "text": "",
+      "time": 1794221026,
+      "translated": false
+    },
+    {
+      "author_name": "Victoria Bondarev",
+      "author_url": "https://www.google.com/maps/contrib/106439109729404406470/reviews",
+      "profile_photo_url": "https://lh3.googleusercontent.com/a-/ALV-UjUbVnAedH2tKRp_kO4FiZycBKJQmMndn3nIXCUNy21OdWCrNuaL=s128-c0x00000000-cc-rp-mo-ba3",
+      "rating": 5,
+      "relative_time_description": "vor einem Monat",
       "text": "",
       "time": 1794221026,
       "translated": false
@@ -878,7 +900,7 @@
     }
   ],
   "rating": 4.8,
-  "reviewCount": 80,
+  "reviewCount": 81,
   "summary": [],
-  "lastUpdated": "2026-12-07T16:39:12.133Z"
+  "lastUpdated": "2026-12-10T20:33:32.298Z"
 }
